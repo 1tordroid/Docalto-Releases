@@ -15,6 +15,7 @@
   <a href="https://github.com/1tordroid/Docalto-Releases/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/1tordroid/Docalto-Releases?label=latest&color=c6e34a&style=for-the-badge"></a>
   <img alt="Android 8+" src="https://img.shields.io/badge/Android-8%2B-3ddc84?style=for-the-badge&logo=android&logoColor=white">
   <a href="https://docalto.tordroid.com/"><img alt="Website" src="https://img.shields.io/badge/website-docalto.tordroid.com-1d1d1b?style=for-the-badge"></a>
+  <a href="https://github.com/1tordroid/Docalto-Releases/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/1tordroid/Docalto-Releases/total?label=downloads&color=c6e34a&style=for-the-badge"></a>
 </p>
 
 <p align="center">
