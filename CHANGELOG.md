@@ -4,6 +4,22 @@ All user-facing changes to Docalto, newest first. Per-version notes are in [rele
 
 This repository starts at **1.1.0** (versionCode 2), imported on 1 November 2026. There is no 1.0.x tag or version name in the git history. Version codes that shipped under a version name are listed with that name. **1.3.0** was development work on this branch. It was renamed to **2.0.0** before any 1.3.0 release.
 
+## 2.6.2
+
+versionName **2.6.2**, versionCode **18**. 8 December 2026 (Asia/Calcutta, IST).
+
+- Saving after an edit works again for PDFs that open without a password but limit changes (common for bank statements and tickets). The saved file keeps the same protection. A PDF that needs its open password, or does not allow changes, now gets a short message in the app language instead of a technical error, and every other failed save or task shows a short, translated reason.
+- Saving a replaced file now always truncates it first, and Pictures, Measure and Form builder save through the same safe path as the other tools.
+- Edit text in photos & scans opens with two buttons: Capture takes a photo with the camera, and Select file opens a photo or a PDF. Recent PDFs are still listed below and every earlier way in still works. A photo is edited at full size and saved back as a photo (JPEG or PNG).
+- Tool screens are cleaner: the three-line how-to text on file pickers and inside tools is gone. No tool or option was removed.
+- Edited words in photos blend in better: the font choice follows the weight of the original letters (a bold serif stays bold), and the camera's sharpening edge and the paper grain are measured around the old words and given to the new ones.
+- Copies installed from outside Google Play (the website download or a shared APK) now check the public release page for a newer version and show a notice with Get update and Later. Google Play installs keep updating through Play.
+- Word documents open with their real page layout: photos, columns, boxes and colours. Pages, headers and footers, tables, bullets, shapes and footnotes look like the original, scaled to the screen with pinch zoom. If a file cannot be laid out, it opens in the plain reader as before.
+- Excel sheets open as real sheets, with dates shown as dates, number formats, colours, borders and merged cells. PowerPoint slides open as slides, with their backgrounds, pictures, shapes, tables and text in place. Files that cannot be laid out open in the plain reader as before.
+- What's new shows the 2.6.2 highlights in all 15 app languages.
+- Docalto is now 64-bit only (arm64-v8a). The 32-bit ARM and x86 code is removed, which makes the app much smaller: the universal APK is about 160 MB instead of 211 MB, and a typical 64-bit phone downloads about 28 MB from Google Play. It needs a 64-bit phone or tablet with at least 4 GB of RAM; 6 GB or more is recommended.
+- Security and library updates: Word to PDF uses docx-preview 0.4.1 with a strict page policy, turns off embedded HTML parts and removes unsafe link targets (such as javascript:, data: and file:) from the laid-out document. Bouncy Castle 1.87 (signing and timestamps), AndroidX Biometric 1.4.0 (app lock), ML Kit GenAI prompt 1.0.0, AndroidX Lifecycle 2.11.1, and newer build tools (Gradle 9.9.3, Android Gradle plugin 9.5.3).
+
 ## 2.6.1
 
 versionName **2.6.1**, versionCode **17**. 26 November 2026 (Asia/Calcutta, IST).

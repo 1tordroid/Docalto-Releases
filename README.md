@@ -29,14 +29,14 @@
 </p>
 
 <p align="center">
-  <img src="assets/feature-graphic.png" width="820" alt="Docalto 2.6.1: edit photo text, optional Online AI, and your own AI key">
+  <img src="assets/feature-graphic.png" width="820" alt="Docalto: edit photo text, optional Online AI, and your own AI key">
 </p>
 
 1. **Edit text in photos.** Change words in a scanned page or a photo in your PDF, and keep the original font, size and colour. OCR and inpainting run on the phone.
 2. **Online AI, off until you allow it.** A switch covers AI, translation and cloud tools. When you turn it on, AI can step into tools, flows and search.
 3. **Your own AI key.** Gemini, Claude, OpenAI, Grok (xAI), or an OpenAI-compatible model. Keys stay encrypted on the phone. No Docalto account, and documents are not uploaded.
 
-The rest of the 2.6.1 toolkit, including Flow, backup, the update check and 75 All Tools entries, is listed below.
+The rest of the 2.6.2 toolkit, including Flow, backup, the update check and 75 All Tools entries, is listed below.
 
 > This repository holds Docalto's release notes, changelog, comparison and screenshots. It has **no source code, no keys and no APKs**. Get the app from [Google Play](https://play.google.com/store/apps/details?id=com.tordroid.docalto) or [docalto.tordroid.com](https://docalto.tordroid.com/).
 
@@ -50,6 +50,20 @@ We compared Docalto against both **leading Android apps** (25 November 2026) and
 - **What stands for Docalto on Android:** Among the leading Android apps we compared in November 2026, we did not find this on-device combination: photo-text editing, Online AI off until you allow it with your own key (Gemini, Claude, OpenAI, Grok, or OpenAI-compatible), File Rescue and rare image formats, a labelled fill ("Filled in, not recovered"), and offline signature checks against India's CCA roots.
 
 “Only in Docalto” stays limited to the compared Android apps, not desktop software. Full sourced tables and URLs: [COMPARISON.md](COMPARISON.md). Docalto has no iOS or desktop app and no cloud sync.
+
+## New in 2.6.2
+
+- **Word, Excel and PowerPoint open with their real layout.** Pages, headers and footers, tables, bullets, shapes and footnotes in Word; dates, number formats, colours, borders and merged cells in Excel; backgrounds, pictures, shapes, tables and text in place on slides. A file that cannot be laid out opens in the plain reader as before.
+- **Saving after an edit works again** for PDFs that open without a password but limit changes. The saved file keeps the same protection, and a failed save shows a short message in your language.
+- **Edit text in photos & scans** starts with **Capture** and **Select file**, and edited words blend in better (original letter weight, sharpened edge and grain).
+- **64-bit only, much smaller:** the universal APK is about 160 MB instead of 211 MB; a typical 64-bit phone downloads about 28 MB from Google Play.
+- **Safer Word to PDF** (docx-preview 0.4.1, strict page policy, unsafe links removed) and updated libraries: Bouncy Castle 1.87, AndroidX Biometric 1.4.0, Lifecycle 2.11.1, ML Kit GenAI prompt 1.0.0.
+- **Update notice** for copies installed from outside Google Play. Play installs keep updating through Play.
+- Cleaner tool screens, and What's new in all 15 app languages.
+
+Full notes: [release-notes/v2.6.2.md](release-notes/v2.6.2.md) · [CHANGELOG.md](CHANGELOG.md)
+
+SHA-256 of the 2.6.2 universal APK (160,176,978 bytes), for checking a copy you were given by Tordroid: `c0a10aec805b55873de1e147d823c70151708d41cebc7839198f8f4c2890bfe3`
 
 ## New in 2.6.1
 
@@ -139,6 +153,22 @@ All versions: [CHANGELOG.md](CHANGELOG.md) · [Releases](https://github.com/1tor
 - Light, dark, AMOLED black or follow your phone; wallpaper colours on Android 12+; seven home-screen icons. 15 languages.
 
 ## Screenshots
+
+Docalto 2.6.2 — what changed
+
+<p align="center">
+  <img src="assets/screenshots/2.6.2/en/photo-text-start.png" width="460" alt="Edit text in photos and scans, 2.6.1 and 2.6.2: Capture and Select file">
+  <img src="assets/screenshots/2.6.2/en/photo-text-blend.jpg" width="260" alt="A word in a photo of a sign: original, edited in 2.6.1, edited in 2.6.2">
+</p>
+
+<p align="center">
+  <img src="assets/screenshots/2.6.2/en/docx-tables-pages.png" width="200" alt="A Word document laid out as pages, with headings and tables">
+  <img src="assets/screenshots/2.6.2/en/docx-numbered-lists.png" width="280" alt="A Word document with numbered and lettered lists">
+  <img src="assets/screenshots/2.6.2/en/pptx-slides.png" width="200" alt="PowerPoint slides shown as slides">
+  <img src="assets/screenshots/2.6.2/en/pptx-themes.png" width="200" alt="PowerPoint slides with solid and gradient backgrounds">
+</p>
+
+<sub>The Word and PowerPoint samples are Apache POI test documents, laid out by Docalto's page engine on a computer; on-phone captures of the new viewer follow in the next screenshot update.</sub>
 
 Docalto 2.6.1 — highlights
 
@@ -267,7 +297,7 @@ Light theme
 
 ## Get Docalto
 
-Docalto **2.6.1** (versionCode 17) is in **closed testing (Alpha) on Google Play** and has been sent for review. Get it from [Google Play](https://play.google.com/store/apps/details?id=com.tordroid.docalto). The website is [docalto.tordroid.com](https://docalto.tordroid.com/). A copy installed from Google Play is signed with the [app signing certificate](#app-signing) above.
+Docalto **2.6.2** (versionCode 18) is rolling out to **closed testing (Alpha) on Google Play**. Get it from [Google Play](https://play.google.com/store/apps/details?id=com.tordroid.docalto). The website is [docalto.tordroid.com](https://docalto.tordroid.com/). A copy installed from Google Play is signed with the [app signing certificate](#app-signing) above.
 
 ### Join testing
 
@@ -282,7 +312,7 @@ Please do **NOT** install the public version; only the test version installed af
 
 ## Requirements
 
-- A 64-bit Android phone (64-bit ARM), running Android 8.0 or later.
+- A 64-bit Android phone or tablet (64-bit ARM), running Android 8.0 or later. Phones and tablets are both supported. 32-bit devices are not supported from 2.6.2.
 - Memory: minimum 4 GB RAM; 6 GB RAM or more is recommended.
 - Tested on OnePlus 12, OnePlus Nord 4 and OnePlus 15.
 
