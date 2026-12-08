@@ -35,7 +35,7 @@
 2. **Online AI, off until you allow it.** A switch covers AI, translation and cloud tools. When you turn it on, AI can step into tools, flows and search.
 3. **Your own AI key.** Gemini, Claude, OpenAI, Grok (xAI), or an OpenAI-compatible model. Keys stay encrypted on the phone. No Docalto account, and documents are not uploaded.
 
-The rest of the 2.6.2 toolkit, including Flow, backup, the update check and 75 All Tools entries, is listed below.
+The rest of the Docalto toolkit, including Flow, backup, the update check and 75 All Tools entries, is listed below.
 
 > This repository holds Docalto's release notes, changelog, comparison and screenshots. It has **no source code, no keys and no APKs**. Get the app from [Google Play](https://play.google.com/store/apps/details?id=com.tordroid.docalto) or [docalto.tordroid.com](https://docalto.tordroid.com/).
 
@@ -50,7 +50,7 @@ We compared Docalto against both **leading Android apps** (25 November 2026) and
 
 “Only in Docalto” stays limited to the compared Android apps, not desktop software. Full sourced tables and URLs: [COMPARISON.md](COMPARISON.md). Docalto has no iOS or desktop app and no cloud sync.
 
-## New in 2.6.2
+## What's new
 
 - **Word, Excel and PowerPoint open with their real layout.** Pages, headers and footers, tables, bullets, shapes and footnotes in Word; dates, number formats, colours, borders and merged cells in Excel; backgrounds, pictures, shapes, tables and text in place on slides. A file that cannot be laid out opens in the plain reader as before.
 - **Saving after an edit works again** for PDFs that open without a password but limit changes. The saved file keeps the same protection, and a failed save shows a short message in your language.
@@ -60,21 +60,21 @@ We compared Docalto against both **leading Android apps** (25 November 2026) and
 - **Update notice** for copies installed from outside Google Play. Play installs keep updating through Play.
 - Cleaner tool screens, and What's new in all 15 app languages.
 
-Full notes: [release-notes/v2.6.2.md](release-notes/v2.6.2.md) · [CHANGELOG.md](CHANGELOG.md)
+Full notes: [latest release notes](release-notes/v2.6.2.md) · [CHANGELOG.md](CHANGELOG.md)
 
-SHA-256 of the 2.6.2 universal APK (160,205,713 bytes), for checking a copy you were given by Tordroid: `afb42f951e03a286fc4c5ddb45ba28eccc108c8d6c4ff8356690951f34128d68` · [VirusTotal report](https://www.virustotal.com/gui/file/afb42f951e03a286fc4c5ddb45ba28eccc108c8d6c4ff8356690951f34128d68) (0 detections)
+SHA-256 of the current Play-signed universal APK (160,205,713 bytes), for checking a copy you were given by Tordroid: `afb42f951e03a286fc4c5ddb45ba28eccc108c8d6c4ff8356690951f34128d68` · [VirusTotal report](https://www.virustotal.com/gui/file/afb42f951e03a286fc4c5ddb45ba28eccc108c8d6c4ff8356690951f34128d68) (0 detections)
 
-## New in 2.6.1
+### Earlier changes
 
 - **Android + PC comparison** in Why choose Docalto, notes, and [COMPARISON.md](COMPARISON.md).
-- **All 2.6 screens in 15 app languages**, including Marathi, Gujarati, Bengali, Punjabi, Odia, Tamil, Telugu, Kannada, Malayalam, Arabic, Urdu, Russian and Simplified Chinese alongside English and Hindi.
+- **All screens in 15 app languages**, including Marathi, Gujarati, Bengali, Punjabi, Odia, Tamil, Telugu, Kannada, Malayalam, Arabic, Urdu, Russian and Simplified Chinese alongside English and Hindi.
 - **Friendlier Terms of use** (Good to know, Our responsibility, If these terms change), keeping the same legal effect.
 
 ### App signing
 
 The app on Google Play is signed by Google Play with this app signing certificate SHA-256: `B7:59:9C:08:92:2C:8D:E8:2B:DD:31:6A:AC:47:76:D0:18:16:56:AC:29:C8:2E:6E:C6:6F:42:19:87:CE:4E:D6`.
 
-## New in 2.6.0
+### Earlier changes: redesign
 
 - **Edit text in photos:** change words in a scanned page or a photo in your PDF, and keep the original font, size and colour. OCR and inpainting run on the phone. Style reading is available when Online mode is on.
 - **Online AI, off until you allow it:** a switch on Home and in Settings covers AI, translation and cloud tools. When you turn it on, AI can step into tools, flows and search.
@@ -87,7 +87,7 @@ The app on Google Play is signed by Google Play with this app signing certificat
 - 75 tools in All Tools. When you are online, Docalto checks Google Play for updates. If a newer version exists, or no check has succeeded for 45 days, it asks you to update first. Your files are never touched by this.
 
 
-## New in 2.1.0
+### Earlier changes: themes, study tools and camera
 
 - **Seven colour themes**, and **Recent** at the bottom of Home with View more. Settings is one tap away on every tab.
 - **Study tools:** flashcards, a quiz and an outline made on the phone from a PDF.
@@ -98,7 +98,7 @@ The app on Google Play is signed by Google Play with this app signing certificat
 - Root or hook frameworks on the phone no longer stop the app; only tampering with Docalto does.
 - What's new and Why Docalto in all 15 app languages.
 
-## New in 2.0.1
+### Earlier changes: scan and QR
 
 - **Scan button** in the middle of the bottom bar (Home, My Files, Scan, All Tools, Flow). Scan a document straight to PDF at full quality, or scan a **QR code or barcode**.
 - **Next steps after a scan:** save as PDF, extract text, sign, compress, merge, edit, protect or share. A finished file from any tool goes straight into the next tool.
@@ -153,11 +153,11 @@ All versions: [CHANGELOG.md](CHANGELOG.md) · [Releases](https://github.com/1tor
 
 ## Screenshots
 
-Docalto 2.6.2 — what changed
+What changed in the latest release
 
 <p align="center">
-  <img src="assets/screenshots/2.6.2/en/photo-text-start.png" width="460" alt="Edit text in photos and scans, 2.6.1 and 2.6.2: Capture and Select file">
-  <img src="assets/screenshots/2.6.2/en/photo-text-blend.jpg" width="260" alt="A word in a photo of a sign: original, edited in 2.6.1, edited in 2.6.2">
+  <img src="assets/screenshots/2.6.2/en/photo-text-start.png" width="460" alt="Edit text in photos and scans, before and after: Capture and Select file">
+  <img src="assets/screenshots/2.6.2/en/photo-text-blend.jpg" width="260" alt="A word in a photo of a sign: original, earlier edit, latest edit">
 </p>
 
 <p align="center">
@@ -169,7 +169,7 @@ Docalto 2.6.2 — what changed
 
 <sub>The Word and PowerPoint samples are Apache POI test documents, laid out by Docalto's page engine on a computer; on-phone captures of the new viewer follow in the next screenshot update.</sub>
 
-Docalto 2.6.1 — highlights
+Highlights
 
 <p align="center">
   <img src="assets/screenshots/2.6.1/en/00a-photo-text-edit.png" width="220" alt="Before and after editing text inside a PDF photo, keeping the original font, size, colour and style">
@@ -191,15 +191,15 @@ Docalto 2.6.1 — highlights
 </p>
 
 <p align="center">
-  <img src="assets/screenshots/2.6.1/en/09-highlights.png" width="180" alt="The three 2.6.0 highlights">
+  <img src="assets/screenshots/2.6.1/en/09-highlights.png" width="180" alt="The three highlights">
   <img src="assets/screenshots/2.6.1/en/10-home.png" width="180" alt="The Studio Clean Home screen">
   <img src="assets/screenshots/2.6.1/en/11-widgets.png" width="180" alt="Home screen widgets and app shortcuts">
 </p>
 
-Hindi captions for these shots are in [assets/screenshots/2.6.1/hi](assets/screenshots/2.6.1/hi) (`00a-photo-text-edit.png`, `00b-ai-key-accuracy.png`, `01-phototext.png` and the rest of that set).
+Hindi captions for these shots are in [the Hindi screenshot folder](assets/screenshots/2.6.1/hi) (`00a-photo-text-edit.png`, `00b-ai-key-accuracy.png`, `01-phototext.png` and the rest of that set).
 
 <details>
-<summary>In-app screens from 2.6.0 (Home, Search, Tools, Files, Compress, Flows)</summary>
+<summary>In-app screens (Home, Search, Tools, Files, Compress, Flows)</summary>
 
 <p align="center">
   <img src="assets/screenshots/2.6.0/01-home.png" width="200" alt="Home with AI recommends">
@@ -232,12 +232,12 @@ Hindi captions for these shots are in [assets/screenshots/2.6.1/hi](assets/scree
 
 </details>
 
-<sub>Rendered from the Docalto 2.6.0 app screens.</sub>
+<sub>Rendered from the Docalto app screens.</sub>
 
 </details>
 
 <details>
-<summary>Docalto 2.1.0 screenshots</summary>
+<summary>Earlier screenshots: themes, study tools and camera</summary>
 
 <p align="center">
   <img src="assets/screenshots/2.1.0/home.png" width="200" alt="Home">
@@ -251,15 +251,15 @@ Hindi captions for these shots are in [assets/screenshots/2.6.1/hi](assets/scree
   <img src="assets/screenshots/2.1.0/themes.png" width="200" alt="Colour themes">
   <img src="assets/screenshots/2.1.0/why.png" width="200" alt="Why choose Docalto">
   <img src="assets/screenshots/2.1.0/why-ai.png" width="200" alt="Online and AI, honestly">
-  <img src="assets/screenshots/2.1.0/whatsnew.png" width="200" alt="What's new in 2.1.0">
+  <img src="assets/screenshots/2.1.0/whatsnew.png" width="200" alt="What's new">
 </p>
 
-<sub>2.1.0 screenshots were taken on a OnePlus 12. The Pro Camera picture is the app's camera screen drawn over a sample invoice.</sub>
+<sub>These screenshots were taken on a OnePlus 12. The Pro Camera picture is the app's camera screen drawn over a sample invoice.</sub>
 
 </details>
 
 <details>
-<summary>Docalto 2.0.1 screenshots</summary>
+<summary>Earlier screenshots: scan and QR</summary>
 
 Light theme
 
@@ -290,13 +290,13 @@ Light theme
 
 </details>
 
-<sub>Screenshots of Docalto 2.0.1 from Google Play, taken on a OnePlus 12: Home, Scan, the next steps after a scan, Edit PDF, the QR link prompt, All Tools, What's new, Settings and About.</sub>
+<sub>Screenshots of Docalto from Google Play, taken on a OnePlus 12: Home, Scan, the next steps after a scan, Edit PDF, the QR link prompt, All Tools, What's new, Settings and About.</sub>
 
 </details>
 
 ## Get Docalto
 
-Docalto **2.6.2** (versionCode 18) is rolling out to **closed testing (Alpha) on Google Play**. Get it from [Google Play](https://play.google.com/store/apps/details?id=com.tordroid.docalto). The website is [docalto.tordroid.com](https://docalto.tordroid.com/). A copy installed from Google Play is signed with the [app signing certificate](#app-signing) above.
+Docalto is rolling out to **closed testing (Alpha) on Google Play**. Get it from [Google Play](https://play.google.com/store/apps/details?id=com.tordroid.docalto). The website is [docalto.tordroid.com](https://docalto.tordroid.com/). A copy installed from Google Play is signed with the [app signing certificate](#app-signing) above.
 
 ### Join testing
 
@@ -318,7 +318,7 @@ Please do **NOT** install the public version; only the test version installed af
 
 ## Requirements
 
-- A 64-bit Android phone or tablet (64-bit ARM), running Android 8.0 or later. Phones and tablets are both supported. 32-bit devices are not supported from 2.6.2.
+- A 64-bit Android phone or tablet (64-bit ARM), running Android 8.0 or later. Phones and tablets are both supported. 32-bit devices are not supported.
 - Memory: minimum 4 GB RAM; 6 GB RAM or more is recommended.
 - Tested on OnePlus 12, OnePlus Nord 4 and OnePlus 15.
 

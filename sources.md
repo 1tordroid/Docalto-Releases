@@ -1,13 +1,13 @@
 # Sources
 
-Collected on **25 November 2026** (Asia/Calcutta, IST) for the Docalto 2.6.0 comparison. Pages were opened with web search and official-page fetches on that date. Store prices and feature lists change; re-check the live page before repeating a number in a new listing.
+Collected on **25 November 2026** (Asia/Calcutta, IST) for the Docalto comparison. Pages were opened with web search and official-page fetches on that date. Store prices and feature lists change; re-check the live page before repeating a number in a new listing.
 
 ## Docalto
 
 - Website: [https://docalto.tordroid.com/](https://docalto.tordroid.com/)
 - Comparison table: [https://docalto.tordroid.com/#compare](https://docalto.tordroid.com/#compare)
 - Play listing: [https://play.google.com/store/apps/details?id=com.tordroid.docalto](https://play.google.com/store/apps/details?id=com.tordroid.docalto)
-- This repository: changelog, screenshots and the 2.6.0 comparison
+- This repository: changelog, screenshots and the comparison
 
 ## Adobe Scan
 
@@ -71,4 +71,4 @@ Collected on **25 November 2026** (Asia/Calcutta, IST) for the Docalto 2.6.0 com
 ## Other pages consulted (not a main table column, or used only as context)
 
 - Wondershare PDFelement Android: [https://pdf.wondershare.com/pdfelement-android/](https://pdf.wondershare.com/pdfelement-android/), [https://pdf.wondershare.com/store/android-individuals.html](https://pdf.wondershare.com/store/android-individuals.html), [https://play.google.com/store/apps/details?id=com.wondershare.pdfelement](https://play.google.com/store/apps/details?id=com.wondershare.pdfelement)
-- Earlier Docalto 2.0.0 comparison (November 2026), reused as a starting map and re-checked: `docs/COMPARISON.md` in the same repository
+- Earlier Docalto comparison (November 2026), reused as a starting map and re-checked: `docs/COMPARISON.md` in the same repository
