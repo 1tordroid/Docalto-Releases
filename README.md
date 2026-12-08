@@ -310,6 +310,11 @@ Please do **NOT** install the public version; only the test version installed af
 
 🙏 Your help only counts, and Docalto can only pass Google Play Console review, if you tap **Become a tester** and download the TEST (testing) version. Please don't tap **Install** on the public version.
 
+<p align="center">
+  <a href="https://www.virustotal.com/gui/url/4898d0439bb68986c07a49ab2a1db1ba877d6ce257e74571f954e1ccf5f8d006"><img alt="Scan this page on VirusTotal" src="https://img.shields.io/badge/VirusTotal-Scan_this_page-394eff?style=for-the-badge&logo=virustotal&logoColor=white"></a>
+  <a href="https://www.virustotal.com/gui/file/afb42f951e03a286fc4c5ddb45ba28eccc108c8d6c4ff8356690951f34128d68"><img alt="Check the Play Store file on VirusTotal" src="https://img.shields.io/badge/VirusTotal-Check_the_Play_Store_file-394eff?style=for-the-badge&logo=virustotal&logoColor=white"></a>
+</p>
+
 ## Requirements
 
 - A 64-bit Android phone or tablet (64-bit ARM), running Android 8.0 or later. Phones and tablets are both supported. 32-bit devices are not supported from 2.6.2.
