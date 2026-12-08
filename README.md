@@ -280,7 +280,11 @@ Please do **NOT** install the public version; only the test version installed af
 
 🙏 Your help only counts, and Docalto can only pass Google Play Console review, if you tap **Become a tester** and download the TEST (testing) version. Please don't tap **Install** on the public version.
 
-Requires Android 8.0 or later.
+## Requirements
+
+- A 64-bit Android phone (64-bit ARM), running Android 8.0 or later.
+- Memory: minimum 4 GB RAM; 6 GB RAM or more is recommended.
+- Tested on OnePlus 12, OnePlus Nord 4 and OnePlus 15.
 
 ## Privacy
 
