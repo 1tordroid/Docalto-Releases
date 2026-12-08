@@ -63,7 +63,7 @@ We compared Docalto against both **leading Android apps** (25 November 2026) and
 
 Full notes: [release-notes/v2.6.2.md](release-notes/v2.6.2.md) · [CHANGELOG.md](CHANGELOG.md)
 
-SHA-256 of the 2.6.2 universal APK (160,176,978 bytes), for checking a copy you were given by Tordroid: `c0a10aec805b55873de1e147d823c70151708d41cebc7839198f8f4c2890bfe3`
+SHA-256 of the 2.6.2 universal APK (160,176,978 bytes), for checking a copy you were given by Tordroid: `afb42f951e03a286fc4c5ddb45ba28eccc108c8d6c4ff8356690951f34128d68`
 
 ## New in 2.6.1
 
