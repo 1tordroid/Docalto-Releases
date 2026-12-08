@@ -312,8 +312,10 @@ Please do **NOT** install the public version; only the test version installed af
 
 <p align="center">
   <a href="https://www.virustotal.com/gui/url/4898d0439bb68986c07a49ab2a1db1ba877d6ce257e74571f954e1ccf5f8d006"><img alt="Scan this page on VirusTotal" src="https://img.shields.io/badge/VirusTotal-Scan_this_page-394eff?style=for-the-badge&logo=virustotal&logoColor=white"></a>
-  <a href="https://www.virustotal.com/gui/file/afb42f951e03a286fc4c5ddb45ba28eccc108c8d6c4ff8356690951f34128d68"><img alt="Check the Play Store file on VirusTotal" src="https://img.shields.io/badge/VirusTotal-Check_the_Play_Store_file-394eff?style=for-the-badge&logo=virustotal&logoColor=white"></a>
+  <a href="https://www.virustotal.com/gui/file/afb42f951e03a286fc4c5ddb45ba28eccc108c8d6c4ff8356690951f34128d68"><img alt="VirusTotal report for the Play Store build" src="https://img.shields.io/badge/VirusTotal-Check_the_Play_Store_file-394eff?style=for-the-badge&logo=virustotal&logoColor=white"></a>
 </p>
+
+<p align="center">Distributed only through Google Play and scanned by Google Play Protect.</p>
 
 ## Requirements
 
