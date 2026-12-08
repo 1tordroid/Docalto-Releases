@@ -1,6 +1,6 @@
 # Docalto compared with leading Android apps and PC software
 
-Factual comparison, not a ranking. Researched 25 November 2026 (Android) and 26 November 2026 (PC), Asia/Calcutta (IST). Staged for the 2.6.1 release; do not publish until the rebuild is ready.
+Factual comparison, not a ranking. Researched 25 November 2026 (Android) and 26 November 2026 (PC), Asia/Calcutta (IST). First published with the 2.6.1 release.
 
 “Only in Docalto” is limited to the leading Android apps compared in November 2026. It is not a claim that no desktop product has a related function. Several desktop products go further as professional PDF or office software. Foxit PDF Editor’s official 2026.2 pages describe Local AI and a customer-configured OpenAI-compatible model. PDF24 Creator is a free Windows toolkit that officially keeps files on the PC.
 
