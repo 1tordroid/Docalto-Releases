@@ -69,6 +69,8 @@ A new look and a calmer way around the app:
 
 Full notes: [latest release notes](release-notes/v2.6.3.md) · [CHANGELOG.md](CHANGELOG.md)
 
+SHA-256 of the current Play-signed universal APK (160,667,597 bytes), for checking a copy you were given by Tordroid: `c67795dbde560ec064d756e72f9e25f3bdb04e609bf91bff956edc59805c20a7` · [VirusTotal report](https://www.virustotal.com/gui/file/c67795dbde560ec064d756e72f9e25f3bdb04e609bf91bff956edc59805c20a7)
+
 ### App signing
 
 The app on Google Play is signed by Google Play with this app signing certificate SHA-256: `B7:59:9C:08:92:2C:8D:E8:2B:DD:31:6A:AC:47:76:D0:18:16:56:AC:29:C8:2E:6E:C6:6F:42:19:87:CE:4E:D6`.
@@ -174,6 +176,7 @@ Please do **NOT** install the public version; only the test version installed af
 
 <p align="center">
   <a href="https://www.virustotal.com/gui/url/4898d0439bb68986c07a49ab2a1db1ba877d6ce257e74571f954e1ccf5f8d006"><img alt="Scan this page on VirusTotal" src="https://img.shields.io/badge/VirusTotal-Scan_this_page-394eff?style=for-the-badge&logo=virustotal&logoColor=white"></a>
+  <a href="https://www.virustotal.com/gui/file/c67795dbde560ec064d756e72f9e25f3bdb04e609bf91bff956edc59805c20a7"><img alt="VirusTotal report for the Play Store build" src="https://img.shields.io/badge/VirusTotal-Check_the_Play_Store_file-394eff?style=for-the-badge&logo=virustotal&logoColor=white"></a>
 </p>
 
 <p align="center">Distributed only through Google Play and scanned by Google Play Protect.</p>
