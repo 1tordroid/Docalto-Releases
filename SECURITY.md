@@ -2,7 +2,7 @@
 
 ## Privacy
 
-Docalto processes documents on your phone. It does not upload, share or collect your documents, and there is no account. The free version shows Google AdMob ads, which may collect device data; Premium has no ads. The full details, including crash reports, Google Play services and on-device AI packs, are in the privacy policy:
+Docalto processes documents on your phone. It does not upload, share or collect your documents, and there is no account. Docalto is free while we build it; ads and optional subscriptions come later. The full details, including crash reports, Google Play services and on-device AI packs, are in the privacy policy:
 
 - Privacy policy: https://docalto.tordroid.com/privacy/
 - Terms: https://docalto.tordroid.com/terms/

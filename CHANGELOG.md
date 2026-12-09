@@ -4,6 +4,25 @@ All user-facing changes to Docalto, newest first. Per-version notes are in [rele
 
 This repository starts at **1.1.0** (versionCode 2), imported on 1 November 2026. There is no 1.0.x tag or version name in the git history. Version codes that shipped under a version name are listed with that name. **1.3.0** was development work on this branch. It was renamed to **2.0.0** before any 1.3.0 release.
 
+## 2.6.3
+
+versionName **2.6.3**, versionCode **19**. 9 December 2026 (Asia/Calcutta, IST).
+
+- New look across the app: five tabs (Home, Scan, My shortcuts, Files, Tools), an Offline pill at the top, the Source Sans 3 typeface and new line icons. Every tool, setting and flow from 2.6.2 is still reachable, and settings and saved data carry over.
+- Home: quick tiles for Scan, Open file, PDF to Word, Edit, Merge, Compress, Sign, QR code and All tools; cards for the free notice, Edit text in photos and the on-phone recommendation with "Why this?"; Recent, Starred and My Documents with a one-line way to continue the last file.
+- Scan: after a scan, Then… lists the next steps (Extract text, Sign, Compress, Merge, Edit, Protect, Edit text, Smart name). Undo this copy removes a scan you do not need, and Save steps as a shortcut starts a shortcut with the scan step. The camera mode row reads Multi-page, Document, ID card and QR & Barcode.
+- Files: one list of sources (this device, Photos, My Documents, Starred, Cloud apps, Sync folder, Find in files), and Recent files with type chips, a sort menu (Recent first, Name, Size), select mode with Share, Star and Remove, and Clear all. The file sheet can now star or unstar a file.
+- Tools: every tool in two columns with section tabs and search. My shortcuts lists ready-made and your own shortcuts with Run and Edit.
+- Viewer: the tools sheet is in sections (Use with this PDF, More with this PDF, All tools by section), including Summary and key points, Audio summary and Smart tools.
+- "Next: you can also…" under every tool now carries the open file into the next tool when that tool takes a file.
+- Every ? button opens a help sheet for that tool: what it does, what works well with it, and whether it runs on the phone or needs your OK to go online, with a link to the three-step guide.
+- Report this answer under AI answers: choose a reason, add a note, keep the report on the phone or send it through an app you pick. Nothing is sent on its own, and the report never includes the file.
+- Free while we build: a dismissible Home card, a Settings section and an About row lead to a page that explains that Docalto is free while it is developed and improved, and that ads and optional subscriptions are planned for later. The old shop page and the "Free today" counters are hidden while every tool is free; the billing and ad code stays in place, switched off.
+- Names: Flow is now My shortcuts everywhere, Audio overview is Audio summary, Cloud folders is Cloud apps. No crown or Pro badges remain.
+- Hindi: one spelling for PDF and फ़ाइल, "कनवर्ट करें" for Convert and "बदलें" only for Change, and "सबसे छोटी फ़ाइल".
+- Fixes: Extract text and the other text-reading tools no longer crash in the Google Play build, and barcode scanning, translation and handwriting start reliably there too. Changing the app language no longer closes the app. Tapping the label of Improve results with online data, of the per-feature online rows and of App lock now flips the switch. App lock on a phone without a screen lock asks you to set a Docalto PIN. Long tool titles, such as Ask this PDF, step down in size instead of being cut off.
+- Licences list Source Sans 3 (SIL Open Font License 1.1) and the Spectrum 2 workflow icons (Apache License 2.0).
+
 ## 2.6.2
 
 versionName **2.6.2**, versionCode **18**. 8 December 2026 (Asia/Calcutta, IST).

@@ -6,7 +6,8 @@
 
 <p align="center">
   <b>Edit text in PDF photos. Keep the original look.</b><br>
-  Turn on Online AI when you want it — it stays off until you allow it. Bring your own key for Gemini, Claude, OpenAI, Grok, or an OpenAI-compatible model. 75 tools, on your phone. No account. No upload. Developed by Tordroid · GitHub: <a href="https://github.com/1tordroid">1tordroid</a> (https://github.com/1tordroid) · <a href="https://tordroid.com">https://tordroid.com</a>.
+  Turn on Online AI when you want it. It stays off until you allow it. Bring your own key for Gemini, Claude, OpenAI, Grok, or an OpenAI-compatible model. 75 tools, on your phone. No account. No upload.<br>
+  Developed by Tordroid · GitHub: <a href="https://github.com/1tordroid">1tordroid</a> · <a href="https://tordroid.com">tordroid.com</a>
 </p>
 
 <p align="center">
@@ -32,10 +33,12 @@
 </p>
 
 1. **Edit text in photos.** Change words in a scanned page or a photo in your PDF, and keep the original font, size and colour. OCR and inpainting run on the phone.
-2. **Online AI, off until you allow it.** A switch covers AI, translation and cloud tools. When you turn it on, AI can step into tools, flows and search.
+2. **Online AI, off until you allow it.** A switch covers AI, translation and cloud tools. When you turn it on, AI can step into tools, shortcuts and search.
 3. **Your own AI key.** Gemini, Claude, OpenAI, Grok (xAI), or an OpenAI-compatible model. Keys stay encrypted on the phone. No Docalto account, and documents are not uploaded.
 
-The rest of the Docalto toolkit, including Flow, backup, the update check and 75 All Tools entries, is listed below.
+The rest of the Docalto toolkit, including My shortcuts, backup, the update check and all 75 tools, is listed below.
+
+> **Docalto is free while we build it.** We are developing it and making it better. Ads and optional subscriptions come later.
 
 > This repository holds Docalto's release notes, changelog, comparison and screenshots. It has **no source code, no keys and no APKs**. Get the app from [Google Play](https://play.google.com/store/apps/details?id=com.tordroid.docalto) or [docalto.tordroid.com](https://docalto.tordroid.com/).
 
@@ -43,69 +46,32 @@ The rest of the Docalto toolkit, including Flow, backup, the update check and 75
 
 Docalto is an offline-first PDF toolkit and document scanner for Android. There is no account, and documents are not uploaded unless you turn on an online feature.
 
-We compared Docalto against both **leading Android apps** (25 November 2026) and **leading PC software** (26 November 2026: Acrobat Pro, FineReader PDF, Foxit PDF Editor, PDFelement, Nitro PDF Pro, PDF24 Creator, WPS Office and Microsoft 365 Word):
+We compared Docalto against both **leading Android apps** (25 November 2026) and **leading PC software** (26 November 2026: FineReader PDF, Foxit PDF Editor, PDFelement, Nitro PDF Pro, PDF24 Creator, WPS Office and Microsoft 365 Word):
 
-- **Where PC tools go further:** Acrobat Pro, FineReader PDF, Foxit, PDFelement and Nitro go further as professional desktop PDF or OCR editors; WPS Office and Microsoft 365 Word are fuller office suites. Foxit's official 2026.2 pages describe Local AI on the device and a customer-configured OpenAI-compatible model. PDF24 Creator is a free Windows toolkit that officially keeps files on the PC, with no account.
+- **Where PC tools go further:** FineReader PDF, Foxit, PDFelement and Nitro go further as professional desktop PDF or OCR editors; WPS Office and Microsoft 365 Word are fuller office suites. Foxit's official 2026.2 pages describe Local AI on the device and a customer-configured OpenAI-compatible model. PDF24 Creator is a free Windows toolkit that officially keeps files on the PC, with no account.
 - **What stands for Docalto on Android:** Among the leading Android apps we compared in November 2026, we did not find this on-device combination: photo-text editing, Online AI off until you allow it with your own key (Gemini, Claude, OpenAI, Grok, or OpenAI-compatible), File Rescue and rare image formats, a labelled fill ("Filled in, not recovered"), and offline signature checks against India's CCA roots.
 
 “Only in Docalto” stays limited to the compared Android apps, not desktop software. Full sourced tables and URLs: [COMPARISON.md](COMPARISON.md). Docalto has no iOS or desktop app and no cloud sync.
 
 ## What's new
 
-- **Word, Excel and PowerPoint open with their real layout.** Pages, headers and footers, tables, bullets, shapes and footnotes in Word; dates, number formats, colours, borders and merged cells in Excel; backgrounds, pictures, shapes, tables and text in place on slides. A file that cannot be laid out opens in the plain reader as before.
-- **Saving after an edit works again** for PDFs that open without a password but limit changes. The saved file keeps the same protection, and a failed save shows a short message in your language.
-- **Edit text in photos & scans** starts with **Capture** and **Select file**, and edited words blend in better (original letter weight, sharpened edge and grain).
-- **64-bit only, much smaller:** the universal APK is about 160 MB instead of 211 MB; a typical 64-bit phone downloads about 28 MB from Google Play.
-- **Safer Word to PDF** (docx-preview 0.4.1, strict page policy, unsafe links removed) and updated libraries: Bouncy Castle 1.87, AndroidX Biometric 1.4.0, Lifecycle 2.11.1, ML Kit GenAI prompt 1.0.0.
-- **Update notice** for copies installed from outside Google Play. Play installs keep updating through Play.
-- Cleaner tool screens, and What's new in all 15 app languages.
+A new look and a calmer way around the app:
 
-Full notes: [latest release notes](release-notes/v2.6.2.md) · [CHANGELOG.md](CHANGELOG.md)
+- **Five tabs: Home, Scan, My shortcuts, Files and Tools.** An Offline pill sits at the top, with a new typeface and new line icons. Every tool and every setting is still there, and your settings and saved data carry over.
+- **Home** has quick tiles (Scan, Open file, PDF to Word, Edit, Merge, Compress, Sign, QR code, All tools), the on-phone recommendation with "Why this?", and Recent, Starred and My Documents with a one-line way to continue your last file.
+- **After a scan, pick the next step:** Extract text, Sign, Compress, Merge, Edit, Protect, Edit text or Smart name. Undo this copy removes a scan you do not need, and Save steps as a shortcut keeps your routine.
+- **Files:** one list of sources (this device, Photos, My Documents, Starred, Cloud apps, a sync folder and Find in files). Star files, sort recent files and clear the list.
+- **Tools:** all 75 in two columns with section tabs and search. **My shortcuts** has ready-made and your own shortcuts, each with Run and Edit.
+- **A ? button on every tool** explains what it does, what works well with it, and whether it runs on the phone or needs your OK to go online.
+- **Report this answer** under AI answers: pick a reason, add a note, and keep the report on the phone or send it through an app you choose. Nothing is sent on its own, and the report never includes your file.
+- **Free while we build.** Ads and optional subscriptions come later.
+- **Fixes:** text reading, barcode scanning, translation and handwriting start reliably in the Google Play build, and changing the app language no longer closes the app.
 
-SHA-256 of the current Play-signed universal APK (160,205,713 bytes), for checking a copy you were given by Tordroid: `afb42f951e03a286fc4c5ddb45ba28eccc108c8d6c4ff8356690951f34128d68` · [VirusTotal report](https://www.virustotal.com/gui/file/afb42f951e03a286fc4c5ddb45ba28eccc108c8d6c4ff8356690951f34128d68) (0 detections)
-
-### Earlier changes
-
-- **Android + PC comparison** in Why choose Docalto, notes, and [COMPARISON.md](COMPARISON.md).
-- **All screens in 15 app languages**, including Marathi, Gujarati, Bengali, Punjabi, Odia, Tamil, Telugu, Kannada, Malayalam, Arabic, Urdu, Russian and Simplified Chinese alongside English and Hindi.
-- **Friendlier Terms of use** (Good to know, Our responsibility, If these terms change), keeping the same legal effect.
+Full notes: [latest release notes](release-notes/v2.6.3.md) · [CHANGELOG.md](CHANGELOG.md)
 
 ### App signing
 
 The app on Google Play is signed by Google Play with this app signing certificate SHA-256: `B7:59:9C:08:92:2C:8D:E8:2B:DD:31:6A:AC:47:76:D0:18:16:56:AC:29:C8:2E:6E:C6:6F:42:19:87:CE:4E:D6`.
-
-### Earlier changes: redesign
-
-- **Edit text in photos:** change words in a scanned page or a photo in your PDF, and keep the original font, size and colour. OCR and inpainting run on the phone. Style reading is available when Online mode is on.
-- **Online AI, off until you allow it:** a switch on Home and in Settings covers AI, translation and cloud tools. When you turn it on, AI can step into tools, flows and search.
-- **Your own AI key:** Gemini, Claude, OpenAI, Grok (xAI), or an OpenAI-compatible model. The model list is fetched live. Keys stay encrypted on the phone. No Docalto account.
-- A cleaner Home, Files, Tools and Settings, in light or dark, with the phone's font on by default.
-- AI recommends the next step for a recent file, worked out on the phone. "Why this?" explains it. Compress can suggest a level with a before and after size.
-- Search every tool, file, recent and flow by voice or text.
-- A Home widget for Quick Scan and Recent files, and app shortcuts for Scan, Edit image text and Search.
-- An encrypted local copy of your work in Documents/Docalto, which you can restore after a reinstall.
-- 75 tools in All Tools. When you are online, Docalto checks Google Play for updates. If a newer version exists, or no check has succeeded for 45 days, it asks you to update first. Your files are never touched by this.
-
-
-### Earlier changes: themes, study tools and camera
-
-- **Seven colour themes**, and **Recent** at the bottom of Home with View more. Settings is one tap away on every tab.
-- **Study tools:** flashcards, a quiz and an outline made on the phone from a PDF.
-- **Text reading for 11 more languages**, including Arabic, Urdu, Bengali, Tamil, Telugu and Russian, after a one-time download.
-- **Pro Camera** with Macro, Night and adjustable corners.
-- **Measure, Reading view, fillable forms, Pictures in PDF, Web page to PDF**, a visual Compare report and review file (XFDF) import.
-- **PDF to Word, Excel and PowerPoint** export every page.
-- Root or hook frameworks on the phone no longer stop the app; only tampering with Docalto does.
-- What's new and Why Docalto in all 15 app languages.
-
-### Earlier changes: scan and QR
-
-- **Scan button** in the middle of the bottom bar (Home, My Files, Scan, All Tools, Flow). Scan a document straight to PDF at full quality, or scan a **QR code or barcode**.
-- **Next steps after a scan:** save as PDF, extract text, sign, compress, merge, edit, protect or share. A finished file from any tool goes straight into the next tool.
-- **Links from codes ask first:** the full link is shown with Open, Copy or Cancel. Scanned codes are kept in a history on the phone.
-- **Works without Google Play services:** LineageOS, AOSP and other de-Googled phones get an in-app camera scanner for documents and codes. Only then does Docalto ask for the camera.
-- **Voice search** with a mic button, and a **What's new** screen in Settings with a Why Docalto card.
-- **Fixes:** Play installs on Android 17 no longer say "modified copy"; PDFs from many photos save again at full original quality; tapping a tool no longer reads its name aloud; the related tools strip no longer covers Edit PDF labels on smaller screens.
 
 All versions: [CHANGELOG.md](CHANGELOG.md) · [Releases](https://github.com/1tordroid/Docalto-Releases/releases)
 
@@ -114,7 +80,7 @@ All versions: [CHANGELOG.md](CHANGELOG.md) · [Releases](https://github.com/1tor
 **Scan and QR**
 - Scan documents, books, ID and business cards to PDF at full quality; whiteboard filter, ID front and back on one page, business card to contact.
 - QR codes and barcodes from the camera, a gallery photo or inside PDFs. Open links, email, phone, UPI and maps in one tap, or copy the contents.
-- Next steps after every scan, and an in-app scanner for phones without Google Play services.
+- Next steps after every scan, Undo this copy, and an in-app scanner for phones without Google Play services.
 
 **Read**
 - Pinch and double-tap zoom, sharp up to 10×. Go to page, thumbnails, contents, bookmarks, search inside the PDF.
@@ -135,11 +101,11 @@ All versions: [CHANGELOG.md](CHANGELOG.md) · [Releases](https://github.com/1tor
 
 **Smart tools and Online AI**
 - Summary and Ask this PDF, key info (dates, amounts, invoice numbers), auto-redact personal details, read handwriting, OCR and translate on the phone, smart file names.
-- When you turn Online mode on, AI can step into tools, flows and search. Use your own key for Gemini, Claude, OpenAI, Grok, or an OpenAI-compatible model.
+- When you turn Online mode on, AI can step into tools, shortcuts and search. Use your own key for Gemini, Claude, OpenAI, Grok, or an OpenAI-compatible model.
 
-**Flow and My Files**
-- Flow runs several tools on one file, with ready-made flows and your own.
-- My Files: one library for your documents, find words across recent PDFs.
+**My shortcuts and Files**
+- My shortcuts run several tools on one file with a single tap, ready-made or your own.
+- Files: one library for your documents, Starred files, cloud apps, a sync folder, and Find in files for words across recent PDFs.
 
 **Almost any picture**
 - JPG, PNG, WebP, GIF, HEIC, AVIF, JPEG 2000, JPEG XL, every TIFF page, Photoshop, SVG, EMF, WMF, camera RAW previews and older professional formats. File Rescue for damaged files. A fill for a cut picture is always marked "Filled in, not recovered".
@@ -150,149 +116,46 @@ All versions: [CHANGELOG.md](CHANGELOG.md) · [Releases](https://github.com/1tor
 
 **Your look**
 - Light, dark, AMOLED black or follow your phone; wallpaper colours on Android 12+; seven home-screen icons. 15 languages.
+- A ? help button on every tool, and Report this answer for AI answers.
 
 ## Screenshots
 
-What changed in the latest release
+<p align="center">Real screens from the app, with sample documents.</p>
 
 <p align="center">
-  <img src="assets/screenshots/2.6.2/en/photo-text-start.png" width="460" alt="Edit text in photos and scans, before and after: Capture and Select file">
-  <img src="assets/screenshots/2.6.2/en/photo-text-blend.jpg" width="260" alt="A word in a photo of a sign: original, earlier edit, latest edit">
+  <img src="assets/screenshots/en/01_home.png" width="200" alt="Home: quick tiles, the free-while-we-build notice, Recent, Starred and My Documents">
+  <img src="assets/screenshots/en/02_scan.png" width="200" alt="Scan: scan a document, use Pro Camera, or scan a QR code or barcode">
+  <img src="assets/screenshots/en/03_my_shortcuts.png" width="200" alt="My shortcuts: ready-made and your own, each with Run">
+  <img src="assets/screenshots/en/04_files.png" width="200" alt="Files: this device, Photos, My Documents, Starred, cloud apps, a sync folder and Find in files">
 </p>
 
 <p align="center">
-  <img src="assets/screenshots/2.6.2/en/docx-tables-pages.png" width="200" alt="A Word document laid out as pages, with headings and tables">
-  <img src="assets/screenshots/2.6.2/en/docx-numbered-lists.png" width="280" alt="A Word document with numbered and lettered lists">
-  <img src="assets/screenshots/2.6.2/en/pptx-slides.png" width="200" alt="PowerPoint slides shown as slides">
-  <img src="assets/screenshots/2.6.2/en/pptx-themes.png" width="200" alt="PowerPoint slides with solid and gradient backgrounds">
-</p>
-
-<sub>The Word and PowerPoint samples are Apache POI test documents, laid out by Docalto's page engine on a computer; on-phone captures of the new viewer follow in the next screenshot update.</sub>
-
-Highlights
-
-<p align="center">
-  <img src="assets/screenshots/2.6.1/en/00a-photo-text-edit.png" width="220" alt="Before and after editing text inside a PDF photo, keeping the original font, size, colour and style">
-  <img src="assets/screenshots/2.6.1/en/00b-ai-key-accuracy.png" width="220" alt="Settings API key and three-step accuracy comparison: Offline, Online, Your AI API">
-</p>
-
-<p align="center">
-  <img src="assets/screenshots/2.6.1/en/01-phototext.png" width="180" alt="Edit text in a photo inside a PDF, keeping the original look">
-  <img src="assets/screenshots/2.6.1/en/02-online-ai.png" width="180" alt="Online AI stays off until you allow it, and can help in tools and search">
-  <img src="assets/screenshots/2.6.1/en/03-api-key.png" width="180" alt="Bring your own Gemini, Claude, OpenAI or Grok key">
-  <img src="assets/screenshots/2.6.1/en/04-recommends.png" width="180" alt="AI recommends the next step for a recent file">
-</p>
-
-<p align="center">
-  <img src="assets/screenshots/2.6.1/en/05-search.png" width="180" alt="Search tools, files, recents and flows by voice or text">
-  <img src="assets/screenshots/2.6.1/en/06-tools-flows.png" width="180" alt="All Tools and Flows">
-  <img src="assets/screenshots/2.6.1/en/07-privacy-backup.png" width="180" alt="Offline work with an encrypted local backup">
-  <img src="assets/screenshots/2.6.1/en/08-comparison.png" width="180" alt="How Docalto compares with leading Android apps and PC software, November 2026">
-</p>
-
-<p align="center">
-  <img src="assets/screenshots/2.6.1/en/09-highlights.png" width="180" alt="The three highlights">
-  <img src="assets/screenshots/2.6.1/en/10-home.png" width="180" alt="The Studio Clean Home screen">
-  <img src="assets/screenshots/2.6.1/en/11-widgets.png" width="180" alt="Home screen widgets and app shortcuts">
-</p>
-
-Hindi captions for these shots are in [the Hindi screenshot folder](assets/screenshots/2.6.1/hi) (`00a-photo-text-edit.png`, `00b-ai-key-accuracy.png`, `01-phototext.png` and the rest of that set).
-
-<details>
-<summary>In-app screens (Home, Search, Tools, Files, Compress, Flows)</summary>
-
-<p align="center">
-  <img src="assets/screenshots/2.6.0/01-home.png" width="200" alt="Home with AI recommends">
-  <img src="assets/screenshots/2.6.0/02-search.png" width="200" alt="Search by voice or text">
-  <img src="assets/screenshots/2.6.0/03-tools.png" width="200" alt="All tools">
-  <img src="assets/screenshots/2.6.0/04-files.png" width="200" alt="Files">
-</p>
-
-<p align="center">
-  <img src="assets/screenshots/2.6.0/05-compress-tip.png" width="200" alt="My recommendation on Compress">
-  <img src="assets/screenshots/2.6.0/06-flows.png" width="200" alt="Flows">
-  <img src="assets/screenshots/2.6.0/07-home-dark.png" width="200" alt="Home, dark theme">
+  <img src="assets/screenshots/en/05_tools.png" width="200" alt="Tools: all 75 in two columns, with section tabs and search">
+  <img src="assets/screenshots/en/06_pdf_viewer.png" width="200" alt="The PDF viewer with the tools bar">
+  <img src="assets/screenshots/en/07_compress_pdf.png" width="200" alt="Compress PDF, with the ? help button and next steps">
+  <img src="assets/screenshots/en/08_settings.png" width="200" alt="Settings: your own API key, the online data switch and appearance">
 </p>
 
 <details>
-<summary>हिन्दी में (Hindi in-app screens)</summary>
+<summary>हिन्दी में (Hindi screens)</summary>
 
 <p align="center">
-  <img src="assets/screenshots/2.6.1/hi/01-home.png" width="200" alt="Home with AI recommends, Hindi">
-  <img src="assets/screenshots/2.6.1/hi/02-search.png" width="200" alt="Search by voice or text, Hindi">
-  <img src="assets/screenshots/2.6.1/hi/03-tools.png" width="200" alt="All tools, Hindi">
-  <img src="assets/screenshots/2.6.1/hi/04-files.png" width="200" alt="Files, Hindi">
+  <img src="assets/screenshots/hi/01_home.png" width="200" alt="Home, in Hindi">
+  <img src="assets/screenshots/hi/02_scan.png" width="200" alt="Scan, in Hindi">
+  <img src="assets/screenshots/hi/03_my_shortcuts.png" width="200" alt="My shortcuts, in Hindi">
+  <img src="assets/screenshots/hi/04_files.png" width="200" alt="Files, in Hindi">
 </p>
 
 <p align="center">
-  <img src="assets/screenshots/2.6.1/hi/05-compress-tip.png" width="200" alt="My recommendation on Compress, Hindi">
-  <img src="assets/screenshots/2.6.1/hi/06-flows.png" width="200" alt="Flows, Hindi">
-  <img src="assets/screenshots/2.6.1/hi/07-home-dark.png" width="200" alt="Home, dark theme, Hindi">
+  <img src="assets/screenshots/hi/05_tools.png" width="200" alt="Tools, in Hindi">
+  <img src="assets/screenshots/hi/06_pdf_viewer.png" width="200" alt="The PDF viewer, in Hindi">
+  <img src="assets/screenshots/hi/07_compress_pdf.png" width="200" alt="Compress PDF, in Hindi">
+  <img src="assets/screenshots/hi/08_settings.png" width="200" alt="Settings, in Hindi">
 </p>
 
 </details>
 
-<sub>Rendered from the Docalto app screens.</sub>
-
-</details>
-
-<details>
-<summary>Earlier screenshots: themes, study tools and camera</summary>
-
-<p align="center">
-  <img src="assets/screenshots/2.1.0/home.png" width="200" alt="Home">
-  <img src="assets/screenshots/2.1.0/recent.png" width="200" alt="Recent files at the bottom of Home, with View more">
-  <img src="assets/screenshots/2.1.0/study.png" width="200" alt="Study tools: flashcards">
-  <img src="assets/screenshots/2.1.0/ocr.png" width="200" alt="Text reading in more scripts">
-</p>
-
-<p align="center">
-  <img src="assets/screenshots/2.1.0/camera.png" width="200" alt="Pro Camera with Macro and Night">
-  <img src="assets/screenshots/2.1.0/themes.png" width="200" alt="Colour themes">
-  <img src="assets/screenshots/2.1.0/why.png" width="200" alt="Why choose Docalto">
-  <img src="assets/screenshots/2.1.0/why-ai.png" width="200" alt="Online and AI, honestly">
-  <img src="assets/screenshots/2.1.0/whatsnew.png" width="200" alt="What's new">
-</p>
-
-<sub>These screenshots were taken on a OnePlus 12. The Pro Camera picture is the app's camera screen drawn over a sample invoice.</sub>
-
-</details>
-
-<details>
-<summary>Earlier screenshots: scan and QR</summary>
-
-Light theme
-
-<p align="center">
-  <img src="assets/screenshots/home-light.png" width="200" alt="Home with the Scan button in the bottom bar">
-  <img src="assets/screenshots/scan-light.png" width="200" alt="Scan: a document to PDF, or a QR code or barcode">
-  <img src="assets/screenshots/afterscan-light.png" width="200" alt="After a scan: save as PDF, extract text, sign, compress and more">
-  <img src="assets/screenshots/edit-light.png" width="200" alt="Edit PDF: tap any outlined text to change it">
-</p>
-
-<p align="center">
-  <img src="assets/screenshots/link-light.png" width="200" alt="A scanned link asks before it opens">
-  <img src="assets/screenshots/tools-light.png" width="200" alt="All Tools, grouped by job">
-  <img src="assets/screenshots/whatsnew-light.png" width="200" alt="What's new, with the Why Docalto card">
-  <img src="assets/screenshots/settings-light.png" width="200" alt="Settings">
-  <img src="assets/screenshots/about-light.png" width="200" alt="About: Tordroid, Visit website, Contact support">
-</p>
-
-<details>
-<summary>Dark theme</summary>
-
-<p align="center">
-  <img src="assets/screenshots/home-dark.png" width="200" alt="Home, dark theme">
-  <img src="assets/screenshots/afterscan-dark.png" width="200" alt="After a scan, dark theme">
-  <img src="assets/screenshots/edit-dark.png" width="200" alt="Edit PDF, dark theme">
-  <img src="assets/screenshots/settings-dark.png" width="200" alt="Settings, dark theme">
-</p>
-
-</details>
-
-<sub>Screenshots of Docalto from Google Play, taken on a OnePlus 12: Home, Scan, the next steps after a scan, Edit PDF, the QR link prompt, All Tools, What's new, Settings and About.</sub>
-
-</details>
+<sub>Screens show sample files, not personal documents. Google Play and the Google Play logo are trademarks of Google LLC.</sub>
 
 ## Get Docalto
 
@@ -311,7 +174,6 @@ Please do **NOT** install the public version; only the test version installed af
 
 <p align="center">
   <a href="https://www.virustotal.com/gui/url/4898d0439bb68986c07a49ab2a1db1ba877d6ce257e74571f954e1ccf5f8d006"><img alt="Scan this page on VirusTotal" src="https://img.shields.io/badge/VirusTotal-Scan_this_page-394eff?style=for-the-badge&logo=virustotal&logoColor=white"></a>
-  <a href="https://www.virustotal.com/gui/file/afb42f951e03a286fc4c5ddb45ba28eccc108c8d6c4ff8356690951f34128d68"><img alt="VirusTotal report for the Play Store build" src="https://img.shields.io/badge/VirusTotal-Check_the_Play_Store_file-394eff?style=for-the-badge&logo=virustotal&logoColor=white"></a>
 </p>
 
 <p align="center">Distributed only through Google Play and scanned by Google Play Protect.</p>
@@ -324,7 +186,7 @@ Please do **NOT** install the public version; only the test version installed af
 
 ## Privacy
 
-Viewing, editing, converting, scanning, OCR and translation run on the device. Docalto does not upload, share or collect your documents unless you turn on an online feature and agree, and there is no account. The free version shows Google AdMob ads, which may collect device data; Premium has no ads. Full details: [privacy policy](https://docalto.tordroid.com/privacy/) · [terms](https://docalto.tordroid.com/terms/) · [SECURITY.md](SECURITY.md).
+Viewing, editing, converting, scanning, OCR and translation run on the device. Docalto does not upload, share or collect your documents unless you turn on an online feature and agree, and there is no account. Docalto is free while we build it; ads and optional subscriptions come later. Full details: [privacy policy](https://docalto.tordroid.com/privacy/) · [terms](https://docalto.tordroid.com/terms/) · [SECURITY.md](SECURITY.md).
 
 ## Support
 
