@@ -13,15 +13,14 @@
 <p align="center">
   <a href="https://play.google.com/apps/testing/com.tordroid.docalto"><img alt="Get it on Google Play" src="https://img.shields.io/badge/Google_Play-Get_it-414141?style=for-the-badge&logo=googleplay&logoColor=white"></a>
   <a href="https://play.google.com/apps/testing/com.tordroid.docalto"><img alt="Join testing" src="https://img.shields.io/badge/Join-testing-c6e34a?style=for-the-badge"></a>
-  <a href="https://play.google.com/store/apps/details?id=com.tordroid.docalto"><img alt="Play Store listing" src="https://img.shields.io/badge/Play_Store-listing-414141?style=for-the-badge&logo=googleplay&logoColor=white"></a>
-  <a href="https://github.com/1tordroid/Docalto-Releases/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/1tordroid/Docalto-Releases?label=latest&color=c6e34a&style=for-the-badge"></a>
+  <a href="https://play.google.com/apps/testing/com.tordroid.docalto"><img alt="Google Play (testing)" src="https://img.shields.io/badge/Google_Play-testing-414141?style=for-the-badge&logo=googleplay&logoColor=white"></a>
   <img alt="Android 8+" src="https://img.shields.io/badge/Android-8%2B-3ddc84?style=for-the-badge&logo=android&logoColor=white">
   <a href="https://docalto.tordroid.com/"><img alt="Website" src="https://img.shields.io/badge/website-docalto.tordroid.com-1d1d1b?style=for-the-badge"></a>
 </p>
 
 <p align="center">
   <a href="https://play.google.com/apps/testing/com.tordroid.docalto"><b>Get it on Google Play</b></a> ·
-  <a href="https://play.google.com/store/apps/details?id=com.tordroid.docalto">Play Store listing</a> ·
+  <a href="https://play.google.com/apps/testing/com.tordroid.docalto">Google Play (testing)</a> ·
   <a href="#join-testing">Join testing</a> ·
   <a href="https://docalto.tordroid.com/">Website</a> ·
   <a href="COMPARISON.md">Compare</a> ·
@@ -36,7 +35,7 @@
 
 **Docalto** is a free, offline **PDF reader and PDF editor for Android** that also works as a **document scanner**, **PDF compressor**, **PDF converter**, **OCR** (text from images) and **QR code and barcode scanner**. Read, view, edit, annotate, merge, split, compress, resize, convert (image to PDF, JPG to PDF, PDF to Word, Word to PDF), sign and e-sign, fill forms, add a watermark, password-protect or unlock a PDF, all on your phone, with **no PC needed** and no upload. It is an offline, no-account **alternative to Adobe Acrobat, CamScanner, iLovePDF, Smallpdf and WPS PDF** for everyday PDF work on Android. Docalto is in 15 app languages, including Hindi and 10 other languages widely used in India.
 
-Download: [Google Play](https://play.google.com/store/apps/details?id=com.tordroid.docalto) · Website: [docalto.tordroid.com](https://docalto.tordroid.com/)
+Download: [Google Play (testing)](https://play.google.com/apps/testing/com.tordroid.docalto) · Website: [docalto.tordroid.com](https://docalto.tordroid.com/)
 
 1. **Edit text in photos.** Change words in a scanned page or a photo in your PDF, and keep the original font, size and colour. OCR and inpainting run on the phone.
 2. **Online AI, off until you allow it.** A switch covers AI, translation and cloud tools. When you turn it on, AI can step into tools, shortcuts and search.
@@ -46,7 +45,7 @@ The rest of the Docalto toolkit, including My shortcuts, backup, the update chec
 
 > **Docalto is free while we build it.** We are developing it and making it better. Ads and optional subscriptions come later.
 
-> This repository holds Docalto's release notes, changelog, comparison and screenshots. It has **no source code, no keys and no APKs**. Get the app from [Google Play](https://play.google.com/store/apps/details?id=com.tordroid.docalto) or [docalto.tordroid.com](https://docalto.tordroid.com/).
+> This repository holds Docalto's release notes, changelog, comparison and screenshots. It has **no source code, no keys and no APKs**. Get the app from [Google Play (testing)](https://play.google.com/apps/testing/com.tordroid.docalto) or [docalto.tordroid.com](https://docalto.tordroid.com/).
 
 ## Why Docalto (Android & PC comparison)
 
@@ -185,7 +184,7 @@ Compare Docalto with popular PDF and scanner apps: [Docalto vs Adobe Acrobat](ht
 
 ## Get Docalto
 
-Docalto is rolling out to **closed testing (Alpha) on Google Play**. Get it from [Google Play](https://play.google.com/store/apps/details?id=com.tordroid.docalto). The website is [docalto.tordroid.com](https://docalto.tordroid.com/). A copy installed from Google Play is signed with the [app signing certificate](#app-signing) above.
+Docalto is rolling out to **closed testing (Alpha) on Google Play**. Get it from [Google Play (testing)](https://play.google.com/apps/testing/com.tordroid.docalto). The website is [docalto.tordroid.com](https://docalto.tordroid.com/). A copy installed from Google Play is signed with the [app signing certificate](#app-signing) above.
 
 ### Join testing
 
