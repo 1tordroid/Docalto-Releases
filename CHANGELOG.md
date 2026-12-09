@@ -4,6 +4,18 @@ All user-facing changes to Docalto, newest first. Per-version notes are in [rele
 
 This repository starts at **1.1.0** (versionCode 2), imported on 1 November 2026. There is no 1.0.x tag or version name in the git history. Version codes that shipped under a version name are listed with that name. **1.3.0** was development work on this branch. It was renamed to **2.0.0** before any 1.3.0 release.
 
+## 2.6.4
+
+versionName **2.6.4**, versionCode **20**. 9 December 2026 (Asia/Calcutta, IST).
+
+- **New: Search by everyday words.** Search finds tools by everyday words as well as their names: "shrink", "reduce size" or "chhota" finds Compress, "join" finds Merge, "photo to pdf" finds Images to PDF. Every tool has its own search words in English and Hindi (Hindi typed in Devanagari or in English letters), and the most used tools have them in every app language. English words always work, whatever the app language. Tools whose names match still come first.
+- **New: Settings in search.** Search finds every setting. A new Settings filter in the search, and tapping a setting opens Settings showing that setting.
+- **Fixed: Indian-language text fixed.** Fixed text in Kannada, Malayalam, Gujarati, Telugu, Odia, Punjabi and Tamil: 75 lines had letters from other scripts or stray English words mixed in (for example "Open Google Play" in Telugu). Each now reads as a proper sentence in its own script.
+- **Fixed: Clear, centred launch screen.** The launch screen shows the Docalto tile in the centre with DOCALTO by Tordroid at the bottom, clear in light and dark theme, on Android 12 and later and on Android 8 to 11. The optional screen saver no longer appears when you come back to the app, and its logo is easier to see.
+- **Fixed: What's new never blank.** What's new is no longer blank in the Play build: the release build kept the notes file but could not read it. It now always shows this version, with a fallback and the link to the full list if the notes cannot be read, and has a new look: a version header with counts, and one card per change.
+- **Fixed: Pop-up says “shortcuts”.** The 2.6 What's new pop-up says shortcuts instead of flows, in every language.
+- **Quality checks: Tests and checks.** Tests: a check that every language uses its own script, a check that no screen says flow, search tests, a test for Report this answer, and checks for the launch screen and the What's new notes.
+
 ## 2.6.3
 
 versionName **2.6.3**, versionCode **19**. 9 December 2026 (Asia/Calcutta, IST).

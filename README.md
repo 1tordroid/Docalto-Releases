@@ -57,21 +57,18 @@ We compared Docalto against both **leading Android apps** (25 November 2026) and
 
 ## What's new
 
-A new look and a calmer way around the app:
+A clearer launch, better search and fixed Indian-language text:
 
-- **Five tabs: Home, Scan, My shortcuts, Files and Tools.** An Offline pill sits at the top, with a new typeface and new line icons. Every tool and every setting is still there, and your settings and saved data carry over.
-- **Home** has quick tiles (Scan, Open file, PDF to Word, Edit, Merge, Compress, Sign, QR code, All tools), the on-phone recommendation with "Why this?", and Recent, Starred and My Documents with a one-line way to continue your last file.
-- **After a scan, pick the next step:** Extract text, Sign, Compress, Merge, Edit, Protect, Edit text or Smart name. Undo this copy removes a scan you do not need, and Save steps as a shortcut keeps your routine.
-- **Files:** one list of sources (this device, Photos, My Documents, Starred, Cloud apps, a sync folder and Find in files). Star files, sort recent files and clear the list.
-- **Tools:** all 75 in two columns with section tabs and search. **My shortcuts** has ready-made and your own shortcuts, each with Run and Edit.
-- **A ? button on every tool** explains what it does, what works well with it, and whether it runs on the phone or needs your OK to go online.
-- **Report this answer** under AI answers: pick a reason, add a note, and keep the report on the phone or send it through an app you choose. Nothing is sent on its own, and the report never includes your file.
-- **Free while we build.** Ads and optional subscriptions come later.
-- **Fixes:** text reading, barcode scanning, translation and handwriting start reliably in the Google Play build, and changing the app language no longer closes the app.
+- **Search by everyday words.** Type shrink, join or photo to pdf and Docalto finds the tool. Hindi works typed in Devanagari or in English letters, and English words work in every app language.
+- **Settings are in search.** A new Settings filter, and tapping a setting opens Settings showing that row.
+- **Indian-language text fixed** in Kannada, Malayalam, Gujarati, Telugu, Odia, Punjabi and Tamil: 75 lines now read as proper sentences in their own script.
+- **A clear, centred launch screen** in light and dark theme, with DOCALTO by Tordroid, on Android 8 and later.
+- **What's new is never blank** in the Play build, and has a new look: a version header and one card per change.
+- **The 2.6 pop-up says shortcuts** instead of flows, in every language.
 
-Full notes: [latest release notes](release-notes/v2.6.3.md) · [CHANGELOG.md](CHANGELOG.md)
+Full notes: [latest release notes](release-notes/v2.6.4.md) · [CHANGELOG.md](CHANGELOG.md)
 
-SHA-256 of the current Play-signed universal APK (160,667,597 bytes), for checking a copy you were given by Tordroid: `c67795dbde560ec064d756e72f9e25f3bdb04e609bf91bff956edc59805c20a7` · [Check on VirusTotal](https://www.virustotal.com/gui/file/c67795dbde560ec064d756e72f9e25f3bdb04e609bf91bff956edc59805c20a7)
+SHA-256 of the current Play-signed universal APK (160,787,087 bytes), for checking a copy you were given by Tordroid: `748a4963af891a2ba20e45b3955c2d5c87072a57aebbad38d295f9e4e7fccc7e` · [Check on VirusTotal](https://www.virustotal.com/gui/file/748a4963af891a2ba20e45b3955c2d5c87072a57aebbad38d295f9e4e7fccc7e)
 
 ### App signing
 
@@ -178,7 +175,7 @@ Please do **NOT** install the public version; only the test version installed af
 
 <p align="center">
   <a href="https://www.virustotal.com/gui/url/4898d0439bb68986c07a49ab2a1db1ba877d6ce257e74571f954e1ccf5f8d006"><img alt="Scan this page on VirusTotal" src="https://img.shields.io/badge/VirusTotal-Scan_this_page-394eff?style=for-the-badge&logo=virustotal&logoColor=white"></a>
-  <a href="https://www.virustotal.com/gui/file/c67795dbde560ec064d756e72f9e25f3bdb04e609bf91bff956edc59805c20a7"><img alt="Check on VirusTotal" src="https://img.shields.io/badge/VirusTotal-Check_on_VirusTotal-394eff?style=for-the-badge&logo=virustotal&logoColor=white"></a>
+  <a href="https://www.virustotal.com/gui/file/748a4963af891a2ba20e45b3955c2d5c87072a57aebbad38d295f9e4e7fccc7e"><img alt="Check on VirusTotal" src="https://img.shields.io/badge/VirusTotal-Check_on_VirusTotal-394eff?style=for-the-badge&logo=virustotal&logoColor=white"></a>
 </p>
 
 <p align="center">Distributed only through Google Play and scanned by Google Play Protect.</p>
