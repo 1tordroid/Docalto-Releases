@@ -6,7 +6,7 @@ Collected on **25 November 2026** (Asia/Calcutta, IST) for the Docalto compariso
 
 - Website: [https://docalto.tordroid.com/](https://docalto.tordroid.com/)
 - Comparison table: [https://docalto.tordroid.com/#compare](https://docalto.tordroid.com/#compare)
-- Play listing: [https://play.google.com/store/apps/details?id=com.tordroid.docalto](https://play.google.com/store/apps/details?id=com.tordroid.docalto)
+- Play listing (testing): [https://play.google.com/apps/testing/com.tordroid.docalto](https://play.google.com/apps/testing/com.tordroid.docalto)
 - This repository: changelog, screenshots and the comparison
 
 ## Adobe Scan

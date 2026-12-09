@@ -10,7 +10,7 @@ Docalto processes documents on your phone. It does not upload, share or collect 
 
 ## Get the app safely
 
-Docalto is distributed **only through Google Play**: https://play.google.com/store/apps/details?id=com.tordroid.docalto
+Docalto is distributed **only through Google Play**: https://play.google.com/apps/testing/com.tordroid.docalto
 
 Get Docalto from Google Play. This public repository holds release notes, changelog, comparison and screenshots only; it does not carry APKs. The app on Google Play is signed with the app signing certificate below. A copy from any other source, or with a different signer, is not ours. The app checks that it was installed from Google Play and warns you if the copy was modified.
 
