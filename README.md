@@ -142,6 +142,8 @@ All versions: [CHANGELOG.md](CHANGELOG.md) · [Releases](https://github.com/1tor
 
 People often look for an offline PDF reader, a free PDF editor for Android, a PDF compressor to compress a PDF on the phone, a document scanner or scan-to-PDF app, an image to PDF or JPG to PDF converter, a PDF to Word converter, merge and split PDF tools, a way to sign a PDF or add an e-signature, fill PDF forms, an OCR app for image to text, a QR code or barcode scanner, a PDF password remover or a watermark tool. Docalto brings these together in one privacy-first Android app, with Hindi and other Indian languages.
 
+Compare Docalto with popular PDF and scanner apps: [Docalto vs Adobe Acrobat](https://docalto.tordroid.com/compare/adobe-acrobat/) · [Docalto vs CamScanner](https://docalto.tordroid.com/compare/camscanner/) · [Docalto vs iLovePDF](https://docalto.tordroid.com/compare/ilovepdf/) · [Docalto vs Smallpdf](https://docalto.tordroid.com/compare/smallpdf/)
+
 ## Screenshots
 
 <p align="center">Real screens from the app, with sample documents.</p>
