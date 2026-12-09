@@ -34,6 +34,10 @@
   <img src="assets/feature-graphic.png" width="820" alt="Docalto: edit photo text, optional Online AI, and your own AI key">
 </p>
 
+**Docalto** is a free, offline **PDF reader and PDF editor for Android** that also works as a **document scanner**, **PDF compressor**, **PDF converter**, **OCR** (text from images) and **QR code and barcode scanner**. Read, view, edit, annotate, merge, split, compress, resize, convert (image to PDF, JPG to PDF, PDF to Word, Word to PDF), sign and e-sign, fill forms, add a watermark, password-protect or unlock a PDF, all on your phone, with **no PC needed** and no upload. It is an offline, no-account **alternative to Adobe Acrobat, CamScanner, iLovePDF, Smallpdf and WPS PDF** for everyday PDF work on Android. Docalto is in 15 app languages, including Hindi and 10 other languages widely used in India.
+
+Download: [Google Play](https://play.google.com/store/apps/details?id=com.tordroid.docalto) · Website: [docalto.tordroid.com](https://docalto.tordroid.com/)
+
 1. **Edit text in photos.** Change words in a scanned page or a photo in your PDF, and keep the original font, size and colour. OCR and inpainting run on the phone.
 2. **Online AI, off until you allow it.** A switch covers AI, translation and cloud tools. When you turn it on, AI can step into tools, shortcuts and search.
 3. **Your own AI key.** Gemini, Claude, OpenAI, Grok (xAI), or an OpenAI-compatible model. Keys stay encrypted on the phone. No Docalto account, and documents are not uploaded.
@@ -118,6 +122,25 @@ All versions: [CHANGELOG.md](CHANGELOG.md) · [Releases](https://github.com/1tor
 **Your look**
 - Light, dark, AMOLED black or follow your phone; wallpaper colours on Android 12+; seven home-screen icons. 15 languages.
 - A ? help button on every tool, and Report this answer for AI answers.
+
+## Docalto at a glance: PDF tools and keywords
+
+| You want to | Docalto tool |
+| --- | --- |
+| Read and view PDFs | PDF reader and viewer with zoom, thumbnails, bookmarks, search, night and sepia modes, offline read aloud |
+| Edit PDF text | PDF editor: edit existing text in its original font, find and replace, edit text in photos and scans |
+| Scan paper documents | Document scanner for pages, books, ID cards and business cards, saved as PDF or JPG |
+| Compress a PDF or photo | PDF compressor with three levels, photo compression, make any file the size you need |
+| Convert files | Image to PDF, JPG to PDF, PDF to JPG, PDF to Word, Excel and PowerPoint, Word to PDF |
+| Organize pages | Merge PDF, split PDF, reorder, rotate, delete, booklet order |
+| Sign documents | Signature, e-sign, digital ID signatures, offline signature checks |
+| Fill forms and mark up | Fill and flatten forms, pen, highlight, underline, text, shapes, notes |
+| Get text from images | OCR on the phone, searchable scans, handwriting (experimental) |
+| Scan codes | QR code scanner and barcode scanner, from the camera, a gallery photo or a PDF |
+| Protect or unlock | Password-protect PDFs (AES-256), remove a password you know, auto-redact personal details |
+| Watermark | Watermark Studio for text or your logo |
+
+People often look for an offline PDF reader, a free PDF editor for Android, a PDF compressor to compress a PDF on the phone, a document scanner or scan-to-PDF app, an image to PDF or JPG to PDF converter, a PDF to Word converter, merge and split PDF tools, a way to sign a PDF or add an e-signature, fill PDF forms, an OCR app for image to text, a QR code or barcode scanner, a PDF password remover or a watermark tool. Docalto brings these together in one privacy-first Android app, with Hindi and other Indian languages.
 
 ## Screenshots
 
