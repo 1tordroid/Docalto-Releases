@@ -11,15 +11,17 @@
 </p>
 
 <p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tordroid.docalto"><img alt="Get it on Google Play" src="https://img.shields.io/badge/Google_Play-Get_it-414141?style=for-the-badge&logo=googleplay&logoColor=white"></a>
+  <a href="https://play.google.com/apps/testing/com.tordroid.docalto"><img alt="Get it on Google Play" src="https://img.shields.io/badge/Google_Play-Get_it-414141?style=for-the-badge&logo=googleplay&logoColor=white"></a>
   <a href="https://play.google.com/apps/testing/com.tordroid.docalto"><img alt="Join testing" src="https://img.shields.io/badge/Join-testing-c6e34a?style=for-the-badge"></a>
+  <a href="https://play.google.com/store/apps/details?id=com.tordroid.docalto"><img alt="Play Store listing" src="https://img.shields.io/badge/Play_Store-listing-414141?style=for-the-badge&logo=googleplay&logoColor=white"></a>
   <a href="https://github.com/1tordroid/Docalto-Releases/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/1tordroid/Docalto-Releases?label=latest&color=c6e34a&style=for-the-badge"></a>
   <img alt="Android 8+" src="https://img.shields.io/badge/Android-8%2B-3ddc84?style=for-the-badge&logo=android&logoColor=white">
   <a href="https://docalto.tordroid.com/"><img alt="Website" src="https://img.shields.io/badge/website-docalto.tordroid.com-1d1d1b?style=for-the-badge"></a>
 </p>
 
 <p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tordroid.docalto"><b>Get it on Google Play</b></a> ·
+  <a href="https://play.google.com/apps/testing/com.tordroid.docalto"><b>Get it on Google Play</b></a> ·
+  <a href="https://play.google.com/store/apps/details?id=com.tordroid.docalto">Play Store listing</a> ·
   <a href="#join-testing">Join testing</a> ·
   <a href="https://docalto.tordroid.com/">Website</a> ·
   <a href="COMPARISON.md">Compare</a> ·
@@ -69,7 +71,7 @@ A new look and a calmer way around the app:
 
 Full notes: [latest release notes](release-notes/v2.6.3.md) · [CHANGELOG.md](CHANGELOG.md)
 
-SHA-256 of the current Play-signed universal APK (160,667,597 bytes), for checking a copy you were given by Tordroid: `c67795dbde560ec064d756e72f9e25f3bdb04e609bf91bff956edc59805c20a7` · [VirusTotal report](https://www.virustotal.com/gui/file/c67795dbde560ec064d756e72f9e25f3bdb04e609bf91bff956edc59805c20a7)
+SHA-256 of the current Play-signed universal APK (160,667,597 bytes), for checking a copy you were given by Tordroid: `c67795dbde560ec064d756e72f9e25f3bdb04e609bf91bff956edc59805c20a7` · [Check on VirusTotal](https://www.virustotal.com/gui/file/c67795dbde560ec064d756e72f9e25f3bdb04e609bf91bff956edc59805c20a7)
 
 ### App signing
 
@@ -176,7 +178,7 @@ Please do **NOT** install the public version; only the test version installed af
 
 <p align="center">
   <a href="https://www.virustotal.com/gui/url/4898d0439bb68986c07a49ab2a1db1ba877d6ce257e74571f954e1ccf5f8d006"><img alt="Scan this page on VirusTotal" src="https://img.shields.io/badge/VirusTotal-Scan_this_page-394eff?style=for-the-badge&logo=virustotal&logoColor=white"></a>
-  <a href="https://www.virustotal.com/gui/file/c67795dbde560ec064d756e72f9e25f3bdb04e609bf91bff956edc59805c20a7"><img alt="VirusTotal report for the Play Store build" src="https://img.shields.io/badge/VirusTotal-Check_the_Play_Store_file-394eff?style=for-the-badge&logo=virustotal&logoColor=white"></a>
+  <a href="https://www.virustotal.com/gui/file/c67795dbde560ec064d756e72f9e25f3bdb04e609bf91bff956edc59805c20a7"><img alt="Check on VirusTotal" src="https://img.shields.io/badge/VirusTotal-Check_on_VirusTotal-394eff?style=for-the-badge&logo=virustotal&logoColor=white"></a>
 </p>
 
 <p align="center">Distributed only through Google Play and scanned by Google Play Protect.</p>
