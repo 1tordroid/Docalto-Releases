@@ -71,8 +71,8 @@ Voice search, one scanner for everything and deep, smooth zoom:
 <p align="center">
   <img src="assets/screenshots/en/09_voice_search.png" width="180" alt="Voice search: Docalto listens on its own screen, offline on the phone">
   <img src="assets/screenshots/en/10_voice_results.png" width="180" alt="Voice search results for “compress pdf”, with the From voice chip">
-  <img src="assets/screenshots/en/11_scanner.png" width="180" alt="The all-in-one scanner: documents, text, QR and barcodes, ID cards, business cards and books, with Gallery in every mode">
-  <img src="assets/screenshots/en/12_qr_multi_codes.png" width="180" alt="Four codes found in one Gallery picture: a link, a Wi-Fi network, a UPI payment and a barcode">
+  <img src="assets/screenshots/en/11_scanner.png" width="180" alt="The all-in-one scanner with all six modes: Document, Text, QR & Barcode, ID card, Business card and Book, with Gallery in every mode">
+  <img src="assets/screenshots/en/12_qr_multi_codes.png" width="180" alt="Four codes found in one Gallery picture: a link, a Wi-Fi network, a location and a barcode">
   <img src="assets/screenshots/en/13_scan_pages.png" width="180" alt="Four pages scanned from Gallery, with the next steps">
 </p>
 
@@ -190,6 +190,17 @@ Compare Docalto with popular PDF and scanner apps: [Docalto vs Adobe Acrobat](ht
   <img src="assets/screenshots/hi/06_pdf_viewer.png" width="200" alt="The PDF viewer, in Hindi">
   <img src="assets/screenshots/hi/07_compress_pdf.png" width="200" alt="Compress PDF, in Hindi">
   <img src="assets/screenshots/hi/08_settings.png" width="200" alt="Settings, in Hindi">
+</p>
+
+<p align="center">
+  <img src="assets/screenshots/hi/09_voice_search.png" width="200" alt="Voice search in Hindi: Docalto listens on the phone and shows the words as you speak">
+  <img src="assets/screenshots/hi/10_voice_results.png" width="200" alt="Voice search results in Hindi">
+  <img src="assets/screenshots/hi/11_scanner.png" width="200" alt="The all-in-one scanner in Hindi, with all six modes">
+  <img src="assets/screenshots/hi/12_qr_multi_codes.png" width="200" alt="Four codes found in one Gallery picture, in Hindi">
+</p>
+
+<p align="center">
+  <img src="assets/screenshots/hi/13_scan_pages.png" width="200" alt="Four pages scanned from Gallery, with the next steps, in Hindi">
 </p>
 
 </details>
