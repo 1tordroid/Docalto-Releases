@@ -80,7 +80,7 @@ Full notes: [latest release notes](release-notes/v2.6.5.md) · [CHANGELOG.md](CH
 
 SHA-256 of the current Play-signed universal APK (171,318,112 bytes), for checking a copy you were given by Tordroid: `ad86b1464f743304477f923cb4065cfc7c233b1b9823638ae8de2ed3ec2759a6`
 
-VirusTotal: report link to be added after the scan. <!-- VT-2.6.5: replace this line with [Check on VirusTotal](https://www.virustotal.com/gui/file/ad86b1464f743304477f923cb4065cfc7c233b1b9823638ae8de2ed3ec2759a6) -->
+[Check on VirusTotal](https://www.virustotal.com/gui/file/ad86b1464f743304477f923cb4065cfc7c233b1b9823638ae8de2ed3ec2759a6) (0/66, analysed 10 December 2026)
 
 Google Play status: in review on Alpha (closed testing).
 
