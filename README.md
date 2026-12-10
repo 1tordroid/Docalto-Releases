@@ -60,18 +60,29 @@ We compared Docalto against both **leading Android apps** (25 November 2026) and
 
 ## What's new
 
-A clearer launch, better search and fixed Indian-language text:
+Voice search, one scanner for everything and deep, smooth zoom:
 
-- **Search by everyday words.** Type shrink, join or photo to pdf and Docalto finds the tool. Hindi works typed in Devanagari or in English letters, and English words work in every app language.
-- **Settings are in search.** A new Settings filter, and tapping a setting opens Settings showing that row.
-- **Indian-language text fixed** in Kannada, Malayalam, Gujarati, Telugu, Odia, Punjabi and Tamil: 75 lines now read as proper sentences in their own script.
-- **A clear, centred launch screen** in light and dark theme, with DOCALTO by Tordroid, on Android 8 and later.
-- **What's new is never blank** in the Play build, and has a new look: a version header and one card per change.
-- **The 2.6 pop-up says shortcuts** instead of flows, in every language.
+- **Voice search inside Docalto.** Tap the mic in search and say what you need, like "compress PDF". Docalto listens on its own screen and turns speech into text on the phone with a small offline voice pack (English, Hindi, Telugu, Russian or Chinese) that you choose to download. It works without Google services.
+- **All-in-one scanner.** One Docalto camera for documents, text (OCR), QR codes and barcodes, ID cards, business cards and books. Every mode can use Gallery pictures (JPEG, PNG, WebP, HEIC, GIF, BMP) and PDF pages, and the QR reader finds several codes in one picture.
+- **Smooth, deep PDF zoom.** Pinch and pan stay smooth on heavy pages, and only the part on screen is drawn sharp. Zoom goes up to 16× to 64× depending on your phone's memory, and up to 128× with Extra zoom on 8 GB phones. The Edit screen zooms just as smoothly.
+- **Google scanner optional.** Docalto's own scanner is now the default; Google's document scanner can still be turned on in Settings.
+- **Fixes:** no stray text box after a two-finger pinch in Edit, Gallery photos in QR mode are read for codes, Get the official app opens the Google Play testing page, and the Kannada Done button reads correctly.
 
-Full notes: [latest release notes](release-notes/v2.6.4.md) · [CHANGELOG.md](CHANGELOG.md)
+<p align="center">
+  <img src="assets/screenshots/en/09_voice_search.png" width="180" alt="Voice search: Docalto listens on its own screen, offline on the phone">
+  <img src="assets/screenshots/en/10_voice_results.png" width="180" alt="Voice search results for “compress pdf”, with the From voice chip">
+  <img src="assets/screenshots/en/11_scanner.png" width="180" alt="The all-in-one scanner: documents, text, QR and barcodes, ID cards, business cards and books, with Gallery in every mode">
+  <img src="assets/screenshots/en/12_qr_multi_codes.png" width="180" alt="Four codes found in one Gallery picture: a link, a Wi-Fi network, a UPI payment and a barcode">
+  <img src="assets/screenshots/en/13_scan_pages.png" width="180" alt="Four pages scanned from Gallery, with the next steps">
+</p>
 
-SHA-256 of the current Play-signed universal APK (160,787,087 bytes), for checking a copy you were given by Tordroid: `748a4963af891a2ba20e45b3955c2d5c87072a57aebbad38d295f9e4e7fccc7e` · [Check on VirusTotal](https://www.virustotal.com/gui/file/748a4963af891a2ba20e45b3955c2d5c87072a57aebbad38d295f9e4e7fccc7e)
+Full notes: [latest release notes](release-notes/v2.6.5.md) · [CHANGELOG.md](CHANGELOG.md)
+
+SHA-256 of the current Play-signed universal APK (171,318,112 bytes), for checking a copy you were given by Tordroid: `ad86b1464f743304477f923cb4065cfc7c233b1b9823638ae8de2ed3ec2759a6`
+
+VirusTotal: report link to be added after the scan. <!-- VT-2.6.5: replace this line with [Check on VirusTotal](https://www.virustotal.com/gui/file/ad86b1464f743304477f923cb4065cfc7c233b1b9823638ae8de2ed3ec2759a6) -->
+
+Google Play status: in review on Alpha (closed testing).
 
 ### App signing
 
@@ -83,11 +94,12 @@ All versions: [CHANGELOG.md](CHANGELOG.md) · [Releases](https://github.com/1tor
 
 **Scan and QR**
 - Scan documents, books, ID and business cards to PDF at full quality; whiteboard filter, ID front and back on one page, business card to contact.
-- QR codes and barcodes from the camera, a gallery photo or inside PDFs. Open links, email, phone, UPI and maps in one tap, or copy the contents.
-- Next steps after every scan, Undo this copy, and an in-app scanner for phones without Google Play services.
+- QR codes and barcodes from the camera, a gallery photo (several codes at once) or inside PDFs. Open links, email, phone, UPI and maps in one tap, or copy the contents.
+- One all-in-one Docalto scanner with six modes (Document, Text, QR & Barcode, ID card, Business card, Book). Every mode takes Gallery pictures and PDF pages too, the QR reader finds several codes in one picture, and Google's document scanner stays optional.
+- Next steps after every scan, and Undo this copy. The scanner works on phones without Google Play services.
 
 **Read**
-- Pinch and double-tap zoom, sharp up to 10×. Go to page, thumbnails, contents, bookmarks, search inside the PDF.
+- Smooth pinch and double-tap zoom on heavy pages, sharp at every level: up to 16× to 64× depending on your phone's memory, and up to 128× with Extra zoom on 8 GB phones. Go to page, thumbnails, contents, bookmarks, search inside the PDF.
 - Night and sepia modes. Read aloud with an offline voice, plain-text view. Select text on the page, then copy or translate it.
 
 **Edit and sign**
@@ -121,25 +133,27 @@ All versions: [CHANGELOG.md](CHANGELOG.md) · [Releases](https://github.com/1tor
 **Your look**
 - Light, dark, AMOLED black or follow your phone; wallpaper colours on Android 12+; seven home-screen icons. 15 languages.
 - A ? help button on every tool, and Report this answer for AI answers.
+- Voice search: tap the mic and say what you need. Speech turns into text offline on the phone, after a small voice pack download you agree to.
 
 ## Docalto at a glance: PDF tools and keywords
 
 | You want to | Docalto tool |
 | --- | --- |
-| Read and view PDFs | PDF reader and viewer with zoom, thumbnails, bookmarks, search, night and sepia modes, offline read aloud |
+| Read and view PDFs | PDF reader and viewer with deep, smooth zoom, thumbnails, bookmarks, search, night and sepia modes, offline read aloud |
 | Edit PDF text | PDF editor: edit existing text in its original font, find and replace, edit text in photos and scans |
-| Scan paper documents | Document scanner for pages, books, ID cards and business cards, saved as PDF or JPG |
+| Scan paper documents | All-in-one document scanner for pages, text, books, ID cards and business cards, from the camera or Gallery, saved as PDF or JPG |
+| Find a tool by voice | Offline voice search: say “compress PDF” or “merge” and Docalto finds the tool |
 | Compress a PDF or photo | PDF compressor with three levels, photo compression, make any file the size you need |
 | Convert files | Image to PDF, JPG to PDF, PDF to JPG, PDF to Word, Excel and PowerPoint, Word to PDF |
 | Organize pages | Merge PDF, split PDF, reorder, rotate, delete, booklet order |
 | Sign documents | Signature, e-sign, digital ID signatures, offline signature checks |
 | Fill forms and mark up | Fill and flatten forms, pen, highlight, underline, text, shapes, notes |
 | Get text from images | OCR on the phone, searchable scans, handwriting (experimental) |
-| Scan codes | QR code scanner and barcode scanner, from the camera, a gallery photo or a PDF |
+| Scan codes | QR code scanner and barcode scanner, from the camera, a gallery photo (several codes in one picture) or a PDF |
 | Protect or unlock | Password-protect PDFs (AES-256), remove a password you know, auto-redact personal details |
 | Watermark | Watermark Studio for text or your logo |
 
-People often look for an offline PDF reader, a free PDF editor for Android, a PDF compressor to compress a PDF on the phone, a document scanner or scan-to-PDF app, an image to PDF or JPG to PDF converter, a PDF to Word converter, merge and split PDF tools, a way to sign a PDF or add an e-signature, fill PDF forms, an OCR app for image to text, a QR code or barcode scanner, a PDF password remover or a watermark tool. Docalto brings these together in one privacy-first Android app, with Hindi and other Indian languages.
+People often look for an offline PDF reader, a free PDF editor for Android, a PDF compressor to compress a PDF on the phone, a document scanner or scan-to-PDF app, an image to PDF or JPG to PDF converter, a PDF to Word converter, merge and split PDF tools, a way to sign a PDF or add an e-signature, fill PDF forms, an OCR app for image to text, a QR code or barcode scanner that reads several codes from one photo, an ID card or book scanner, offline voice search, a PDF password remover or a watermark tool. Docalto brings these together in one privacy-first Android app, with Hindi and other Indian languages.
 
 Compare Docalto with popular PDF and scanner apps: [Docalto vs Adobe Acrobat](https://docalto.tordroid.com/compare/adobe-acrobat/) · [Docalto vs CamScanner](https://docalto.tordroid.com/compare/camscanner/) · [Docalto vs iLovePDF](https://docalto.tordroid.com/compare/ilovepdf/) · [Docalto vs Smallpdf](https://docalto.tordroid.com/compare/smallpdf/)
 
@@ -199,7 +213,6 @@ Please do **NOT** install the public version; only the test version installed af
 
 <p align="center">
   <a href="https://www.virustotal.com/gui/url/4898d0439bb68986c07a49ab2a1db1ba877d6ce257e74571f954e1ccf5f8d006"><img alt="Scan this page on VirusTotal" src="https://img.shields.io/badge/VirusTotal-Scan_this_page-394eff?style=for-the-badge&logo=virustotal&logoColor=white"></a>
-  <a href="https://www.virustotal.com/gui/file/748a4963af891a2ba20e45b3955c2d5c87072a57aebbad38d295f9e4e7fccc7e"><img alt="Check on VirusTotal" src="https://img.shields.io/badge/VirusTotal-Check_on_VirusTotal-394eff?style=for-the-badge&logo=virustotal&logoColor=white"></a>
 </p>
 
 <p align="center">Distributed only through Google Play and scanned by Google Play Protect.</p>

@@ -4,6 +4,20 @@ All user-facing changes to Docalto, newest first. Per-version notes are in [rele
 
 This repository starts at **1.1.0** (versionCode 2), imported on 1 November 2026. There is no 1.0.x tag or version name in the git history. Version codes that shipped under a version name are listed with that name. **1.3.0** was development work on this branch. It was renamed to **2.0.0** before any 1.3.0 release.
 
+## 2.6.5
+
+versionName **2.6.5**, versionCode **21**. 10 December 2026 (Asia/Calcutta, IST).
+
+- **New: Voice search inside Docalto.** Tap the mic in search and speak. Docalto asks for the microphone once, then listens on its own screen with a live wave and shows your words as you speak. Speech is turned into text on the phone by a small voice pack (English, Hindi, Telugu, Russian or Chinese) that you choose to download, so it works offline and on phones without Google services. Typing works as before.
+- **New: All-in-one scanner.** One Docalto camera with six modes: Document, Text, QR & Barcode, ID card, Business card and Book. Every mode has Select from gallery for JPEG, PNG, WebP, HEIC, GIF and BMP pictures and PDF pages, several at once where the mode allows. The QR reader finds several codes in one picture and says clearly when there is none. The tool cards open the scanner in their own mode, and the camera explains why it needs permission, while Gallery always works without it.
+- **Improved: Smooth, deep PDF zoom.** Pinching and panning heavy pages, such as tickets with fine print, stays smooth. Only the part on screen is drawn sharp, so text and lines stay crisp at deep zoom. The deepest zoom is set from your phone's memory, and phones with 8 GB or more get an Extra zoom setting. The Edit screen zooms just as smoothly.
+- **Improved: Google scanner optional.** Docalto's own scanner is now the default for every scan. Google's document scanner can still be turned on in Settings on phones with Google Play services.
+- **Fixed: No stray text box after zooming.** In Edit, a two-finger pinch never counts as a tap on the page, so no text box appears after zooming, and line outlines stay thin when zoomed in.
+- **Fixed: Gallery photos in QR mode.** A photo picked in QR mode is read for codes instead of being added as a scanned page.
+- **Fixed: Get the official app.** Get the official app opens the Docalto testing page on Google Play.
+- **Fixed: Kannada Done button.** The Done button in Kannada reads ಮುಗಿದಿದೆ.
+- **Quality checks: Tests and checks.** New tests for zoom maths and memory budgets, voice text, code reading, scanner modes and the scanner setup.
+
 ## 2.6.4
 
 versionName **2.6.4**, versionCode **20**. 9 December 2026 (Asia/Calcutta, IST).
