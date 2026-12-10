@@ -14,13 +14,12 @@ Docalto facts come from the Docalto source tree (`CHANGELOG.md`, `STORE_LISTING.
 
 Prices change by country and over time, so this document describes paywalls (free limits, subscriptions, ads, watermarks) rather than exact rupee or dollar amounts.
 
-A website-ready HTML table is in [`comparison-table.html`](comparison-table.html). Short Play and in-app wording is in [`short-versions.md`](short-versions.md).
 
 ## What Docalto actually does
 
 Docalto is an **Android-only** PDF and document app (Android 8 and later). The Tools tab lists **75 tools**. Reading, editing, merging, splitting, compressing, converting, scanning, OCR, translation, shortcuts and the smart tools run on the phone. The app does not upload documents, does not require an account, and does not add a watermark to files. Online features (including optional AI that uses a key you supply) stay off until you turn them on. Keys stay encrypted on the phone.
 
-All files access is optional and is asked for only in My Files; every tool still works through Android's file picker. Docalto's own scanner asks for the camera the first time it opens, with an explanation, and Gallery always works without it. Pictures stay on the phone and are never uploaded.
+All files access is optional and is asked for only in Files; every tool still works through Android's file picker. Docalto's own scanner asks for the camera the first time it opens, with an explanation, and Gallery always works without it. Pictures stay on the phone and are never uploaded.
 
 Docalto is free while it is being built, with every tool open and no ads at present. Ads and optional subscriptions are planned for later. Documents are never sent to ads or crash reports.
 
@@ -121,7 +120,7 @@ Docalto is Android-only. WPS, Acrobat, iLovePDF, Xodo and Microsoft products cov
 
 # Docalto compared with leading PC document software
 
-Researched on **26 November 2026** (Asia/Calcutta, IST) for Docalto. Same rows and marks as the Android comparison in [`comparison.md`](comparison.md). Factual, not a ranking. Official pages only; URLs are under [Sources](#sources). **Unknown** or **Not found** is not used as a uniqueness claim.
+Researched on **26 November 2026** (Asia/Calcutta, IST) for Docalto. Same rows and marks as the Android comparison above. Factual, not a ranking. Official pages only; URLs are under [Sources](#sources). **Unknown** or **Not found** is not used as a uniqueness claim.
 
 The eight desktop products, as requested: **Adobe Acrobat Pro**, **WPS Office (PC)**, **Wondershare PDFelement**, **Foxit PDF Editor** (official 2026.2), **Nitro PDF Pro**, **PDF24 Creator** (Windows, 11.35.0), **Microsoft Word / Microsoft 365**, and **ABBYY FineReader PDF**.
 

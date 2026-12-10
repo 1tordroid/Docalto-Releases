@@ -32,7 +32,7 @@ Collected on **25 November 2026** (Asia/Calcutta, IST) for the Docalto compariso
 ## CamScanner
 
 - [https://www.camscanner.com/faq](https://www.camscanner.com/faq) (watermark, local vs cloud OCR, language list, quotas)
-- [https://play.google.com/store/apps/details?id=com.intsig.camscanner](https://play.google.com/store/apps/details?id=com.intsig.camscanner)
+- [https://play.google.com/store/apps/details?id=com.intsig.camscanner&hl=en&gl=US](https://play.google.com/store/apps/details?id=com.intsig.camscanner&hl=en&gl=US)
 - [https://www.camscanner.com/](https://www.camscanner.com/)
 
 ## Google Drive scan
