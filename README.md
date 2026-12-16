@@ -5,8 +5,8 @@
 <h1 align="center">Docalto</h1>
 
 <p align="center">
-  <b>Edit text in PDF photos. Keep the original look.</b><br>
-  Turn on Online AI when you want it. It stays off until you allow it. Bring your own key for Gemini, Claude, OpenAI, Grok, or an OpenAI-compatible model. 75 tools, on your phone. No account. No upload.<br>
+  <b>Ask any file. Get the answer with the page.</b><br>
+  Turn on Online AI when you want it. It stays off until you allow it. Bring your own key for Gemini, Claude, OpenAI, Grok, or an OpenAI-compatible model. Chat with your files in Docalto Assistant. 92 tools, on your phone. No account. No upload.<br>
   Developed by Tordroid · GitHub: <a href="https://github.com/1tordroid">1tordroid</a> · <a href="https://tordroid.com">tordroid.com</a>
 </p>
 
@@ -30,18 +30,18 @@
 </p>
 
 <p align="center">
-  <img src="assets/feature-graphic.png" width="820" alt="Docalto: edit photo text, optional Online AI, and your own AI key">
+  <img src="assets/feature-graphic.png" width="820" alt="Docalto: ask any file and get the answer with the page; offline PDF tools, scanner and Assistant on your phone">
 </p>
 
 **Docalto** is a free, offline **PDF reader and PDF editor for Android** that also works as a **document scanner**, **PDF compressor**, **PDF converter**, **OCR** (text from images) and **QR code and barcode scanner**. Read, view, edit, annotate, merge, split, compress, resize, convert (image to PDF, JPG to PDF, PDF to Word, Word to PDF), sign and e-sign, fill forms, add a watermark, password-protect or unlock a PDF, all on your phone, with **no PC needed** and no upload. It is an offline, no-account **alternative to Adobe Acrobat, CamScanner, iLovePDF, Smallpdf and WPS PDF** for everyday PDF work on Android. Docalto is in 15 app languages, including Hindi and 10 other languages widely used in India.
 
 Download: [Google Play (testing)](https://play.google.com/apps/testing/com.tordroid.docalto) · Website: [docalto.tordroid.com](https://docalto.tordroid.com/)
 
-1. **Edit text in photos.** Change words in a scanned page or a photo in your PDF, and keep the original font, size and colour. OCR and inpainting run on the phone.
-2. **Online AI, off until you allow it.** A switch covers AI, translation and cloud tools. When you turn it on, AI can step into tools, shortcuts and search.
-3. **Your own AI key.** Gemini, Claude, OpenAI, Grok (xAI), or an OpenAI-compatible model. Keys stay encrypted on the phone. No Docalto account, and documents are not uploaded.
+1. **Docalto Assistant.** Chat with one file or several and get answers with page numbers you can tap. Offline search always works; your own key or AI account is an opt-in online engine. Plans show the steps first, like "make this 200 KB, then sign it", and run nothing until you confirm.
+2. **Edit text in photos, and in Hindi.** Change words in a scanned page or a photo in your PDF and keep the original font, size and colour. Add text and line edit also accept Hindi and other Indian scripts, drawn so they look right in any PDF viewer.
+3. **Online AI, off until you allow it, with your own key.** A switch covers AI, translation and cloud tools. Gemini, Claude, OpenAI, Grok (xAI), or an OpenAI-compatible model; keys stay encrypted on the phone. No Docalto account, and documents are not uploaded.
 
-The rest of the Docalto toolkit, including My shortcuts, backup, the update check and all 75 tools, is listed below.
+The rest of the Docalto toolkit, including My shortcuts, backup, the update check and all 92 tools, is listed below.
 
 > **Docalto is free while we build it.** We are developing it and making it better. Ads and optional subscriptions come later.
 
@@ -60,13 +60,15 @@ We compared Docalto against both **leading Android apps** (25 November 2026) and
 
 ## What's new
 
-Voice search, one scanner for everything and deep, smooth zoom:
+Docalto Assistant, plans and routines, signed PDFs that stay valid, and Hindi text in PDFs:
 
-- **Voice search inside Docalto.** Tap the mic in search and say what you need, like "compress PDF". Docalto listens on its own screen and turns speech into text on the phone with a small offline voice pack (English, Hindi, Telugu, Russian or Chinese) that you choose to download. It works without Google services.
-- **All-in-one scanner.** One Docalto camera for documents, text (OCR), QR codes and barcodes, ID cards, business cards and books. Every mode can use Gallery pictures (JPEG, PNG, WebP, HEIC, GIF, BMP) and PDF pages, and the QR reader finds several codes in one picture.
-- **Smooth, deep PDF zoom.** Pinch and pan stay smooth on heavy pages, and only the part on screen is drawn sharp. Zoom goes up to 16× to 64× depending on your phone's memory, and up to 128× with Extra zoom on 8 GB phones. The Edit screen zooms just as smoothly.
-- **Google scanner optional.** Docalto's own scanner is now the default; Google's document scanner can still be turned on in Settings.
-- **Fixes:** no stray text box after a two-finger pinch in Edit, Gallery photos in QR mode are read for codes, Get the official app opens the Google Play testing page, and the Kannada Done button reads correctly.
+- **Docalto Assistant.** Chat with one file or several, get answers with page numbers you can tap, summarise long files, and explain, translate or rewrite a paragraph. Offline search always works; Gemini Nano runs on the phone where available.
+- **Plans and routines.** Type what you want, like "make this 200 KB, then sign it". Docalto shows the steps first and runs nothing until you confirm. Save a plan as a routine.
+- **Signed PDFs stay valid.** Saving a signed PDF after adding comments or filling a form keeps the earlier signatures valid.
+- **Hindi and other Indian-script text in PDFs.** Add text and line edit accept Hindi and other shaped scripts, drawn so they look right in any PDF viewer and still searchable.
+- **Extract tables, Smart compress, AI Enhance and Print Studio.** Tables go to Excel with numbers kept as numbers; fit a file to a size such as 200 KB; make scans clearer; print booklets and flash cards.
+- **Cloud apps shows Under development.** Tapping it shows an "Under development" message. Cloud accounts and Sync folder work as before.
+- **Coming soon:** paragraph editing that reflows text, the offline AI model, and readers for ebooks, comics and audio.
 
 <p align="center">
   <img src="assets/screenshots/en/09_voice_search.png" width="180" alt="Voice search: Docalto listens on its own screen, offline on the phone">
@@ -76,13 +78,13 @@ Voice search, one scanner for everything and deep, smooth zoom:
   <img src="assets/screenshots/en/13_scan_pages.png" width="180" alt="Four pages scanned from Gallery, with the next steps">
 </p>
 
-Full notes: [latest release notes](release-notes/v2.6.5.md) · [CHANGELOG.md](CHANGELOG.md)
+Full notes: [latest release notes](release-notes/v2.6.8.md) · [CHANGELOG.md](CHANGELOG.md)
 
 SHA-256 of the current Play-signed universal APK (171,318,112 bytes), for checking a copy you were given by Tordroid: `ad86b1464f743304477f923cb4065cfc7c233b1b9823638ae8de2ed3ec2759a6`
 
 [Check on VirusTotal](https://www.virustotal.com/gui/file/ad86b1464f743304477f923cb4065cfc7c233b1b9823638ae8de2ed3ec2759a6) (0/66, analysed 10 December 2026)
 
-Google Play status: in review on Alpha (closed testing).
+Google Play status: available in closed testing on Google Play.
 
 ### App signing
 
@@ -105,6 +107,7 @@ All versions: [CHANGELOG.md](CHANGELOG.md) · [Releases](https://github.com/1tor
 **Edit and sign**
 - Edit existing text in its original font, find and replace, and edit text in photos and scans inside a PDF while keeping the original look.
 - Pen, highlight, underline, strikethrough, text, shapes, arrows, notes, whiteout. Markup removal in one step.
+- Add text and line edit in Hindi and other Indian scripts. Saving a signed PDF after comments or form filling keeps the earlier signatures valid.
 - Your signature, remembered. Digital ID signatures, with an optional timestamp (only a hash is sent).
 
 **Organize and convert**
@@ -113,15 +116,17 @@ All versions: [CHANGELOG.md](CHANGELOG.md) · [Releases](https://github.com/1tor
 - PDF/A-2b archive copies. Read DOC, DOCX, XLS, XLSX, PPT, PPTX, OFD, TXT and CSV; Word to PDF; PDF to Word, Excel and PowerPoint with layout kept.
 
 **Compress**
-- Three PDF levels, photos by quality or size, or hit an exact size like 200 KB for forms.
+- Three PDF levels, photos by quality or size. Smart compress and Smart resize fit a PDF or picture to a size such as 200 KB, 2 MB or 5 MB, or resize pictures by pixels, centimetres or presets.
 
 **Smart tools and Online AI**
 - Summary and Ask this PDF, key info (dates, amounts, invoice numbers), auto-redact personal details, read handwriting, OCR and translate on the phone, smart file names.
 - When you turn Online mode on, AI can step into tools, shortcuts and search. Use your own key for Gemini, Claude, OpenAI, Grok, or an OpenAI-compatible model.
+- Docalto Assistant chats with your files and answers with page numbers; plans show the steps before anything runs.
+- AI Enhance makes scans clearer and photos sharper, offline on the phone.
 
 **My shortcuts and Files**
 - My shortcuts run several tools on one file with a single tap, ready-made or your own.
-- Files: one library for your documents, Starred files, cloud apps, a sync folder, and Find in files for words across recent PDFs.
+- Files: one library for your documents, Starred files, Cloud accounts, Cloud apps (shown as Under development), a sync folder, and Find in files for words across recent PDFs, by exact words or by meaning.
 
 **Almost any picture**
 - JPG, PNG, WebP, GIF, HEIC, AVIF, JPEG 2000, JPEG XL, every TIFF page, Photoshop, SVG, EMF, WMF, camera RAW previews and older professional formats. File Rescue for damaged files. A fill for a cut picture is always marked "Filled in, not recovered".
@@ -140,10 +145,11 @@ All versions: [CHANGELOG.md](CHANGELOG.md) · [Releases](https://github.com/1tor
 | You want to | Docalto tool |
 | --- | --- |
 | Read and view PDFs | PDF reader and viewer with deep, smooth zoom, thumbnails, bookmarks, search, night and sepia modes, offline read aloud |
-| Edit PDF text | PDF editor: edit existing text in its original font, find and replace, edit text in photos and scans |
+| Edit PDF text | PDF editor: edit existing text in its original font, find and replace, edit text in photos and scans, add Hindi and Indian-script text |
 | Scan paper documents | All-in-one document scanner for pages, text, books, ID cards and business cards, from the camera or Gallery, saved as PDF or JPG |
 | Find a tool by voice | Offline voice search: say “compress PDF” or “merge” and Docalto finds the tool |
-| Compress a PDF or photo | PDF compressor with three levels, photo compression, make any file the size you need |
+| Compress a PDF or photo | PDF compressor with three levels, photo compression, Smart compress to a size like 200 KB |
+| Ask a document a question | Docalto Assistant: chat with one file or several, answers with page numbers you can tap |
 | Convert files | Image to PDF, JPG to PDF, PDF to JPG, PDF to Word, Excel and PowerPoint, Word to PDF |
 | Organize pages | Merge PDF, split PDF, reorder, rotate, delete, booklet order |
 | Sign documents | Signature, e-sign, digital ID signatures, offline signature checks |
@@ -165,11 +171,11 @@ Compare Docalto with popular PDF and scanner apps: [Docalto vs Adobe Acrobat](ht
   <img src="assets/screenshots/en/01_home.png" width="200" alt="Home: quick tiles, the free-while-we-build notice, Recent, Starred and My Documents">
   <img src="assets/screenshots/en/02_scan.png" width="200" alt="Scan: scan a document, use Pro Camera, or scan a QR code or barcode">
   <img src="assets/screenshots/en/03_my_shortcuts.png" width="200" alt="My shortcuts: ready-made and your own, each with Run">
-  <img src="assets/screenshots/en/04_files.png" width="200" alt="Files: this device, Photos, My Documents, Starred, cloud apps, a sync folder and Find in files">
+  <img src="assets/screenshots/en/04_files.png" width="200" alt="Files: this device, Photos, My Documents, Starred, Cloud accounts, Cloud apps (Under development), a sync folder and Find in files">
 </p>
 
 <p align="center">
-  <img src="assets/screenshots/en/05_tools.png" width="200" alt="Tools: all 75 in two columns, with section tabs and search">
+  <img src="assets/screenshots/en/05_tools.png" width="200" alt="Tools: all 92 in two columns, with the Docalto Assistant card, favourites, section tabs and search">
   <img src="assets/screenshots/en/06_pdf_viewer.png" width="200" alt="The PDF viewer with the tools bar">
   <img src="assets/screenshots/en/07_compress_pdf.png" width="200" alt="Compress PDF, with the ? help button and next steps">
   <img src="assets/screenshots/en/08_settings.png" width="200" alt="Settings: your own API key, the online data switch and appearance">
