@@ -4,6 +4,25 @@ All user-facing changes to Docalto, newest first. Per-version notes are in [rele
 
 This repository starts at **1.1.0** (versionCode 2), imported on 1 November 2026. There is no 1.0.x tag or version name in the git history. Version codes that shipped under a version name are listed with that name. **1.3.0** was development work on this branch. It was renamed to **2.0.0** before any 1.3.0 release.
 
+## 2.7.0
+
+versionName **2.7.0**, versionCode **27**. 20 December 2026 (Asia/Calcutta, IST).
+
+- **New: Edit Word, Excel and PowerPoint properly.** Bold, italic, underline, colour and size in Word, with adding, splitting and deleting paragraphs; number and date formats, formulas and adding or deleting rows and columns in Excel; adding, deleting and moving slides, text formatting and speaker notes in PowerPoint.
+- **New: Create a document.** Start a new Word, Excel or PowerPoint file and edit it straight away.
+- **New: Old Office to new.** Turn DOC, XLS, PPT, RTF and OpenDocument files into DOCX, XLSX and PPTX, from a new tool or from Read document.
+- **New: Many more export formats.** Save a PDF as CSV, TSV, RTF, ODT, ODS, ODP, ODG, MHT, FB2, JSON, XML, OXPS, EPS, OFD, EMF, WMF, CBZ or CB7, with the common ones first and the rest under More formats.
+- **New: Edit whole paragraphs in PDFs.** A paragraph rewraps as one block instead of line by line.
+- **New: Books, comics and older files.** Read EPUB, FB2, MOBI and AZW3 books, CBZ, CB7, CBT and ACBF comics, Apple Pages, Numbers and Keynote, Hangul and CHM help files, and Office templates and OpenDocument files. They open from other apps, appear in Recent, and can be starred and shared.
+- **New: Page tools.** Auto rotate pages, split pages into halves or quarters, put one PDF on another such as a letterhead, draw redaction boxes, redact typed words, reverse, odd and even and duplex page orders, merge with sorting, bookmarks per file and signature removal, and a greyscale option in Compress.
+- **New: Find documents in photos and Handwriting to typed page.** Find receipts, pages and ID cards among the photos you pick and turn them into a PDF; photograph handwritten notes and save them as clean text in a PDF or Word file.
+- **New: Charts in Word and PowerPoint files.** Bar, column, line and pie charts now show instead of an empty box.
+- **Improved: Home.** Quick tools sit in two rows ending with All tools; Recent shows the last 3 files and Starred the last 5, each with See all.
+- **Improved: A softer look.** Rounded tiles, cards and buttons with a gentle edge, and one calm mark for AI features instead of sparkles.
+- **Improved: Easier to use.** Every icon button has a spoken label, small buttons are easier to tap, and long screens scroll more smoothly.
+- **Fixed: Damaged GIF pictures.** A broken GIF can no longer use up memory.
+- **Improved: Security and stability.** Security and stability improvements.
+
 ## 2.6.9
 
 versionName **2.6.9**, versionCode **26**. 19 December 2026 (Asia/Calcutta, IST).

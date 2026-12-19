@@ -60,18 +60,20 @@ We compared Docalto against both **leading Android apps** (25 November 2026) and
 
 ## What's new
 
-Calmer colours, a clearer Sync folder and fixes:
+Office editing, books and comics, new page tools and a cleaner Home:
 
-- **Calmer colours.** The Assistant, the search bar and the prompt border use the same Docalto blue as the rest of the app instead of purple and rainbow colours.
-- **Sync folder.** The Sync folder screen has its own name and opens from search in every app language; Open from a cloud app is marked Under development.
-- **Fixes.** The Restore brush in scan clean-up and SVG outlines with several shapes work correctly again.
-- **Privacy policy.** It now names every download and online service the app can use.
+- **Office editing.** Bold, italic, colours and sizes in Word, formulas and number formats in Excel, slides and speaker notes in PowerPoint, new blank documents, and old DOC, XLS and PPT files turned into DOCX, XLSX and PPTX.
+- **Books and comics.** Read EPUB, MOBI, FB2 and AZW3 books, CBZ, CB7 and CBT comics, and Pages, Numbers, Keynote, Hangul and CHM files.
+- **Page tools.** Auto rotate, split pages into halves or quarters, put a letterhead on every page, draw redaction boxes, redact typed words, page orders, merge options and many more export formats.
+- **Photos and handwriting.** Find receipts, pages and ID cards among the photos you pick, and turn handwritten notes into a typed PDF or Word file.
+- **Charts in Office files.** Bar, column, line and pie charts show in Word and PowerPoint files.
+- **A cleaner Home.** Quick tools in two rows, the last 3 recent and last 5 starred files with See all, rounded tiles and one calm mark for AI.
 
-Full notes: [latest release notes](release-notes/v2.6.9.md) · [CHANGELOG.md](CHANGELOG.md)
+Full notes: [latest release notes](release-notes/v2.7.0.md) · [CHANGELOG.md](CHANGELOG.md)
 
-SHA-256 of the current Play-signed universal APK (180,385,646 bytes), for checking a copy you were given by Tordroid: `7e00315792359aec45eec0d9941ff9b71c5a64c8118d03587c65c2af39077742`
+SHA-256 of the current Play-signed universal APK (180,951,132 bytes), for checking a copy you were given by Tordroid: `2604531e5867433c73e483660fa3f011e6f7fe4a4455a00ab47f1cd29d2c8be5`
 
-Google Play status: 2.6.9 is in review for closed testing on Google Play; 2.6.8 is available there now.
+Google Play status: 2.7.0 is in review for closed testing on Google Play; 2.6.8 is available there now.
 
 ### App signing
 
