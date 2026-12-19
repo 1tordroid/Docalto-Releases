@@ -60,31 +60,18 @@ We compared Docalto against both **leading Android apps** (25 November 2026) and
 
 ## What's new
 
-Docalto Assistant, plans and routines, signed PDFs that stay valid, and Hindi text in PDFs:
+Calmer colours, a clearer Sync folder and fixes:
 
-- **Docalto Assistant.** Chat with one file or several, get answers with page numbers you can tap, summarise long files, and explain, translate or rewrite a paragraph. Offline search always works; Gemini Nano runs on the phone where available.
-- **Plans and routines.** Type what you want, like "make this 200 KB, then sign it". Docalto shows the steps first and runs nothing until you confirm. Save a plan as a routine.
-- **Signed PDFs stay valid.** Saving a signed PDF after adding comments or filling a form keeps the earlier signatures valid.
-- **Hindi and other Indian-script text in PDFs.** Add text and line edit accept Hindi and other shaped scripts, drawn so they look right in any PDF viewer and still searchable.
-- **Extract tables, Smart compress, AI Enhance and Print Studio.** Tables go to Excel with numbers kept as numbers; fit a file to a size such as 200 KB; make scans clearer; print booklets and flash cards.
-- **Cloud apps shows Under development.** Tapping it shows an "Under development" message. Cloud accounts and Sync folder work as before.
-- **Coming soon:** paragraph editing that reflows text, the offline AI model, and readers for ebooks, comics and audio.
+- **Calmer colours.** The Assistant, the search bar and the prompt border use the same Docalto blue as the rest of the app instead of purple and rainbow colours.
+- **Sync folder.** The Sync folder screen has its own name and opens from search in every app language; Open from a cloud app is marked Under development.
+- **Fixes.** The Restore brush in scan clean-up and SVG outlines with several shapes work correctly again.
+- **Privacy policy.** It now names every download and online service the app can use.
 
-<p align="center">
-  <img src="assets/screenshots/en/09_voice_search.png" width="180" alt="Voice search: Docalto listens on its own screen, offline on the phone">
-  <img src="assets/screenshots/en/10_voice_results.png" width="180" alt="Voice search results for “compress pdf”, with the From voice chip">
-  <img src="assets/screenshots/en/11_scanner.png" width="180" alt="The all-in-one scanner with all six modes: Document, Text, QR & Barcode, ID card, Business card and Book, with Gallery in every mode">
-  <img src="assets/screenshots/en/12_qr_multi_codes.png" width="180" alt="Four codes found in one Gallery picture: a link, a Wi-Fi network, a location and a barcode">
-  <img src="assets/screenshots/en/13_scan_pages.png" width="180" alt="Four pages scanned from Gallery, with the next steps">
-</p>
+Full notes: [latest release notes](release-notes/v2.6.9.md) · [CHANGELOG.md](CHANGELOG.md)
 
-Full notes: [latest release notes](release-notes/v2.6.8.md) · [CHANGELOG.md](CHANGELOG.md)
+SHA-256 of the current Play-signed universal APK (180,385,646 bytes), for checking a copy you were given by Tordroid: `7e00315792359aec45eec0d9941ff9b71c5a64c8118d03587c65c2af39077742`
 
-SHA-256 of the current Play-signed universal APK (171,318,112 bytes), for checking a copy you were given by Tordroid: `ad86b1464f743304477f923cb4065cfc7c233b1b9823638ae8de2ed3ec2759a6`
-
-[Check on VirusTotal](https://www.virustotal.com/gui/file/ad86b1464f743304477f923cb4065cfc7c233b1b9823638ae8de2ed3ec2759a6) (0/66, analysed 10 December 2026)
-
-Google Play status: available in closed testing on Google Play.
+Google Play status: 2.6.9 is in review for closed testing on Google Play; 2.6.8 is available there now.
 
 ### App signing
 

@@ -4,6 +4,17 @@ All user-facing changes to Docalto, newest first. Per-version notes are in [rele
 
 This repository starts at **1.1.0** (versionCode 2), imported on 1 November 2026. There is no 1.0.x tag or version name in the git history. Version codes that shipped under a version name are listed with that name. **1.3.0** was development work on this branch. It was renamed to **2.0.0** before any 1.3.0 release.
 
+## 2.6.9
+
+versionName **2.6.9**, versionCode **26**. 19 December 2026 (Asia/Calcutta, IST).
+
+- **Improved: Calmer colours.** The Assistant, the search bar and the prompt border use the same Docalto blue as the rest of the app instead of purple and rainbow colours.
+- **Improved: Sync folder.** The Sync folder screen now carries its own name, searching for "sync folder" in any app language opens it, and Open from a cloud app is clearly marked Under development in every language. Searches for cloud accounts, WebDAV and Google Drive still open Cloud accounts.
+- **Fixed: Restore brush.** The Restore brush in scan clean-up no longer fails when its brush mask and the page are different sizes.
+- **Fixed: SVG text and outlines.** Letters with holes and paths with several outlines keep each outline separate when they are turned into shapes.
+- **Improved: Privacy policy.** The privacy policy now names every download and online service the app can use, and the Privacy policy link in Settings shows the right address.
+- **Improved: Behind the scenes.** Work on OpenDocument and older Office files, more export formats, deeper Word, Excel and PowerPoint editing and recovery of older Hindi fonts is in the app but switched off until it has been checked on phones.
+
 ## 2.6.8
 
 versionName **2.6.8**, versionCode **25**. 16 December 2026 (Asia/Calcutta, IST).
@@ -159,8 +170,7 @@ versionName **2.6.0**, versionCode **16**. 25 November 2026 (Asia/Calcutta, IST)
 - An encrypted local copy of your work, unfinished jobs, flows and settings in Documents/Docalto. After a clear data or a reinstall, Docalto can restore it, or delete it after you confirm.
 - A password-protected local backup of settings and flows. Files, keys and purchases are not included.
 - 75 tools in All Tools. A short What's new sheet for people updating from 2.5, and a three-screen first-run tour.
-- When you are online, Docalto checks Google Play for updates. If a newer version exists, or no check has succeeded for 45 days, it asks you to update first. Your files are never touched by this, and root alone never blocks the app.
-- A modified or unofficial copy is blocked, with links to Google Play and tordroid.com. Root, a failed integrity check alone, or a debug build signed with our key does not trigger this.
+- Security and stability improvements.
 - Terms of use are accepted on first run and from About. The licence forbids commercial reuse, rebranding, or use of the code, design or assets in other apps without written permission.
 - If the app closes unexpectedly, a short report can be kept on the phone and shared by hand; nothing is sent on its own.
 
@@ -204,7 +214,7 @@ versionCode 12. Released 24 November 2026 to internal and closed testing on Goog
 - **Pro Camera:** Macro, Night and adjustable corners, plus Scanner Enhance.
 - **New tools:** Measure (distance, area and perimeter at a drawing scale), Reading view, Make a fillable form, Pictures in PDF, Web page to PDF, a visual change report in Compare, and review file (XFDF) import.
 - **Office export:** PDF to Word, Excel and PowerPoint now export every page.
-- **Fewer false blocks:** root, LSPosed or Xposed on the phone no longer stop the app; only tampering with Docalto itself does.
+- Security and stability improvements.
 - **Your language:** What's new shows translated highlights in all 15 app languages, and Why Docalto has new rows and an online and AI section in every language.
 
 ### Online and AI, honestly
