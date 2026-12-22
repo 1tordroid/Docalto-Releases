@@ -1,258 +1,135 @@
 <p align="center">
-  <img src="assets/icon-512.png" width="112" alt="Docalto icon: an ink D on a lime page">
+  <a href="https://docalto.tordroid.com/"><img src="assets/hero-banner.png" alt="Docalto — Your Complete Offline PDF Studio for Android. 156+ document tools, smart camera scanner, digital signature verification, AI assistant, and direct cloud — all on your phone." width="840"></a>
 </p>
 
-<h1 align="center">Docalto</h1>
+<h1 align="center">Docalto — Offline PDF Studio, Scanner &amp; Document Suite for Android</h1>
 
 <p align="center">
-  <b>Ask any file. Get the answer with the page.</b><br>
-  Turn on Online AI when you want it. It stays off until you allow it. Bring your own key for Gemini, Claude, OpenAI, Grok, or an OpenAI-compatible model. Chat with your files in Docalto Assistant. 92 tools, on your phone. No account. No upload.<br>
-  Developed by Tordroid · GitHub: <a href="https://github.com/1tordroid">1tordroid</a> · <a href="https://tordroid.com">tordroid.com</a>
-</p>
-
-<p align="center">
-  <a href="https://play.google.com/apps/testing/com.tordroid.docalto"><img alt="Get it on Google Play" src="https://img.shields.io/badge/Google_Play-Get_it-414141?style=for-the-badge&logo=googleplay&logoColor=white"></a>
-  <a href="https://play.google.com/apps/testing/com.tordroid.docalto"><img alt="Join testing" src="https://img.shields.io/badge/Join-testing-c6e34a?style=for-the-badge"></a>
-  <a href="https://play.google.com/apps/testing/com.tordroid.docalto"><img alt="Google Play (testing)" src="https://img.shields.io/badge/Google_Play-testing-414141?style=for-the-badge&logo=googleplay&logoColor=white"></a>
-  <img alt="Android 8+" src="https://img.shields.io/badge/Android-8%2B-3ddc84?style=for-the-badge&logo=android&logoColor=white">
-  <a href="https://docalto.tordroid.com/"><img alt="Website" src="https://img.shields.io/badge/website-docalto.tordroid.com-1d1d1b?style=for-the-badge"></a>
+  <strong>156+ PDF, scan, sign, OCR, convert &amp; AI tools running right on your phone.</strong><br>
+  No mandatory account · Zero forced cloud uploads · True OLED dark mode · Private by design
 </p>
 
 <p align="center">
-  <a href="https://play.google.com/apps/testing/com.tordroid.docalto"><b>Get it on Google Play</b></a> ·
-  <a href="https://play.google.com/apps/testing/com.tordroid.docalto">Google Play (testing)</a> ·
-  <a href="#join-testing">Join testing</a> ·
-  <a href="https://docalto.tordroid.com/">Website</a> ·
-  <a href="COMPARISON.md">Compare</a> ·
-  <a href="CHANGELOG.md">Changelog</a> ·
-  <a href="https://docalto.tordroid.com/privacy/">Privacy</a> ·
-  <a href="https://t.me/Docalto_tordroid_Playstore">Telegram</a>
+  <a href="https://play.google.com/apps/testing/com.tordroid.docalto"><img src="https://img.shields.io/badge/Google%20Play-Join%20Testing%20%26%20Install-a3e635?style=for-the-badge&logo=google-play&logoColor=0b1120&labelColor=15181e" alt="Get Docalto on Google Play"></a>
+  <a href="https://docalto.tordroid.com/"><img src="https://img.shields.io/badge/Website-docalto.tordroid.com-60a5fa?style=for-the-badge&logo=google-chrome&logoColor=white&labelColor=15181e" alt="Docalto Website"></a>
+  <a href="https://t.me/Docalto_tordroid_Playstore"><img src="https://img.shields.io/badge/Telegram-Community-38bdf8?style=for-the-badge&logo=telegram&logoColor=white&labelColor=15181e" alt="Telegram Community"></a>
 </p>
 
 <p align="center">
-  <img src="assets/feature-graphic.png" width="820" alt="Docalto: ask any file and get the answer with the page; offline PDF tools, scanner and Assistant on your phone">
-</p>
-
-**Docalto** is a free, offline **PDF reader and PDF editor for Android** that also works as a **document scanner**, **PDF compressor**, **PDF converter**, **OCR** (text from images) and **QR code and barcode scanner**. Read, view, edit, annotate, merge, split, compress, resize, convert (image to PDF, JPG to PDF, PDF to Word, Word to PDF), sign and e-sign, fill forms, add a watermark, password-protect or unlock a PDF, all on your phone, with **no PC needed** and no upload. It is an offline, no-account **alternative to Adobe Acrobat, CamScanner, iLovePDF, Smallpdf and WPS PDF** for everyday PDF work on Android. Docalto is in 15 app languages, including Hindi and 10 other languages widely used in India.
-
-Download: [Google Play (testing)](https://play.google.com/apps/testing/com.tordroid.docalto) · Website: [docalto.tordroid.com](https://docalto.tordroid.com/)
-
-1. **Docalto Assistant.** Chat with one file or several and get answers with page numbers you can tap. Offline search always works; your own key or AI account is an opt-in online engine. Plans show the steps first, like "make this 200 KB, then sign it", and run nothing until you confirm.
-2. **Edit text in photos, and in Hindi.** Change words in a scanned page or a photo in your PDF and keep the original font, size and colour. Add text and line edit also accept Hindi and other Indian scripts, drawn so they look right in any PDF viewer.
-3. **Online AI, off until you allow it, with your own key.** A switch covers AI, translation and cloud tools. Gemini, Claude, OpenAI, Grok (xAI), or an OpenAI-compatible model; keys stay encrypted on the phone. No Docalto account, and documents are not uploaded.
-
-The rest of the Docalto toolkit, including My shortcuts, backup, the update check and all 92 tools, is listed below.
-
-> **Docalto is free while we build it.** We are developing it and making it better. Ads and optional subscriptions come later.
-
-> This repository holds Docalto's release notes, changelog, comparison and screenshots. It has **no source code, no keys and no APKs**. Get the app from [Google Play (testing)](https://play.google.com/apps/testing/com.tordroid.docalto) or [docalto.tordroid.com](https://docalto.tordroid.com/).
-
-## Why Docalto (Android & PC comparison)
-
-Docalto is an offline-first PDF toolkit and document scanner for Android. There is no account, and documents are not uploaded unless you turn on an online feature.
-
-We compared Docalto against both **leading Android apps** (25 November 2026) and **leading PC software** (26 November 2026: FineReader PDF, Foxit PDF Editor, PDFelement, Nitro PDF Pro, PDF24 Creator, WPS Office and Microsoft 365 Word):
-
-- **Where PC tools go further:** FineReader PDF, Foxit, PDFelement and Nitro go further as professional desktop PDF or OCR editors; WPS Office and Microsoft 365 Word are fuller office suites. Foxit's official 2026.2 pages describe Local AI on the device and a customer-configured OpenAI-compatible model. PDF24 Creator is a free Windows toolkit that officially keeps files on the PC, with no account.
-- **What stands for Docalto on Android:** Among the leading Android apps we compared in November 2026, we did not find this on-device combination: photo-text editing, Online AI off until you allow it with your own key (Gemini, Claude, OpenAI, Grok, or OpenAI-compatible), File Rescue and rare image formats, a labelled fill ("Filled in, not recovered"), and offline signature checks against India's CCA roots.
-
-“Only in Docalto” stays limited to the compared Android apps, not desktop software. Full sourced tables and URLs: [COMPARISON.md](COMPARISON.md). Docalto has no iOS or desktop app and no cloud sync.
-
-## What's new
-
-Office editing, books and comics, new page tools and a cleaner Home:
-
-- **Office editing.** Bold, italic, colours and sizes in Word, formulas and number formats in Excel, slides and speaker notes in PowerPoint, new blank documents, and old DOC, XLS and PPT files turned into DOCX, XLSX and PPTX.
-- **Books and comics.** Read EPUB, MOBI, FB2 and AZW3 books, CBZ, CB7 and CBT comics, and Pages, Numbers, Keynote, Hangul and CHM files.
-- **Page tools.** Auto rotate, split pages into halves or quarters, put a letterhead on every page, draw redaction boxes, redact typed words, page orders, merge options and many more export formats.
-- **Photos and handwriting.** Find receipts, pages and ID cards among the photos you pick, and turn handwritten notes into a typed PDF or Word file.
-- **Charts in Office files.** Bar, column, line and pie charts show in Word and PowerPoint files.
-- **A cleaner Home.** Quick tools in two rows, the last 3 recent and last 5 starred files with See all, rounded tiles and one calm mark for AI.
-
-Full notes: [latest release notes](release-notes/v2.7.0.md) · [CHANGELOG.md](CHANGELOG.md)
-
-SHA-256 of the current Play-signed universal APK (180,951,132 bytes), for checking a copy you were given by Tordroid: `2604531e5867433c73e483660fa3f011e6f7fe4a4455a00ab47f1cd29d2c8be5`
-
-Google Play status: 2.7.0 is in review for closed testing on Google Play; 2.6.8 is available there now.
-
-### App signing
-
-The app on Google Play is signed by Google Play with this app signing certificate SHA-256: `B7:59:9C:08:92:2C:8D:E8:2B:DD:31:6A:AC:47:76:D0:18:16:56:AC:29:C8:2E:6E:C6:6F:42:19:87:CE:4E:D6`.
-
-All versions: [CHANGELOG.md](CHANGELOG.md) · [Releases](https://github.com/1tordroid/Docalto-Releases/releases)
-
-## Features
-
-**Scan and QR**
-- Scan documents, books, ID and business cards to PDF at full quality; whiteboard filter, ID front and back on one page, business card to contact.
-- QR codes and barcodes from the camera, a gallery photo (several codes at once) or inside PDFs. Open links, email, phone, UPI and maps in one tap, or copy the contents.
-- One all-in-one Docalto scanner with six modes (Document, Text, QR & Barcode, ID card, Business card, Book). Every mode takes Gallery pictures and PDF pages too, the QR reader finds several codes in one picture, and Google's document scanner stays optional.
-- Next steps after every scan, and Undo this copy. The scanner works on phones without Google Play services.
-
-**Read**
-- Smooth pinch and double-tap zoom on heavy pages, sharp at every level: up to 16× to 64× depending on your phone's memory, and up to 128× with Extra zoom on 8 GB phones. Go to page, thumbnails, contents, bookmarks, search inside the PDF.
-- Night and sepia modes. Read aloud with an offline voice, plain-text view. Select text on the page, then copy or translate it.
-
-**Edit and sign**
-- Edit existing text in its original font, find and replace, and edit text in photos and scans inside a PDF while keeping the original look.
-- Pen, highlight, underline, strikethrough, text, shapes, arrows, notes, whiteout. Markup removal in one step.
-- Add text and line edit in Hindi and other Indian scripts. Saving a signed PDF after comments or form filling keeps the earlier signatures valid.
-- Your signature, remembered. Digital ID signatures, with an optional timestamp (only a hash is sent).
-
-**Organize and convert**
-- Merge without quality loss, split by pages or by size, reorder, rotate, delete pages, pages on one sheet, booklet order, batch jobs.
-- Images to PDF, PDF to JPG or one long image, extract images, crop margins, compare two PDFs, page numbers, Bates numbers, forms, watermark studio.
-- PDF/A-2b archive copies. Read DOC, DOCX, XLS, XLSX, PPT, PPTX, OFD, TXT and CSV; Word to PDF; PDF to Word, Excel and PowerPoint with layout kept.
-
-**Compress**
-- Three PDF levels, photos by quality or size. Smart compress and Smart resize fit a PDF or picture to a size such as 200 KB, 2 MB or 5 MB, or resize pictures by pixels, centimetres or presets.
-
-**Smart tools and Online AI**
-- Summary and Ask this PDF, key info (dates, amounts, invoice numbers), auto-redact personal details, read handwriting, OCR and translate on the phone, smart file names.
-- When you turn Online mode on, AI can step into tools, shortcuts and search. Use your own key for Gemini, Claude, OpenAI, Grok, or an OpenAI-compatible model.
-- Docalto Assistant chats with your files and answers with page numbers; plans show the steps before anything runs.
-- AI Enhance makes scans clearer and photos sharper, offline on the phone.
-
-**My shortcuts and Files**
-- My shortcuts run several tools on one file with a single tap, ready-made or your own.
-- Files: one library for your documents, Starred files, Cloud accounts, Cloud apps (shown as Under development), a sync folder, and Find in files for words across recent PDFs, by exact words or by meaning.
-
-**Almost any picture**
-- JPG, PNG, WebP, GIF, HEIC, AVIF, JPEG 2000, JPEG XL, every TIFF page, Photoshop, SVG, EMF, WMF, camera RAW previews and older professional formats. File Rescue for damaged files. A fill for a cut picture is always marked "Filled in, not recovered".
-
-**Security**
-- Password-protect PDFs (AES-256), remove a password you know, repair damaged PDFs, remove hidden details.
-- Verify signatures offline, including India's CCA roots. Optional app lock with fingerprint or screen lock; saved PDF passwords are encrypted.
-
-**Your look**
-- Light, dark, AMOLED black or follow your phone; wallpaper colours on Android 12+; seven home-screen icons. 15 languages.
-- A ? help button on every tool, and Report this answer for AI answers.
-- Voice search: tap the mic and say what you need. Speech turns into text offline on the phone, after a small voice pack download you agree to.
-
-## Docalto at a glance: PDF tools and keywords
-
-| You want to | Docalto tool |
-| --- | --- |
-| Read and view PDFs | PDF reader and viewer with deep, smooth zoom, thumbnails, bookmarks, search, night and sepia modes, offline read aloud |
-| Edit PDF text | PDF editor: edit existing text in its original font, find and replace, edit text in photos and scans, add Hindi and Indian-script text |
-| Scan paper documents | All-in-one document scanner for pages, text, books, ID cards and business cards, from the camera or Gallery, saved as PDF or JPG |
-| Find a tool by voice | Offline voice search: say “compress PDF” or “merge” and Docalto finds the tool |
-| Compress a PDF or photo | PDF compressor with three levels, photo compression, Smart compress to a size like 200 KB |
-| Ask a document a question | Docalto Assistant: chat with one file or several, answers with page numbers you can tap |
-| Convert files | Image to PDF, JPG to PDF, PDF to JPG, PDF to Word, Excel and PowerPoint, Word to PDF |
-| Organize pages | Merge PDF, split PDF, reorder, rotate, delete, booklet order |
-| Sign documents | Signature, e-sign, digital ID signatures, offline signature checks |
-| Fill forms and mark up | Fill and flatten forms, pen, highlight, underline, text, shapes, notes |
-| Get text from images | OCR on the phone, searchable scans, handwriting (experimental) |
-| Scan codes | QR code scanner and barcode scanner, from the camera, a gallery photo (several codes in one picture) or a PDF |
-| Protect or unlock | Password-protect PDFs (AES-256), remove a password you know, auto-redact personal details |
-| Watermark | Watermark Studio for text or your logo |
-
-People often look for an offline PDF reader, a free PDF editor for Android, a PDF compressor to compress a PDF on the phone, a document scanner or scan-to-PDF app, an image to PDF or JPG to PDF converter, a PDF to Word converter, merge and split PDF tools, a way to sign a PDF or add an e-signature, fill PDF forms, an OCR app for image to text, a QR code or barcode scanner that reads several codes from one photo, an ID card or book scanner, offline voice search, a PDF password remover or a watermark tool. Docalto brings these together in one privacy-first Android app, with Hindi and other Indian languages.
-
-Compare Docalto with popular PDF and scanner apps: [Docalto vs Adobe Acrobat](https://docalto.tordroid.com/compare/adobe-acrobat/) · [Docalto vs CamScanner](https://docalto.tordroid.com/compare/camscanner/) · [Docalto vs iLovePDF](https://docalto.tordroid.com/compare/ilovepdf/) · [Docalto vs Smallpdf](https://docalto.tordroid.com/compare/smallpdf/)
-
-## Screenshots
-
-<p align="center">Real screens from the app, with sample documents.</p>
-
-<p align="center">
-  <img src="assets/screenshots/en/01_home.png" width="200" alt="Home: quick tiles, the free-while-we-build notice, Recent, Starred and My Documents">
-  <img src="assets/screenshots/en/02_scan.png" width="200" alt="Scan: scan a document, use Pro Camera, or scan a QR code or barcode">
-  <img src="assets/screenshots/en/03_my_shortcuts.png" width="200" alt="My shortcuts: ready-made and your own, each with Run">
-  <img src="assets/screenshots/en/04_files.png" width="200" alt="Files: this device, Photos, My Documents, Starred, Cloud accounts, Cloud apps (Under development), a sync folder and Find in files">
+  <img src="https://img.shields.io/badge/Android-8.0%2B%20(64--bit)-a3e635?style=flat&labelColor=15181e" alt="Android 8.0+ 64-bit">
+  <img src="https://img.shields.io/badge/Tools-156%2B%20Offline-60a5fa?style=flat&labelColor=15181e" alt="156+ Offline Tools">
+  <img src="https://img.shields.io/badge/Privacy-Zero%20Uploads-34d399?style=flat&labelColor=15181e" alt="Zero Uploads">
+  <img src="https://img.shields.io/badge/Account-Not%20Required-c084fc?style=flat&labelColor=15181e" alt="No Account Required">
+  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/Changelog-Full%20History-f8fafc?style=flat&labelColor=15181e" alt="Full Changelog"></a>
 </p>
 
 <p align="center">
-  <img src="assets/screenshots/en/05_tools.png" width="200" alt="Tools: all 92 in two columns, with the Docalto Assistant card, favourites, section tabs and search">
-  <img src="assets/screenshots/en/06_pdf_viewer.png" width="200" alt="The PDF viewer with the tools bar">
-  <img src="assets/screenshots/en/07_compress_pdf.png" width="200" alt="Compress PDF, with the ? help button and next steps">
-  <img src="assets/screenshots/en/08_settings.png" width="200" alt="Settings: your own API key, the online data switch and appearance">
+  <sub>Install via <a href="https://play.google.com/apps/testing/com.tordroid.docalto">Google Play Testing Opt-In</a> · <a href="https://play.google.com/store/apps/details?id=com.tordroid.docalto">Google Play Store Listing</a> · <a href="CHANGELOG.md">Full Version History</a></sub>
 </p>
 
-<details>
-<summary>हिन्दी में (Hindi screens)</summary>
+---
+
+## See Docalto in Action
 
 <p align="center">
-  <img src="assets/screenshots/hi/01_home.png" width="200" alt="Home, in Hindi">
-  <img src="assets/screenshots/hi/02_scan.png" width="200" alt="Scan, in Hindi">
-  <img src="assets/screenshots/hi/03_my_shortcuts.png" width="200" alt="My shortcuts, in Hindi">
-  <img src="assets/screenshots/hi/04_files.png" width="200" alt="Files, in Hindi">
+  <img src="assets/gallery-strip-1.png" alt="Docalto Home, 156+ Tools &amp; AI Assistant, Smart Camera Scanner, and One-Tap Shortcuts" width="840">
 </p>
 
 <p align="center">
-  <img src="assets/screenshots/hi/05_tools.png" width="200" alt="Tools, in Hindi">
-  <img src="assets/screenshots/hi/06_pdf_viewer.png" width="200" alt="The PDF viewer, in Hindi">
-  <img src="assets/screenshots/hi/07_compress_pdf.png" width="200" alt="Compress PDF, in Hindi">
-  <img src="assets/screenshots/hi/08_settings.png" width="200" alt="Settings, in Hindi">
+  <img src="assets/gallery-strip-2.png" alt="Docalto Files &amp; Direct Cloud, Audiobooks Streaming, Read Aloud Word Highlighting, and True OLED Dark Mode" width="840">
 </p>
 
-<p align="center">
-  <img src="assets/screenshots/hi/09_voice_search.png" width="200" alt="Voice search in Hindi: Docalto listens on the phone and shows the words as you speak">
-  <img src="assets/screenshots/hi/10_voice_results.png" width="200" alt="Voice search results in Hindi">
-  <img src="assets/screenshots/hi/11_scanner.png" width="200" alt="The all-in-one scanner in Hindi, with all six modes">
-  <img src="assets/screenshots/hi/12_qr_multi_codes.png" width="200" alt="Four codes found in one Gallery picture, in Hindi">
-</p>
+---
 
-<p align="center">
-  <img src="assets/screenshots/hi/13_scan_pages.png" width="200" alt="Four pages scanned from Gallery, with the next steps, in Hindi">
-</p>
+## Why Switch to Docalto?
 
-</details>
+Most mobile PDF editors and scanner apps lock basic actions behind paywalls, require an account before you open a file, or upload your private contracts and IDs to remote servers just to compress or merge them.
 
-<sub>Screens show sample files, not personal documents. Google Play and the Google Play logo are trademarks of Google LLC.</sub>
+**Docalto flips that completely.** It is a fast, offline-first Android alternative to **Adobe Acrobat**, **CamScanner**, **iLovePDF**, **Smallpdf**, **Foxit**, and **Xodo** — combining a full PDF editor, document scanner, digital signature verifier, file converter, audiobook/read-along reader, and smart AI assistant in one clean app.
 
-## Get Docalto
+| Feature | Docalto | Typical Cloud PDF Apps |
+|---|---|---|
+| **Works 100% offline** | Yes — 156+ tools run locally on your phone | Uploads files to remote servers |
+| **Mandatory account / sign-in** | None — open and work immediately | Required before editing or saving |
+| **Digital signature LTV/OCSP &amp; green tick** | Verify LTV/DSS, import CA certs, save green-tick PDF | Desktop-only or paid enterprise |
+| **Document version comparison** | Side-by-side paragraph, form &amp; annotation diffs | Paid desktop add-on |
+| **Smart AI Assistant** | Offline on-device **or** your own API key (default-on with 1-tap toggle) | Locked subscription tiers |
+| **Batch target-size compression** | Exact per-file or total MB budget + never-inflate guard | File count &amp; size caps |
+| **Direct cloud (Drive, WebDAV, FTP, NAS)** | Phone ↔ your cloud directly, zero middleman server | Proprietary cloud lock-in |
+| **One-tap multi-step shortcuts** | Chain Scan → OCR → Translate or Compress → Share | Manual step-by-step |
 
-Docalto is rolling out to **closed testing (Alpha) on Google Play**. Get it from [Google Play (testing)](https://play.google.com/apps/testing/com.tordroid.docalto). The website is [docalto.tordroid.com](https://docalto.tordroid.com/). A copy installed from Google Play is signed with the [app signing certificate](#app-signing) above.
+---
 
-### Join testing
+## What's Inside
 
-1. Join the tester group **[docalto-testers](https://groups.google.com/g/docalto-testers)** with your Google account.
-2. Open the **[Docalto test page](https://play.google.com/apps/testing/com.tordroid.docalto)** and tap **Become a tester** (opt-in) with your Google account.
-3. Install the **TEST** version of Docalto from the Play Store with that same account. Do not install the public version from the regular Play Store listing.
-4. Keep it installed for 14 days, and please open the app once every day.
+### PDF Editor, Forms &amp; Digital Signatures
+- **Digital Signature Verification &amp; Green-Tick Save:** Verify embedded LTV/DSS, timestamps, and OCSP/CRL revocation; trust signer certificates or import CA files (`.cer`, `.crt`, `.pem`); save a validated PDF with a green verification tick without breaking the original signature.
+- **Document Version Comparison:** Compare two PDF revisions side by side with paragraph, metadata, form-field, and annotation diffs plus plain-text summary export.
+- **Full Editing &amp; Forms:** Edit PDF text and paragraphs with Unicode reflow, convert handwriting ink to PDF notes, export filtered comment summaries (PDF/Markdown/TXT), check spelling offline, and fill forms with automatic date formatting, CSV/JSON data export, and dynamic XFA inspection.
 
-Please do **NOT** install the public version; only the test version installed after opting in counts toward the 12 testers.
+### Smart Scanner, OCR &amp; QR
+- **Pro Camera Scanner:** Auto-edge detection on cluttered or low-contrast backgrounds, corner magnifier, fine rotation dial, macro &amp; night hints, perspective fix, and ID-card/whiteboard/long-screenshot capture.
+- **Strict Verified Searchable OCR:** Automatically verifies every OCR page's invisible text layer after saving and retries any page that fails.
+- **Multi-Code QR &amp; Barcode Scanner:** Scan and read multiple QR codes and barcodes in a single frame.
 
-🙏 Your help only counts, and Docalto can only pass Google Play Console review, if you tap **Become a tester** and download the TEST (testing) version. Please don't tap **Install** on the public version.
+### Smart AI Assistant (Offline-First + Bring Your Own Key)
+- **Interconnected Across Tools:** Chat with any document, review files, compare versions, generate slide decks, build mind maps, edit copy, and auto-fill forms.
+- **Smart Online &amp; Offline Routing:** Works offline out of the box. When you connect your own API key, online mode is active by default (with a clear token-usage notice and one-tap **Turn off** toggle), complete with prompt caching, tier-based model routing, billing detection, and automatic offline fallback.
 
-<p align="center">
-  <a href="https://www.virustotal.com/gui/url/4898d0439bb68986c07a49ab2a1db1ba877d6ce257e74571f954e1ccf5f8d006"><img alt="Scan this page on VirusTotal" src="https://img.shields.io/badge/VirusTotal-Scan_this_page-394eff?style=for-the-badge&logo=virustotal&logoColor=white"></a>
-</p>
+### Compress, Merge, Split, Overlays &amp; Convert
+- **Batch Target-Size PDF Compression:** Compress multiple PDFs at once to per-file or total batch size budgets with a never-inflate guard and one-tap ZIP export.
+- **Multi-Layer Overlays:** Stack multiple foreground and background PDF, image, and text overlays in one pass with independent opacity, scale, rotation, page ranges, and z-order.
+- **Slides from Doc &amp; Mind-Map Export:** Turn PDF, DOCX, Markdown, or text files into themed PPTX or slide PDF presentations, and export non-overlapping mind maps as crisp PNG/JPEG images.
+- **Universal Formats:** PDF, DOCX, XLSX, PPTX, Markdown, HTML, JPG, PNG, WebP, HEIC, JP2, JXL, EPUB, CBZ/CBR, and archives — plus wider Open-with and Share-into routing by magic bytes.
 
-<p align="center">Distributed only through Google Play and scanned by Google Play Protect.</p>
+### Audiobooks, Read Along &amp; Direct Cloud
+- **Cloud Audio Streaming &amp; Live Sync Progress:** Stream cloud audiobooks over HTTP range requests with retry backoff, chapter controls, and sleep timer; watch real-time library &amp; cloud sync progress with ETA, cancel, and retry.
+- **Read Aloud with Live Word Highlighting:** Follow books and PDFs with synced audio or offline phone voices.
+- **One-Tap Shortcuts &amp; Routines:** Automate recurring multi-step workflows in a single tap.
+
+---
 
 ## Requirements
 
-- A 64-bit Android phone or tablet (64-bit ARM), running Android 8.0 or later. Phones and tablets are both supported. 32-bit devices are not supported.
-- Memory: minimum 4 GB RAM; 6 GB RAM or more is recommended.
-- Tested on OnePlus 12, OnePlus Nord 4 and OnePlus 15.
+- **OS:** Android 8.0 (Oreo, API 26) or newer — strictly **64-bit (`arm64-v8a`)**
+- **Memory:** Minimum 4 GB RAM; 6 GB RAM or more recommended for heavy OCR and large PDFs
+- **Tested on:** OnePlus 12, OnePlus Nord 4, and OnePlus 15
+
+---
 
 ## Privacy
 
-Viewing, editing, converting, scanning, OCR and translation run on the device. Docalto does not upload, share or collect your documents unless you turn on an online feature and agree, and there is no account. Docalto is free while we build it; ads and optional subscriptions come later. Full details: [privacy policy](https://docalto.tordroid.com/privacy/) · [terms](https://docalto.tordroid.com/terms/) · [SECURITY.md](SECURITY.md).
+Viewing, editing, converting, scanning, OCR, digital verification, and translation run locally on your phone. Docalto does not require an account and never uploads your documents unless you explicitly turn on an online feature or connect your own cloud/API key. Docalto is free while we build it; ads and optional subscriptions come later.
 
-## Support
+Read the full [Privacy Policy](https://docalto.tordroid.com/privacy/) · [Terms](https://docalto.tordroid.com/terms/) · [SECURITY.md](SECURITY.md).
 
-- Telegram channel: https://t.me/Docalto_tordroid_Playstore
-- Support: https://t.me/Tordroid_admin
-- Website: https://docalto.tordroid.com/
+---
 
-## Follow Tordroid projects
+## Changelog &amp; Releases
 
-- GitHub: https://github.com/1tordroid
-- All apps: https://tordroid.com/
-- [Droid Stream](https://droidstream.tordroid.com/): media app for phones and tablets
-- [Droid Stream TV](https://droidstream.tordroid.com/tv/): media app for Android TV, Google TV and Fire TV
-- [CleanYourTV](https://cleanyourtv.tordroid.com/): clean home screen for Google TV
-- [Remote Mapper](https://tordroid.com/remote-mapper/): choose what a TV remote button opens
-- [OmniTor](https://omnitor.tordroid.com/): AI gateway on your phone
-- [Dialer Port](https://dialer.tordroid.com/): ColorOS dialer for OnePlus
-- [Tordroid Plus](https://tordroid.com/plus/): family drive app, invite only
+Every release changelog from version `1.1.0` through `2.9.0` is preserved in [CHANGELOG.md](CHANGELOG.md) and under [GitHub Releases](https://github.com/1tordroid/Docalto-Releases/releases).
+
+## Support &amp; Community
+
+- **Google Play Testing Opt-In:** https://play.google.com/apps/testing/com.tordroid.docalto
+- **Google Play Listing:** https://play.google.com/store/apps/details?id=com.tordroid.docalto
+- **Website:** https://docalto.tordroid.com/
+- **Telegram Community:** https://t.me/Docalto_tordroid_Playstore
+- **Direct Support:** https://t.me/Tordroid_admin
+
+## More Tordroid Projects
+
+- **GitHub:** https://github.com/1tordroid · **All Apps:** https://tordroid.com/
+- [Droid Stream](https://droidstream.tordroid.com/) — media app for Android phones and tablets
+- [Droid Stream TV](https://droidstream.tordroid.com/tv/) — media app for Android TV, Google TV, and Fire TV
+- [CleanYourTV](https://cleanyourtv.tordroid.com/) — clean home screen for Google TV
+- [Remote Mapper](https://tordroid.com/remote-mapper/) — choose what a TV remote button opens
+- [OmniTor](https://omnitor.tordroid.com/) — AI gateway on your phone
+- [Dialer Port](https://dialer.tordroid.com/) — ColorOS dialer for OnePlus
+- [Tordroid Plus](https://tordroid.com/plus/) — family drive app (invite only)
 
 ## License
 
-Copyright © 2026 Tordroid. All rights reserved. Docalto is not open source. The files here may be viewed and linked to, but not copied or redistributed. See [LICENSE](LICENSE).
+Copyright © 2026 Tordroid. All rights reserved. Docalto is proprietary software (not open source). Files in this repository may be viewed and linked to, but not copied or redistributed. See [LICENSE](LICENSE).
 
-<sub>Google Play and the Google Play logo are trademarks of Google LLC.</sub>
+<sub>Google Play and the Google Play logo are trademarks of Google LLC. All third-party product names mentioned for comparison belong to their respective owners.</sub>

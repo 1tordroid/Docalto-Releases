@@ -1,8 +1,75 @@
 # Changelog
 
-All user-facing changes to Docalto, newest first. Per-version notes are in [release-notes/](release-notes/) and on the [Releases](https://github.com/1tordroid/Docalto-Releases/releases) page. The changelog is also on the website: https://docalto.tordroid.com/
+All user-facing changes to Docalto, newest first. Per-version notes are in [release-notes/](release-notes/) and on the [Releases](https://github.com/1tordroid/Docalto-Releases/releases) page.
 
 This repository starts at **1.1.0** (versionCode 2), imported on 1 November 2026. There is no 1.0.x tag or version name in the git history. Version codes that shipped under a version name are listed with that name. **1.3.0** was development work on this branch. It was renamed to **2.0.0** before any 1.3.0 release.
+
+## 2.9.0
+
+versionName **2.9.0**, versionCode **29**. December 2026.
+
+- **New: Digital signature trust & green-tick save.** Verify embedded LTV/DSS, timestamps and OCSP/CRL revocation, inspect detected signature lines, trust signer certificates or import CA files (.cer/.crt/.pem), and save a validated PDF with a green tick without breaking the original signature (or save a universal print/share green-tick copy).
+- **New: Upgraded AI Assistant across tools.** Interconnected across Review, Compare, Slides, Mind Map, Edit and Form Auto-Fill. Works offline on-device, and when your API key is connected, online mode stays on by default (with a clear token-usage notice and one-tap disable), adding prompt caching, tier-based model routing, billing detection and a local self-tuning feedback loop with automatic offline fallback.
+- **New: Document version comparison.** Compare saved PDF versions side by side with paragraph, metadata, form-field and annotation diffs, next/previous change navigation and a plain-text summary export.
+- **New: Batch target-size PDF compression.** Compress multiple PDFs at once with per-file or total batch size budgets, a never-inflate guard, and one-tap ZIP export.
+- **New: Multi-layer PDF, image & text overlays.** Stack multiple foreground and background overlay layers in one pass with independent opacity, scale, rotation, page ranges and z-order.
+- **New: Strict searchable OCR verification.** Automatically verify every OCR page's invisible text layer with PDFBox after saving and retry pages that fail.
+- **New: Handwriting to text, comments summary & spell check.** Convert ink strokes into PDF FreeText or sticky notes, export filtered PDF comment summaries (PDF, Markdown or TXT), and check spelling offline with a personal dictionary.
+- **New: Slides from doc & mind-map image export.** Turn PDF, DOCX, Markdown or text documents into themed PPTX or slide PDF presentations, and export non-overlapping mind maps as PNG or JPEG images.
+- **New: Cloud audio streaming & live sync progress.** Stream cloud audiobooks over HTTP range requests with retry backoff, and watch real-time library and cloud folder sync progress with ETA, cancel and retry.
+- **Improved: Forms, XFA & paragraph reflow.** Add AFDate formatting, auto-sizing and button appearances, fix hidden answers and comments, add CSV/JSON form data and dynamic XFA inspection, and harden Unicode paragraph reflow.
+- **Improved: Open-with, Share-into & app polish.** Route more document, comic, book, drawing and archive formats by magic bytes from other apps, and clean up About and Terms legal links.
+
+## 2.8.0
+
+versionName **2.8.0**, versionCode **28**. December 2026.
+
+- **New: A much better scanner.** The page is found on messy and low-contrast backgrounds, the corners have a magnifier and snap to the page, a dial turns the photo in fine steps to any angle, and crooked, sideways or upside-down pages straighten themselves.
+- **New: Long screenshots.** A long scrolling screenshot becomes several sharp, full-width pages cut between lines of text, or one long page if you prefer. Join screenshots puts several together into one.
+- **New: More page tools.** Split into a set number of files, by bookmarks or at QR divider sheets, any grid of pages on a sheet with borders, poster tiles, typed page orders, more overlay modes, and several photos on one scan saved as separate pictures.
+- **New: Document care tools.** Remove all pictures, adjust or replace page colours, unlock form fields, remove digital signatures, add a timestamp, see the scripts and all the details inside a PDF, add a QR stamp, and make a PDF look scanned.
+- **New: OCR modes.** Skip pages that already have text or read everything again, straighten and clean pages first, and save the text as a file.
+- **New: More formats.** Open email files (EML, MSG) and Kindle KFX books without a lock, turn DXF drawings, comics and emails into PDF, and save a PDF as a Kindle book, a video, PDF/X-4 or PDF/A 1b, 2b and 3b with a check.
+- **New: Forms and invoices.** See the data inside XFA forms and e-invoices, and find form fields on a page without an AI key.
+- **New: Earlier versions.** Docalto keeps the previous copy when you save over a PDF of up to 80 MB, so you can go back.
+- **New: Tags and file-name patterns.** Label files and filter by label, and let saved files and scans name themselves.
+- **New: Automation.** Save a chain of tools, run it on any files, or let a watched folder do it for every new PDF. Folder alerts tell you when files in a folder change.
+- **New: Photo tools.** Translate the text in a photo, restore old photos, count objects, measure with a sheet of paper or a card for scale, search photos by their words, and check a photo or PDF for signs of editing.
+- **New: Full SVG editor.** Select several shapes at once, join or cut them out of each other, move the points of a shape, draw with a pen, use gradients and dashed lines, lock layers, open and save SVGZ, and export as PDF, PNG or an animated GIF.
+- **New: Make things.** Posters, cards and invitations, letters and emails from templates, and answer sheets that Docalto grades.
+- **New: Listen and read along.** Play audiobooks and follow the words, make an audiobook from a book or PDF, translate a whole book, and make synced text from a recording.
+- **New: Audiobook editor.** Change the title, author, cover and chapters of an audiobook, split or join books, shorten long silences, or make one M4B book with chapters, and save it to the phone. Your original files are never changed.
+- **New: Wi-Fi Direct.** Send files straight to another phone running Docalto with no router, hotspot or internet: one phone shows a code, the other scans it.
+- **New: PikPak sign-in.** Sign in on PikPak's own page in your browser, then open and save your PikPak files. PikPak over WebDAV still works.
+- **New: FTP servers and a library sync file.** Open and save on an FTP server, and move your recent list, stars, bookmarks, signature, stamps and settings to another device in one locked file.
+- **New: Spanish, Portuguese and Indonesian.** Docalto now speaks 18 languages, and the newer tools are translated in all of them.
+- **Improved: Open file on Home.** It opens books, comics, email and Office files too, not only PDFs.
+- **Improved: Fill forms.** Fill a form on its own pages or as a list. Dropdown answers are saved, Hindi and the rupee sign appear, fields inside groups, radio buttons and choices show their real names, and the keyboard no longer covers the field.
+- **Improved: Read aloud.** It reads the whole file, starts where you are, remembers where it stopped, skips page numbers, and has lock screen controls.
+- **Improved: Translate PDF.** Pictures, tables, colours and page layout stay; only the words change.
+- **Improved: PDFs that showed blank pages.** Pages the phone cannot draw are now drawn by Docalto itself.
+- **Improved: PDF viewer.** Pages show sooner, search has next and previous and reads scans, and text sharpens while you move a zoomed page.
+- **Improved: Edit text.** Words are replaced inside the page in their own font, size and colour, also in PDFs made by Word and Chrome.
+- **Improved: PDF to Word and Excel.** Real paragraphs, headings, lists, tables, columns, pictures and colours; scans are read automatically, and Excel gets real numbers.
+- **Improved: Edit text in a picture.** Change a whole paragraph of a scan at once and let the words flow over its lines, with closer matching of light, typewriter and Hindi print.
+- **Improved: OCR.** The original page stays as sharp as it was, and links and bookmarks stay.
+- **Improved: Compress.** Pictures keep the sharpness they need on the page, and slow tools can be cancelled and show a percentage while they go through the pages.
+- **Improved: Merge, Split and Organize.** Links, bookmarks and form fields are kept, deleted pages are really gone from the file, and you can pick several pages at once with undo and redo.
+- **Improved: Sign.** A drawn signature moves as one piece with smooth lines, and a second certificate keeps the first one valid.
+- **Improved: Word, Excel and PowerPoint editing.** Formatting beside a changed word stays, totals update, and charts, filters, notes and other sheets follow when you add or delete rows and columns.
+- **Improved: Books, comics and email.** Books and comics open where you stopped, late chapters of big books are no longer missing, and email attachments open in Docalto.
+- **Improved: Compare, Ask PDF and Summary.** They read the whole file instead of the first 30 pages, and understand questions in Hindi.
+- **Improved: Watermark, page numbers and stamps.** Sharp, level on turned pages, and they accept Hindi.
+- **Improved: PDF to images.** Choose the pages, and Sharper is now 300 dpi.
+- **Improved: Files.** Renaming keeps the star, bookmarks and tags, and Word, Excel, PowerPoint, EPUB and EML files can be shared into Docalto from other apps.
+- **Improved: Wording in every language.** More than a thousand wrong or outdated texts were corrected.
+- **Fixed: Rotated pages.** Measure, Form builder, Sign request and Pictures place things where you tap on turned pages.
+- **Fixed: Missing text or pictures.** Some PDFs lost them after Split, Organize or OCR.
+- **Fixed: Sync.** A download or upload that breaks halfway no longer replaces a good file on the phone or in the cloud.
+- **Fixed: Password files.** Every tool asks for the password once instead of saying the file is not a PDF.
+- **Fixed: Signed PDFs.** Changing pictures or asking for a signature keeps earlier signatures valid.
+- **Fixed: Smaller bugs.** Page ranges such as 8- and -3, the file count when splitting every few pages, links and form fields after resizing pages, and handwriting that was straightened the wrong way.
+- **Improved: Security and stability.** Security and stability improvements.
 
 ## 2.7.0
 
