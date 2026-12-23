@@ -1,8 +1,25 @@
 # Changelog
 
-All user-facing changes to Docalto, newest first. Per-version notes are in [release-notes/](release-notes/) and on the [Releases](https://github.com/1tordroid/Docalto-Releases/releases) page.
+## 2.10.0
 
-This repository starts at **1.1.0** (versionCode 2), imported on 1 November 2026. There is no 1.0.x tag or version name in the git history. Version codes that shipped under a version name are listed with that name. **1.3.0** was development work on this branch. It was renamed to **2.0.0** before any 1.3.0 release.
+versionName **2.10.0**, versionCode **30**. December 2026.
+
+- **New: PDF tabs on phones.** Switch between open PDFs from a compact scrollable tab bar on phones as well as tablets whenever two or more documents are open.
+- **New: Stronger signature checks.** Checks signer trust, time stamps, revocation and India CCA roots, confirms before a signer is trusted, and saves a validated copy with a green tick without breaking the original signature.
+- **New: Edit PDFs by chatting.** Ask the AI Assistant in plain words to edit a PDF, review the planned edits, then undo, redo, save or save a copy.
+- **New: Speed reading.** Word-by-word speed reading, a reading ruler, reading stats, and reading place sync for books, comics and audiobooks.
+- **New: Offline photo search.** Find photos in folders you link by what is in them and the text they contain, with labels and text reading on the phone.
+- **New: PDF/A for archives.** Export vector PDF/A-2u and PDF/A-3u files with embedded fonts for long-term keeping.
+- **New: Receipts to Excel.** Scan a receipt or invoice into a structured Excel sheet with totals checked.
+- **New: DjVu files.** Open DjVu scans and books, several files at a time.
+- **New: Signed model packs.** Add-on model packs update only when their signature checks out.
+- **Improved: Full 18-language coverage.** All 2.9.0 features, digital signature verification, forms, batch compression, overlays and AI Assistant settings are now translated across all 18 app languages.
+- **Improved: Legacy Hindi PDF text recovery.** Automatically recovers readable Unicode Hindi text from older Kruti Dev, DevLys and Chanakya encoded PDFs without affecting modern Unicode documents.
+- **Improved: Office bold, italic & PowerPoint range editing.** Bold, italic and underline now toggle off as well as on in Word and PowerPoint documents, and PowerPoint range formatting preserves surrounding mixed runs.
+- **Improved: AI API key setup.** Saving an API key on a fresh install enables online Assistant mode right away, unless you turned it off, with a clear token notice and one-tap turn-off control.
+- **Fixed: What's new after an update.** The What's new prompt and page now show the changes of this version in all 18 languages instead of highlights from an earlier version.
+- **Fixed: Text cut off on small screens.** Labels and columns that were cut off now wrap onto the next line.
+- **Quality checks: Safer copies and release hygiene.** Copies made for hidden layers and print colours keep a PDF's protection instead of removing it, and updates come only from Google Play.
 
 ## 2.9.0
 
@@ -73,7 +90,7 @@ versionName **2.8.0**, versionCode **28**. December 2026.
 
 ## 2.7.0
 
-versionName **2.7.0**, versionCode **27**. 20 December 2026 (Asia/Calcutta, IST).
+versionName **2.7.0**, versionCode **27**. December 2026.
 
 - **New: Edit Word, Excel and PowerPoint properly.** Bold, italic, underline, colour and size in Word, with adding, splitting and deleting paragraphs; number and date formats, formulas and adding or deleting rows and columns in Excel; adding, deleting and moving slides, text formatting and speaker notes in PowerPoint.
 - **New: Create a document.** Start a new Word, Excel or PowerPoint file and edit it straight away.
@@ -92,7 +109,7 @@ versionName **2.7.0**, versionCode **27**. 20 December 2026 (Asia/Calcutta, IST)
 
 ## 2.6.9
 
-versionName **2.6.9**, versionCode **26**. 19 December 2026 (Asia/Calcutta, IST).
+versionName **2.6.9**, versionCode **26**. 19 December 2026.
 
 - **Improved: Calmer colours.** The Assistant, the search bar and the prompt border use the same Docalto blue as the rest of the app instead of purple and rainbow colours.
 - **Improved: Sync folder.** The Sync folder screen now carries its own name, searching for "sync folder" in any app language opens it, and Open from a cloud app is clearly marked Under development in every language. Searches for cloud accounts, WebDAV and Google Drive still open Cloud accounts.
@@ -103,24 +120,11 @@ versionName **2.6.9**, versionCode **26**. 19 December 2026 (Asia/Calcutta, IST)
 
 ## 2.6.8
 
-versionName **2.6.8**, versionCode **25**. 16 December 2026 (Asia/Calcutta, IST).
+versionName **2.6.8**, versionCode **25**. 16 December 2026.
 
-- **New: Docalto Assistant.** Chat with one file or several, get answers with page numbers you can tap, summaries of long files read in parts, explain, translate and rewrite a paragraph. Offline search always works; Gemini Nano runs on the phone where available; your own key or AI account is an opt-in online engine that shows exactly which pages it sends and can hide ID numbers, phones and emails first. Chats are saved encrypted on the phone and can be searched.
-- **New: Plans and routines.** Type what you want, like "make this 200 KB, then sign it". Docalto shows the steps first and runs nothing until you confirm; you can edit the plan, and signing always asks. Save a plan as a routine under My shortcuts › Routines.
-- **New: Extract tables, Create with Docalto, Fix OCR and My details.** Tables in a PDF go to Excel with numbers kept as numbers; a letter, resume or invoice is drafted from a few words and saved as a PDF; reading mistakes in scanned text are listed so you keep or reject each one; Fill form fills known fields from details kept encrypted on the phone and asks before ID numbers.
-- **New: Signed PDFs stay valid.** Saving a signed PDF after adding comments, filling a form or similar changes now appends the changes as an update, so the earlier signatures stay valid. Redaction and Remove hidden details still rewrite the whole file, so earlier versions are really gone.
-- **New: Hindi and other Indian-script text in PDFs.** Add text and line edit now accept Hindi and other shaped scripts. The letters are drawn as shaped outlines, so they look right in any PDF viewer, with an invisible text layer so the words can still be searched and copied. The dialog says so.
 - **New: FDF comment files.** Review file can now save a PDF's comments as an FDF file, the older comment format that Adobe Acrobat and other PDF apps read, and it opens FDF or XFDF comment files back onto a PDF, finding out which kind the file is by itself.
 - **New: Lines, polygons, polylines and stamps in comment files.** Straight-line, polygon, connected-line and stamp comments now go into XFDF and FDF files and come back from them, with their points, colour, author and stamp name. Imported shapes and stamps get a drawn outline so they show in any PDF viewer.
 - **New: Carets, file attachments and line endings in comment files.** Insert-here carets and attached files (with their paper clip, pin, graph or tag icon) now go into XFDF and FDF files and come back out with the attached file intact. Lines and connected lines keep their arrow, circle, square, diamond, bar or slash endings, and imported ones are drawn with them.
-- **Improved: Search, compare and scans.** Find in files can search by meaning as well as exact words, Compare PDFs explains the changes in plain words, a new scan gets a blur check, a document type and a suggested name, and after saving Docalto suggests next steps that fit the file.
-- **Improved: AI account sign-in and Assistant settings.** Sign in to an AI account in the browser instead of pasting a key, and Settings has an Assistant section for engines, privacy, My details and chats. An offline AI model is under testing and shown as coming soon.
-- **Fixed: Text from real-world PDFs.** Copy, search, read aloud and AI now read the real words that browsers and office apps store for Hindi, Tamil, Bengali, Malayalam and Arabic text (ActualText), put Arabic and Urdu lines in reading order, repair Indic letters stored in drawing order, and leave out hidden layers. A page whose text layer is unreadable is read with OCR in the viewer search and smart tools instead of showing junk. A damaged PDF that will not open is repaired into a copy and opened (your file is unchanged), and protected files open safely on Android 8.
-- **Improved: Offline text reading and Fix OCR.** Reading scanned pages (search, Assistant, smart tools, Fix OCR) no longer depends on Google's text module: when it is missing, the English and Hindi reader packaged in the app takes over, and a page with no readable text says so instead of showing nothing. Fix OCR "Apply" now saves a new PDF copy with the corrected invisible text layer (your file is unchanged); saving the text as a file is still there. Edit text no longer shows stray letters for text a file cannot spell out; it offers OCR instead.
-- **Improved: Libraries.** Kotlin 2.5, the latest Compose, Play Billing, Firebase and the on-device image description model are updated.
-- **Fixed: Small leftovers.** File picker label, PDF-only recent files, crop page count, HTML title metadata, key removal text and localized count lines.
-- **Improved: Honest signature notice.** When an edit removes or replaces content in a signed PDF, Docalto rewrites the file in full and says that the signature is no longer valid, instead of leaving the old content inside the file.
-- **Improved: Excel formulas.** Spreadsheets saved without formula results (common from scripts and some apps) now show calculated values, and date cells show in the workbook's own date format in the reader. In the editor, date cells show as a year-month-day date, and a date typed that way is saved back as a date. Formulas that refer to themselves stop safely.
 - **Improved: Icons.** The icons the app uses are now kept inside Docalto instead of coming from a Google library that has stopped getting updates. They look the same as before.
 - **Improved: PDF engine.** The code that reads and edits PDF files is now part of Docalto, with its Apache open-source licence and credits shown in Settings, Open-source licenses, in every language. PDFs open, save and edit exactly as before; it also lets us keep the engine up to date ourselves.
 - **Fixed: Damaged and tricky PDFs.** The PDF engine now carries more than 500 fixes made by the Apache PDFBox project since it was copied, so broken, huge or booby-trapped PDF files are refused or repaired instead of freezing or crashing the app, and text marked with replacement text (like some scanned and tagged files) is read correctly.
@@ -138,12 +142,20 @@ versionName **2.6.8**, versionCode **25**. 16 December 2026 (Asia/Calcutta, IST)
 - **Improved: Opening and reading PDFs.** The code that reads names inside pages is rewritten to do less work: in a 2,000-page test file, reading every page took about 20% less time and allocated about 22% less memory, and opening allocated about 30% less. Damaged files take the same repair path as before, with the same results.
 - **Improved: Cross icon on note comments.** The cross icon of imported note comments is redrawn with a cleaner symbol.
 - **Improved: SVG engine.** The code that draws SVG pictures is now part of Docalto too, with its open-source licence shown in Settings, Open-source licenses. SVG files open and draw exactly as before.
-- **Changed: Cloud apps shows Under development.** Cloud apps is marked "Under development" (Hindi: "विकासाधीन") on the Tools card, the Files row and the Recent files chip. Tapping it, or opening the Cloud apps search result, now shows an "Under development" message instead of opening the file picker. Cloud accounts and Sync folder work as before.
-- **Coming soon (built, switched off in this release):** paragraph editing that reflows text, rewrapping paragraphs in scans, the offline AI model, and readers for ebooks, comics, audio and old formats.
+
+- **New: Docalto Assistant.** Chat with one file or several, get answers with page numbers you can tap, summaries of long files read in parts, explain, translate and rewrite a paragraph. Offline search always works; Gemini Nano runs on the phone where available; your own key or AI account is an opt-in online engine that shows exactly which pages it sends and can hide ID numbers, phones and emails first. Chats are saved encrypted on the phone and can be searched.
+- **New: Plans and routines.** Type what you want, like "make this 200 KB, then sign it". Docalto shows the steps first and runs nothing until you confirm; you can edit the plan, and signing always asks. Save a plan as a routine under My shortcuts › Routines.
+- **New: Extract tables, Create with Docalto, Fix OCR and My details.** Tables in a PDF go to Excel with numbers kept as numbers; a letter, resume or invoice is drafted from a few words and saved as a PDF; reading mistakes in scanned text are listed so you keep or reject each one; Fill form fills known fields from details kept encrypted on the phone and asks before ID numbers.
+- **Improved: Search, compare and scans.** Find in files can search by meaning as well as exact words, Compare PDFs explains the changes in plain words, a new scan gets a blur check, a document type and a suggested name, and after saving Docalto suggests next steps that fit the file.
+- **Improved: AI account sign-in and Assistant settings.** Sign in to an AI account in the browser instead of pasting a key, and Settings has an Assistant section for engines, privacy, My details and chats. An offline AI model is under testing and shown as coming soon.
+- **Fixed: Text from real-world PDFs.** Copy, search, read aloud and AI now read the real words that browsers and office apps store for Hindi, Tamil, Bengali, Malayalam and Arabic text (ActualText), put Arabic and Urdu lines in reading order, repair Indic letters stored in drawing order, and leave out hidden layers. A page whose text layer is unreadable is read with OCR in the viewer search and smart tools instead of showing junk. A damaged PDF that will not open is repaired into a copy and opened (your file is unchanged), and protected files open safely on Android 8.
+- **Improved: Offline text reading and Fix OCR.** Reading scanned pages (search, Assistant, smart tools, Fix OCR) no longer depends on Google's text module: when it is missing, the English and Hindi reader packaged in the app takes over, and a page with no readable text says so instead of showing nothing. Fix OCR "Apply" now saves a new PDF copy with the corrected invisible text layer (your file is unchanged); saving the text as a file is still there. Edit text no longer shows stray letters for text a file cannot spell out; it offers OCR instead.
+- **Improved: Libraries.** Kotlin 2.5, the latest Compose, Play Billing, Firebase and the on-device image description model are updated.
+- **Fixed: Small leftovers.** File picker label, PDF-only recent files, crop page count, HTML title metadata, key removal text and localized count lines.
 
 ## 2.6.7
 
-versionName **2.6.7**, versionCode **23**. 10 December 2026 (Asia/Calcutta, IST).
+versionName **2.6.7**, versionCode **23**. 10 December 2026.
 
 - **New: Smart compress and Smart resize.** Fit a PDF or picture to a size such as 200 KB, 2 MB or 5 MB, keep it above a portal's minimum, or resize pictures by pixels, centimetres or presets like passport photo, A4 and Full HD. If the size cannot be reached, Docalto saves the closest and tells you.
 - **New: AI Enhance.** Clearer scans and sharper photos with a before and after slider, four styles and Make it options (clearer text, sharper, less noise, fix blur, 2× or 4× bigger). It runs offline on the phone; your own key is an opt-in online engine that asks first.
@@ -155,7 +167,7 @@ versionName **2.6.7**, versionCode **23**. 10 December 2026 (Asia/Calcutta, IST)
 
 ## 2.6.6
 
-versionName **2.6.6**, versionCode **22**. 10 December 2026 (Asia/Calcutta, IST).
+versionName **2.6.6**, versionCode **22**. 10 December 2026.
 
 - **New: One camera for every scan.** Tap Scan, or any tool or shortcut that starts with a scan, and the Docalto camera opens straight away, with no chooser first. Swipe the strip to change between Document, Text, QR & Barcode, ID card, Business card and Book. Select from gallery stays in every mode.
 - **New: QR & Barcode shortcut.** QR & Barcode now sits on Home right after Scan and opens the camera in QR & Barcode mode. All tools has a Scan QR or barcode card for links, Wi-Fi and UPI.
@@ -168,7 +180,7 @@ versionName **2.6.6**, versionCode **22**. 10 December 2026 (Asia/Calcutta, IST)
 
 ## 2.6.5
 
-versionName **2.6.5**, versionCode **21**. 10 December 2026 (Asia/Calcutta, IST).
+versionName **2.6.5**, versionCode **21**. 10 December 2026.
 
 - **New: Voice search inside Docalto.** Tap the mic in search and speak. Docalto asks for the microphone once, then listens on its own screen with a live wave and shows your words as you speak. Speech is turned into text on the phone by a small voice pack (English, Hindi, Telugu, Russian or Chinese) that you choose to download, so it works offline and on phones without Google services. Typing works as before.
 - **New: All-in-one scanner.** One Docalto camera with six modes: Document, Text, QR & Barcode, ID card, Business card and Book. Every mode has Select from gallery for JPEG, PNG, WebP, HEIC, GIF and BMP pictures and PDF pages, several at once where the mode allows. The QR reader finds several codes in one picture and says clearly when there is none. The tool cards open the scanner in their own mode, and the camera explains why it needs permission, while Gallery always works without it.
@@ -182,7 +194,7 @@ versionName **2.6.5**, versionCode **21**. 10 December 2026 (Asia/Calcutta, IST)
 
 ## 2.6.4
 
-versionName **2.6.4**, versionCode **20**. 9 December 2026 (Asia/Calcutta, IST).
+versionName **2.6.4**, versionCode **20**. 9 December 2026.
 
 - **New: Search by everyday words.** Search finds tools by everyday words as well as their names: "shrink", "reduce size" or "chhota" finds Compress, "join" finds Merge, "photo to pdf" finds Images to PDF. Every tool has its own search words in English and Hindi (Hindi typed in Devanagari or in English letters), and the most used tools have them in every app language. English words always work, whatever the app language. Tools whose names match still come first.
 - **New: Settings in search.** Search finds every setting. A new Settings filter in the search, and tapping a setting opens Settings showing that setting.
@@ -194,7 +206,7 @@ versionName **2.6.4**, versionCode **20**. 9 December 2026 (Asia/Calcutta, IST).
 
 ## 2.6.3
 
-versionName **2.6.3**, versionCode **19**. 9 December 2026 (Asia/Calcutta, IST).
+versionName **2.6.3**, versionCode **19**. 9 December 2026.
 
 - New look across the app: five tabs (Home, Scan, My shortcuts, Files, Tools), an Offline pill at the top, the Source Sans 3 typeface and new line icons. Every tool, setting and flow from 2.6.2 is still reachable, and settings and saved data carry over.
 - Home: quick tiles for Scan, Open file, PDF to Word, Edit, Merge, Compress, Sign, QR code and All tools; cards for the free notice, Edit text in photos and the on-phone recommendation with "Why this?"; Recent, Starred and My Documents with a one-line way to continue the last file.
@@ -208,12 +220,11 @@ versionName **2.6.3**, versionCode **19**. 9 December 2026 (Asia/Calcutta, IST).
 - Free while we build: a dismissible Home card, a Settings section and an About row lead to a page that explains that Docalto is free while it is developed and improved, and that ads and optional subscriptions are planned for later. The old shop page and the "Free today" counters are hidden while every tool is free; the billing and ad code stays in place, switched off.
 - Names: Flow is now My shortcuts everywhere, Audio overview is Audio summary, Cloud folders is Cloud apps. No crown or Pro badges remain.
 - Hindi: one spelling for PDF and फ़ाइल, "कनवर्ट करें" for Convert and "बदलें" only for Change, and "सबसे छोटी फ़ाइल".
-- Fixes: Extract text and the other text-reading tools no longer crash in the Google Play build, and barcode scanning, translation and handwriting start reliably there too. Changing the app language no longer closes the app. Tapping the label of Improve results with online data, of the per-feature online rows and of App lock now flips the switch. App lock on a phone without a screen lock asks you to set a Docalto PIN. Long tool titles, such as Ask this PDF, step down in size instead of being cut off.
 - Licences list Source Sans 3 (SIL Open Font License 1.1) and the Spectrum 2 workflow icons (Apache License 2.0).
 
 ## 2.6.2
 
-versionName **2.6.2**, versionCode **18**. 8 December 2026 (Asia/Calcutta, IST).
+versionName **2.6.2**, versionCode **18**. 8 December 2026.
 
 - Saving after an edit works again for PDFs that open without a password but limit changes (common for bank statements and tickets). The saved file keeps the same protection. A PDF that needs its open password, or does not allow changes, now gets a short message in the app language instead of a technical error, and every other failed save or task shows a short, translated reason.
 - Saving a replaced file now always truncates it first, and Pictures, Measure and Form builder save through the same safe path as the other tools.
@@ -221,44 +232,47 @@ versionName **2.6.2**, versionCode **18**. 8 December 2026 (Asia/Calcutta, IST).
 - Tool screens are cleaner: the three-line how-to text on file pickers and inside tools is gone. No tool or option was removed.
 - Edited words in photos blend in better: the font choice follows the weight of the original letters (a bold serif stays bold), and the camera's sharpening edge and the paper grain are measured around the old words and given to the new ones.
 - Copies installed from outside Google Play (the website download or a shared APK) now check the public release page for a newer version and show a notice with Get update and Later. Google Play installs keep updating through Play.
-- Word documents open with their real page layout: photos, columns, boxes and colours. Pages, headers and footers, tables, bullets, shapes and footnotes look like the original, scaled to the screen with pinch zoom. If a file cannot be laid out, it opens in the plain reader as before.
-- Excel sheets open as real sheets, with dates shown as dates, number formats, colours, borders and merged cells. PowerPoint slides open as slides, with their backgrounds, pictures, shapes, tables and text in place. Files that cannot be laid out open in the plain reader as before.
+- Word documents open with their real page layout: photos, columns, boxes and colors. Pages, headers and footers, tables, bullets, shapes and footnotes look like the original, scaled to the screen with pinch zoom. If a file cannot be laid out, it opens in the plain reader as before.
+- Excel sheets open as real sheets, with dates shown as dates, number formats, colors, borders and merged cells. PowerPoint slides open as slides, with their backgrounds, pictures, shapes, tables and text in place. Files that cannot be laid out open in the plain reader as before.
 - What's new shows the 2.6.2 highlights in all 15 app languages.
-- Docalto is now 64-bit only (arm64-v8a). The 32-bit ARM and x86 code is removed, which makes the app much smaller: the universal APK is about 160 MB instead of 211 MB, and a typical 64-bit phone downloads about 28 MB from Google Play. It needs a 64-bit phone or tablet with at least 4 GB of RAM; 6 GB or more is recommended.
+- Docalto is now 64-bit only (arm64-v8a). The 32-bit ARM and x86 code is removed, which makes the app much smaller. It needs a 64-bit phone with at least 4 GB of RAM; 6 GB or more is recommended.
 - Security and library updates: Word to PDF uses docx-preview 0.4.1 with a strict page policy, turns off embedded HTML parts and removes unsafe link targets (such as javascript:, data: and file:) from the laid-out document. Bouncy Castle 1.87 (signing and timestamps), AndroidX Biometric 1.4.0 (app lock), ML Kit GenAI prompt 1.0.0, AndroidX Lifecycle 2.11.1, and newer build tools (Gradle 9.9.3, Android Gradle plugin 9.5.3).
 
 ## 2.6.1
 
-versionName **2.6.1**, versionCode **17**. 26 November 2026 (Asia/Calcutta, IST).
+versionName **2.6.1**, versionCode **17**. 26 November 2026.
 
-- Why choose Docalto in Settings is refreshed with the November 2026 comparison against both leading Android apps and PC software (Acrobat Pro, FineReader PDF, Foxit, PDFelement, Nitro, PDF24 Creator, WPS Office and Microsoft 365 Word), states where desktop tools go further, and keeps “Only in Docalto” limited to the Android apps compared.
-- The screens added in 2.6 are translated into all 15 app languages: Marathi, Gujarati, Bengali, Punjabi, Odia, Tamil, Telugu, Kannada, Malayalam, Arabic, Urdu, Russian and Simplified Chinese, alongside English and Hindi.
+- Why choose Docalto in Settings is refreshed with the November 2026 comparison: editing text in photos and scans, optional online AI, your own AI key, flows, the on-device toolkit, 15 languages and no watermark.
+- Why choose Docalto now also compares Docalto with leading PC software (Acrobat Pro, FineReader PDF, Foxit, PDFelement, Nitro, PDF24 Creator, WPS Office and Microsoft 365 Word), says where desktop tools go further, and keeps “Only in Docalto” limited to the Android apps compared.
 - Terms of use: sections 6 to 8 (Good to know, Our responsibility, If these terms change) use friendlier, clearer wording with the same legal effect.
+- The screens added in 2.6 are now translated into all 15 app languages: Marathi, Gujarati, Bengali, Punjabi, Odia, Tamil, Telugu, Kannada, Malayalam, Arabic, Urdu, Russian and Simplified Chinese, alongside English and Hindi.
 
 ## 2.6.0
 
-versionName **2.6.0**, versionCode **16**. 25 November 2026 (Asia/Calcutta, IST).
+versionName **2.6.0**, versionCode **16**. 25 November 2026.
 
-### Highlights
-
-- **Edit text in photos:** change words in a scanned page or a photo in your PDF, and keep the original font, size and colour. OCR and inpainting run on the phone. Style reading is available when Online mode is on.
-- **Online AI, off until you allow it:** a switch on Home and in Settings covers AI, translation and cloud tools. When you turn it on, AI can step into tools, flows and search. Docalto asks before it goes online.
-- **Your own AI key:** Gemini, Claude, OpenAI, Grok (xAI), or an OpenAI-compatible model. Keys stay encrypted on the phone. No Docalto account. Gemini accepts both older AIza keys and new AI Studio auth keys (AQ.). Gemini always uses the native Google API. The model list is fetched live, the newest stable flash is the default, and a retired model is replaced automatically.
-
-### Also in this release
-
-- A cleaner Home, Files, Tools and Settings, in light or dark, with the phone's font on by default.
-- AI recommends the next step for a recent file, worked out on the phone. "Why this?" explains it, and "Not now" hides it for that file.
-- My recommendation on Compress: a suggested level with a before and after size estimate, Use this or Keep mine.
-- Search every tool, file, recent and flow by voice or text. A request that names tools can run in one go, or go to the AI assistant, which asks before going online.
+- Studio Clean home, files, tools and settings, with Light theme and the phone's font on by default.
+- Online mode is off until you choose Continue. A switch on Home and in Settings covers AI, translation and cloud tools.
+- Use your own key for Gemini, Claude, OpenAI, xAI, or an OpenAI-compatible service. Keys stay encrypted on the phone.
+- Gemini keys: both older AIza keys and new AI Studio auth keys (AQ.) are accepted. Gemini always uses the native Google API. The model list is fetched live, the newest stable flash is the default, and a retired model is replaced automatically.
+- Edit text in photos and scans, with on-device OCR and inpainting, and an optional style reading when Online mode is on.
 - AI steps in flows, a clearer flow builder, and new ready-made flows.
-- A Home widget for Quick Scan and Recent files, and app shortcuts for Scan, Edit image text and Search.
-- An encrypted local copy of your work, unfinished jobs, flows and settings in Documents/Docalto. After a clear data or a reinstall, Docalto can restore it, or delete it after you confirm.
-- A password-protected local backup of settings and flows. Files, keys and purchases are not included.
-- 75 tools in All Tools. A short What's new sheet for people updating from 2.5, and a three-screen first-run tour.
-- Security and stability improvements.
-- Terms of use are accepted on first run and from About. The licence forbids commercial reuse, rebranding, or use of the code, design or assets in other apps without written permission.
+- Terms of use accepted on first run and from About. The licence forbids commercial reuse, rebranding, or use of the code, design or assets in other apps without written permission.
+- A modified or unofficial copy is blocked, with links to Google Play and tordroid.com. Root, a failed integrity check alone, or a debug build signed with our key does not trigger this.
+- AI recommends on Home: next steps for a recent file, such as OCR for a scan or compressing a large file, worked out on the phone. "Why this?" explains it and "Not now" hides it for that file.
+- My recommendation on Compress: a suggested level with a before and after size estimate, Use this or Keep mine.
+- Search covers every tool, all files, recents and flows, by text or voice. A request that names tools runs in one go, or can go to the AI assistant, which asks before going online.
+- Home widget for Quick Scan and Recent files, and app shortcuts for Scan, Edit image text and Search.
+- Password-protected local backup of settings and flows. Files, keys and purchases are not included.
+- A short "What's new in 2.6" sheet for people updating from 2.5, and a three-screen first-run tour.
 - If the app closes unexpectedly, a short report can be kept on the phone and shared by hand; nothing is sent on its own.
+- Automatic encrypted backup of your Docalto documents, unfinished work, flows and settings in Documents/Docalto. After a clear data or a reinstall, Docalto offers to restore it, showing the date and the number of files and projects, or to delete it after you confirm.
+- Docalto checks Google Play for updates whenever you are online. If a newer version exists, or no check has succeeded for 45 days, it asks you to update first. Your files are never touched by this, and root alone never blocks the app.
+
+
+This repository starts at **1.1.0** (versionCode 2), imported on 1 November 2026. There is no 1.0.x tag or version name in the git history.
+
+Version codes that shipped under a version name are listed with that name. **1.3.0** was development work on this branch. It was renamed to **2.0.0** before any 1.3.0 release. Tag `v1.2.0` points at `9d94be6` on `main`. Tag `v2.0.0` points at `031eeaa`, the commit that set the 2.0.0 name. The closed-testing build also includes the later commits on `feature-upgrade`.
 
 ## 2.5.1
 
@@ -287,58 +301,168 @@ versionName **2.5.0**, versionCode **14**. 24 November 2026. Includes the 2.2.0 
 - Fixed: saving many photos as one PDF could fail on large sets.
 - Large-file benchmark published in docs/BENCHMARK.md.
 
+## 2.2.0
+
+versionName **2.2.0**, versionCode **13**. 24 November 2026.
+
+- Fixed: some phones that installed 2.1.0 from Google Play saw "This copy of Docalto was modified" and could not open the app. Google Play can change files inside the app after it is uploaded, and the app treated that as tampering. It now trusts a copy signed by Docalto's own certificate (the upload key or the Google Play signing key), and only a copy signed by someone else, a hook framework or a debugger is stopped. Rooted phones stay welcome.
+- The "modified copy" and app-lock screens are now readable in dark mode (the title and text were black on a dark background).
+
 ## 2.1.0
 
-versionCode 12. Released 24 November 2026 to internal and closed testing on Google Play.
+versionName **2.1.0**, versionCode **12**. 24 November 2026.
 
-### What's new
+- Text reading for Arabic, Urdu, Bengali, Tamil, Telugu, Gujarati, Punjabi, Kannada, Malayalam, Odia and Russian: each script is a one-time download after you agree, checked, then read on the phone.
+- PDF to Word, Excel and PowerPoint now export every page, with pictures up to a shared memory budget (before: first 30 pages, 12 pictures a page).
+- Batch Make searchable now reads every page of a scan (before: first 20).
+- Purchases can be checked on the phone against the app's Play licensing key.
+- Release bundles carry native symbol tables for Play crash reports.
+- Exact Office layout is listed as Coming soon; Office to PDF keeps working on the phone.
+- New Study tools: flashcards, a quiz and an outline map made on the phone from a PDF's own text, with Save study notes.
+- Export comments can now import a review file (XFDF) back onto a copy of a PDF.
+- New colour themes: Lime, Ocean, Rose, Amber, Violet, Mint and Coral, in Settings next to the app icon.
+- Home shows Recent at the bottom: the last 3 files, with View more. The Continue card at the top is gone; the last file read shows a Continue button in Recent.
+- Settings is one tap away on every tab: Home, My Files, All Tools and Flow.
+- Pro Camera with Macro, Night and adjustable corners, and Scanner Enhance.
+- Having LSPosed, Xposed or root on the phone no longer stops the app; only tampering with Docalto itself does.
+- Release builds carry a signed list of their own files, checked at start.
+- The security library now works on phones with 16 KB memory pages.
+- New Measure: tap points to measure distance, area and the length around a shape at a drawing scale such as 1:100, then save the PDF with the marks.
+- New Reading view: a PDF reflowed to the screen that keeps headings, lists, tables and pictures, with text size and light, sepia or dark looks. Also in the viewer's file tools, with Pictures in PDF and Make a fillable form.
+- Model downloads (translation, handwriting, addresses, Gemini Nano) now ask first and are listed under Settings, Privacy. Background downloads wait until you allow them.
+- The daily-limit clock now uses the time the phone already has from its network, instead of a request of its own.
+- New Make a fillable form: tap to place text boxes, tick boxes and signature boxes. After saving, Ask someone to sign shares the PDF with a short note.
+- Digital signature now signs into an empty signature box when the file has one, and puts the stamp there.
+- The signing timestamp service is now an online choice that is off until you turn it on and agree. Before, it was used whenever the phone was online.
+- New Pictures in PDF: add a picture to any page, or pick one to replace, drag to move, make smaller or larger, or remove it, with Undo. New pictures keep their full resolution.
+- Compare can now save a visual change report: every page side by side with changed areas marked in red, made on the phone.
+- New Web page to PDF: open a saved web page offline, or type a web address and agree to go online for it, then save it as a PDF.
+- Edit text in a picture (Experimental, Offline AI) is now in the editor. Its optional online touch-up uses your own Gemini key, only after you agree, and sends only the edited crop. Without it everything stays on the phone.
+- Every app language now has a version of every screen, and the licence screen lists Guava, AndroidSVG, Caveat and Dancing Script.
+- Hindi screens are now fully in Hindi: every new screen is translated into Devanagari, licence and plan wording reads as Hindi, and a test fails the build if Latin-script words other than names appear in Hindi text.
+- Pure black is the default dark look only on screens that look like OLED (HDR phone panels and known OLED models). Other screens keep dark grey, and pure black can still be picked by hand.
+- The reader's check now asks "Still reading?" in full in Hindi too.
 
-- **Seven colour themes:** Lime, Ocean, Rose, Amber, Violet, Mint and Coral, in Settings next to the app icon.
-- **Recent on Home:** your last 3 files at the bottom of Home, with View more. Settings is one tap away on every tab.
-- **Study tools:** flashcards, a quiz and an outline map made on the phone from a PDF's own text, with Save study notes.
-- **More reading scripts:** text reading for Arabic, Urdu, Bengali, Tamil, Telugu, Gujarati, Punjabi, Kannada, Malayalam, Odia and Russian. Each is a one-time download after you agree, then works offline.
-- **Pro Camera:** Macro, Night and adjustable corners, plus Scanner Enhance.
-- **New tools:** Measure (distance, area and perimeter at a drawing scale), Reading view, Make a fillable form, Pictures in PDF, Web page to PDF, a visual change report in Compare, and review file (XFDF) import.
-- **Office export:** PDF to Word, Excel and PowerPoint now export every page.
-- Security and stability improvements.
-- **Your language:** What's new shows translated highlights in all 15 app languages, and Why Docalto has new rows and an online and AI section in every language.
-
-### Online and AI, honestly
-
-- **Offline:** every tool, text reading, summaries (Gemini Nano on phones that have it, key sentences on others), Ask this PDF, Study tools and signatures.
-- **With your own AI key** (Gemini, Grok, Claude or ChatGPT) and online turned on: chat with PDF, online summary, rewrite, translation and page text reading. Docalto asks before the first use; the key is encrypted on the phone and never backed up.
-- **Coming soon** (needs a Docalto server): exact Office layout, sign by link, review by link, and online AI without your own key. These are marked Coming soon in the app and do nothing online.
-
-Full list: https://docalto.tordroid.com/changelog/#v2-1-0
+- What's new shows only the changelog. Why choose Docalto is a page in Settings, with a comparison table of Docalto, typical PC suites and typical Android PDF apps.
+- Protect PDF can block printing, copying, editing, or form filling and comments, with a separate owner password. A file can also be left open to read while those limits apply.
+- New Stamp tool: Approved, Rejected, Paid, Draft, Confidential, a date stamp and more, or your own text or picture stamp such as a seal. Drag it into place, set color, size, rotation and opacity, and keep it movable or make it part of the page. Your stamps are saved on the phone.
+- Organize pages can insert pages anywhere: blank pages in the same size as the PDF or in A4, A5, Letter or Legal, portrait or landscape; pages from another PDF, all or a range; or photos at full quality. Saving now keeps bookmarks, links, comments and form fields of the pages you keep.
+- New Cloud folders tool: open PDFs from Drive, OneDrive, Dropbox or any storage app, and pick a sync folder inside one of those apps. Every file you save is copied there in the background and save dialogs start in it. Your cloud app does the syncing; Docalto has no server and uploads nothing.
+- Text reading (Extract text, Scan, Make editable and searchable PDFs) now reads Chinese, Japanese and Korean as well as Latin and Devanagari. Auto-detect tries Latin first and then any pack on the phone, or you can pick one script. In the Play version each extra pack is a one-time download through Google Play services, only after you agree to it, and then works offline. Searchable PDFs keep these scripts searchable and copyable. Scripts the on-device reader cannot read yet are listed as not available.
+- Docalto stays offline by default. Home has one switch, Improve results with online data, which is off until you turn it on and agree in a "Use online?" dialog. Screens with an online version have their own small switch in the top corner that follows the Home switch unless you change it. Nothing goes online while these are off, and Settings, Privacy shows and changes every choice.
+- Tools carry a small tag: Offline AI, Online AI, Offline + Online, or Online. Online features that need a paid server, such as chat with PDF online, online summary and rewrite, online text reading for more scripts, online document translation, sign by link and review by link, are listed as Coming soon and do nothing online.
+- The sync folder now asks before it starts handing files to your cloud app, and stops copying if you turn it off in Settings, Privacy.
+- New PDF to Markdown, HTML, EPUB tool. Docalto reads headings, paragraphs, bullet and numbered lists, tables and pictures on the phone and writes a Markdown file (or a zip with an images folder), a single HTML file, or an EPUB 3 e-book with chapters and a table of contents. Pictures keep their original quality. You can pick pages, mark page breaks, and set the book title and author.
+- Use your own AI key (Experimental), from Home and Settings. Paste a key from Gemini, Grok, Claude or ChatGPT, test it or remove it. The key is encrypted with the phone's key store, never backed up, and only sent to that service's official address. With a key, chat with PDF online, online summary, rewrite, translation and page text reading unlock; they still follow the online switches and ask before the first use. Without a key nothing changes.
+- The in-app scanner has Flash, Auto-capture, a settings gear, Document / Multi-page / QR & Barcode / ID card modes, gallery import, and a settings sheet (page edges, auto-capture, on-device cleanup, crop and straighten, default filter, save the original, and Google's scanner when available).
+- A short first-run tour (four cards, swipe or tap Next, Skip at any time) now shows on first launch from Home, and Settings has Show the quick tour to see it again.
+- Signatures can be typed as well as drawn: type your name, pick one of three handwriting styles, and it is placed, saved and remembered like a drawn one.
+- Optional app PIN (4 to 8 digits) in Settings, Security. It also works on phones without a screen lock. Only a salted PBKDF2 hash is kept, never backed up; after 5 wrong tries entry pauses for 30 seconds, and the pause doubles after each further 5, up to 15 minutes.
+- Big Yes / No questions before removing files from Recents, deleting a bookmark or a saved stamp, forgetting a saved PDF password and removing your AI key.
+- The in-app scanner (for phones without Google's scanner) has Adjust corners: drag the four corners of the last page by hand, and the page is flattened again from the full size photo.
+- Google's scanner hand-off screens no longer lock the app to portrait, so tablets, foldables and Chromebooks can rotate freely.
+- The open-source licences screen now lists every library with its correct licence, including ZXing, CameraX, JSZip, the fonts, libjxl (BSD 3-Clause) and Bouncy Castle (its own MIT-style licence).
+- Coming soon AI features (chat with PDF online, online summary, rewrite, online text reading and online translation) now offer two choices: Use your own AI key, which opens key setup and runs the feature as soon as the key is saved, or Wait for update. Sign by link and review by link need Docalto's own server and stay Coming soon.
+- One AI layer for every screen: the phone's own AI is used first, and when you turn online on for AI and have saved your own key, that service is tried first for better results with the phone as fallback. Smart AI summary and rewrite, Ask PDF (whole document, with page numbers), Translate, the proofread and translate pop-ups and Extract text (for scripts the phone cannot read) all follow it. Screens with an online AI version have a key button in the corner when no key is saved.
+- Summaries always work offline now: when the phone has no on-device model, Docalto picks the key sentences itself.
+- AMOLED black is now true black (#000000 backgrounds and surfaces, soft off-white text, accents kept readable) and is the default dark look: with Auto, a dark phone uses it. Settings, Appearance has Pure black when dark to go back to dark grey, and Light, Dark and AMOLED are still there.
+- OLED burn-in care, on by default: the whole screen moves by 1 to 2 pixels in a slow circle every 7 minutes, and the PDF reader and document reader dim after 2 minutes without a touch. A touch brings them back at once.
+- Screen saver to prevent burn-in, off by default, in Settings, Appearance. After 10, 12 or 15 minutes without a touch it shows a black screen with a dim drifting Docalto mark. In the readers it first asks Still reading? after 60 minutes, with a 15 second countdown. A tap brings you back to the same page and scroll position.
 
 ## 2.0.1
 
-Released 24 November 2026 to closed testing on Google Play.
+versionName **2.0.1**, versionCode **9**. 24 November 2026.
 
-### What's new
-
-- **Scan button.** A new Scan button in the middle of the bottom bar. Scan a document straight to PDF at full quality, or scan a QR code or barcode.
-- **Next steps after a scan.** A sheet offers what to do next: save as PDF, extract text, sign, compress, merge, edit, protect or share. A finished file from any tool can go straight into the next tool.
-- **Safe links from codes.** A scanned web address shows the full link and asks before opening it (Open, Copy or Cancel). Scanned codes are kept in a history on the phone.
-- **Phones without Google Play services** (LineageOS, AOSP and other de-Googled phones) get an in-app camera scanner for documents and codes. Only then does Docalto ask for the camera, and pictures stay on the phone.
-- **Voice search.** Search has a mic button: say what you are looking for and the phone's speech app types it in. The app does not ask for microphone permission.
-- **What's new screen** in Settings, with this version's changes and the notes from earlier releases. It opens with a Why Docalto card.
-- **About.** The Developer row shows Tordroid and opens the Tordroid GitHub page. A new Visit website row opens docalto.tordroid.com.
-
-### Fixes
-
-- Play Store installs no longer show "This copy of Docalto was modified" on newer Android versions (Android 17).
-- Saving a PDF from many photos works again, at full original quality.
-- Tapping a tool no longer reads its name aloud. "Read labels aloud" is now off by default, and this update turns it off once on phones that had it on.
+- Play Store installs no longer show "This copy of Docalto was modified" on newer Android versions.
+- Saving a PDF from many photos works again, at full quality.
+- Settings has a What's new screen, with this version's changes and the notes from earlier releases.
+- Tapping a tool no longer reads its name aloud. "Read labels aloud" in Settings is now off by default, and this update turns it off once on phones that had it on.
+- Search has a mic button: say what you are looking for and the phone's speech app types it in. The app does not ask for microphone permission.
+- A Scan button in the middle of the bottom bar. Scan a document straight to PDF at full quality, or scan a QR code or barcode.
+- After a scan, a sheet offers the next step: save as PDF, extract text, sign, compress, merge, edit, protect or share. A finished file from any tool can go straight into the next tool.
+- A scanned web address shows the full link and asks before opening it. Scanned codes are kept in a history on the phone.
+- Phones without Google Play services get an in-app camera scanner for documents and codes. Only then does Docalto ask for the camera; pictures stay on the phone.
 - The related tools strip no longer covers the Edit PDF tool labels on smaller screens, and folds away on short screens.
+- What's new opens with a Why Docalto card.
+- About: the Developer row shows Tordroid and opens the Tordroid GitHub page. A new Visit website row opens docalto.tordroid.com.
+- Why Docalto: PC-class PDF tools in one Android app, running offline on the phone with no account and no upload, which very few apps offer.
 
-### Why Docalto
+## 1.1.0
 
-PC-class PDF tools in one Android app, running offline on your phone with no account and no upload, which very few apps offer.
+versionName `1.1.0`. versionCode **2** (1 November 2026), then **3**, **4** and **5** without a version-name change.
+
+Imported as PDF Tools, then built out on the device:
+
+- Merge, split, compress, protect, unlock, images to PDF, Word to PDF, page numbers, watermark, forms, organize pages.
+- Edit PDF: text, pen, highlight, whiteout, a saved signature.
+- Scan to PDF, OCR, and translation with an on-device language pack.
+- Read aloud, text view, extract images, long image, crop margins, compare two PDFs, Ask this PDF, PDF to PowerPoint.
+- Smart tools: on-device summary (Gemini Nano on phones that support it), key details, QR and barcodes, auto-redact, handwriting.
+- Image formats: JPEG, PNG, WebP, GIF, HEIC, AVIF, JPEG 2000, JPEG XL, TIFF (including fax Group 3 and Group 4), Photoshop, SVG, and a browser-engine fallback for rare pictures.
+- File Rescue, layered PDF repair, and an isolated process for rare formats.
+- Office read and edit, type filters and date groups in Files.
+- Verify signature, including password-protected PDFs, and PDF/A archive copies.
+- Search on Home, Files and Settings. Recent files. Select and Select all in Files.
+- AdMob rewarded ads, a free plan, and Premium monthly, yearly and lifetime.
+- Rename to Docalto, with themes and a choice of home-screen icons.
+- Translations, a baseline profile, and a smaller Play build that uses Play services for OCR and barcodes.
+- Store listing, website, and privacy policy.
+
+### Development
+
+versionCode 3 — 5 November 2026. Trust the Play app-signing certificate.
+
+versionCode 4 — 5 November 2026. Update Play Billing to 9.1.0.
+
+versionCode 5 — 6 November 2026. Run the scan job as normal background work. Record the Play listing answers and point the privacy and terms links at the Docalto pages.
+
+## 1.1.1
+
+versionCode **6**. 6 November 2026.
+
+- If Google has no ad, the tool still runs.
+- Sturdier read aloud.
+
+### Development
+
+- Closed test submitted, then approved and live.
+
+## 1.2.0
+
+versionCode **7**. Version name set on 6 November 2026. Tag `v1.2.0` is `9d94be6`.
+
+- Library updates and the Play Store listing.
+
+### Development
+
+- Docalto everywhere: newest build tools and libraries.
+- `app-ads.txt` for AdMob on the Docalto site.
+- Version 7 sent for review.
+- Handoff and the complete feature list for version 7.
+
+## 1.3.0 work
+
+versionCode **8**, version name `1.3.0` from 17 November 2026 (`911d8ea`). This name was not released. The same version code became 2.0.0. The work below is what that stretch of commits added, and it ships in 2.0.0:
+
+- App lock, encrypted saved PDF passwords, and the lock prompt on Android 8.
+- Lock the app when Play has a newer version.
+- One ad unlocks Pro tools while the shop is closed. Later, Pro tools stay free until ads are turned on.
+- Remove hidden details, find in files, drop blank pages, Bates numbers.
+- Markup, bookmarks, safer forms, drag to reorder, and a phone scan fallback.
+- A rectangle mark, one-step mark removal, page sizes, and batch merge.
+- Write the finished PDF to a temp file, then replace the original. Replace a file the app owns by renaming.
+- Replace one plain text line, and fill header tokens.
+- Office exports keep layout. Place pages on one sheet, split by size, and keep the text layer.
+- Booklet order. Edit one positioned text run.
+- A signature timestamp when the phone is online. The request is a hash, not the PDF.
+- Queue OCR and Office jobs, and search more folders.
+- Handwriting, and a progress line while a translator pack downloads.
+- Docalto Flow, then the approved v3 home in English, with Pro tools free.
+- The ink D launcher, an All Tools row on Home, 16 KB native-library alignment, and model downloads that stay off the screen and use Wi-Fi or mobile data.
 
 ## 2.0.0
 
-Released 24 November 2026 to closed testing on Google Play.
+versionName **2.0.0**, versionCode **8**. Closed testing on Google Play.
 
 ### New features
 
@@ -350,59 +474,64 @@ Released 24 November 2026 to closed testing on Google Play.
 - Find words across recent PDFs. Search more folders from My Files when you allow it.
 - Pages on one sheet, split by a size you pick, booklet order, and batch jobs.
 - Office export keeps layout. Edit one positioned text run. Replace a plain line and fill header tokens.
-- Digital signatures can take a timestamp when the phone is online (only a hash is sent, never the PDF).
+- Digital signatures can take a timestamp when the phone is online.
 - Handwriting recognition. OCR and Office work can wait in a queue.
 - Optional app lock with fingerprint or the screen lock. Saved PDF passwords are encrypted.
 - Optional All files access, asked for only in My Files. Every tool still works through the file picker without it.
-- The new ink D on lime app icon.
+- Ink D on a lime page as the launcher icon.
 
 ### Improvements
 
-- A finished PDF is written to a temporary file before the original is replaced, so a failed save never damages your file.
-- Pro tools are free while Docalto is in testing.
-- On-device AI and language packs download in the background on Wi-Fi or mobile data, and the screen stays usable.
-- English interface, with translations for 14 more languages.
-- Light paper, dark and AMOLED black themes with the lime accent.
+- A finished PDF is written to a temporary file before the original is replaced. A file the app owns is replaced by a rename once the new file is complete.
+- Pro tools have no ad gate and no daily limit while ads are not marked ready. The ad code stays in the app. The privacy policy for 2.0.0 says free users may see Google AdMob ads, and Premium removes them.
+- If Play has a newer version, the app asks for that update before it can be used. The check uses Play's in-app update API. No network does not start a new lock.
+- Gemini Nano and ML Kit packs (translation, digital ink, entity extraction, text recognition) download in the background on Wi-Fi or mobile data. The screen shows a download line and stays usable. Downloads wait until the battery is not low.
+- English interface, with real translations for the other 14 languages.
+
+### UI changes
+
+- v3 home: search or say what to do, a continue card, twelve tool tiles, and the All Tools row.
+- Bottom bar stays Home, My Files, All Tools, Flow.
+- Flow tab with ready-made flows and a Create button.
+- Light paper, dark, and AMOLED black, with the lime accent.
+- Launcher icon is the ink D with a cream folded corner on lime.
+- Settings includes the ad note, ad privacy choices when Google asks for them, and the app lock.
+
+### UX changes
+
 - Back from My Files, All Tools or Flow returns to Home.
+- Choosing a file is the normal path. All files access is a choice inside My Files, not a requirement.
+- A tool does not sit on a blocking spinner while a model downloads.
+- Labels can be read aloud. Motion can be reduced.
 
-### Fixes
+### Bug fixes
 
-- The app lock and saved passwords work on Android 8.
-- A model download no longer holds the screen.
+- The keystore cipher and the screen-lock request work on Android 8.
+- A model download no longer runs on the main thread or holds the screen.
+- A previously queued Wi-Fi-only Gemini Nano download is replaced so mobile data is allowed.
 
-### Compatibility
+### Performance and compatibility
 
-- Android 8 and later, targets Android 16.
-- Ready for phones with 16 KB memory pages.
+- Works on Android 8 and later, and targets Android 16.
+- Aligned for 16 KB memory pages, which newer phones require.
+- Play OCR and barcode reading use Play services, which keeps the Play build smaller.
 
-## 1.2.0
+### Development
 
-Released 6 November 2026 to closed testing on Google Play.
+- Strings that a click handler reads go through Compose, so the release build keeps them.
+- A failed Gradle run fails the check.
+- minSdk 26, targetSdk 36, compileSdk 37. This is the Android 16 target.
+- 16 KB page size: the arm64 copies of the digital-ink, text-classifier, translate and graphics-path libraries are aligned to 16 KB, and the package is zip-aligned for 16 KB pages.
+- The 32-bit graphics-path library is also 16 KB aligned. The other three 32-bit libraries remain 4 KB aligned. Phones that require 16 KB pages are 64-bit and load the arm64 copies. armeabi-v7a stays in the app.
 
-- Library updates and the Play Store listing.
-- Newest build tools and libraries across the app.
+### Privacy
 
-## 1.1.1
-
-Released 6 November 2026 to closed testing on Google Play.
-
-- If no ad is available, the tool still runs.
-- Sturdier read aloud.
-
-## 1.1.0
-
-The first Docalto release, November 2026 (closed testing on Google Play).
-
-- Merge, split, compress, protect, unlock, images to PDF, Word to PDF, page numbers, watermark, forms, organize pages.
-- Edit PDF: text, pen, highlight, whiteout, and a saved signature.
-- Scan to PDF, OCR, and translation with an on-device language pack.
-- Read aloud, text view, extract images, long image, crop margins, compare two PDFs, Ask this PDF, PDF to PowerPoint.
-- Smart tools: on-device summary (Gemini Nano on phones that support it), key details, QR and barcodes, auto-redact, handwriting.
-- Image formats: JPEG, PNG, WebP, GIF, HEIC, AVIF, JPEG 2000, JPEG XL, TIFF (including fax Group 3 and Group 4), Photoshop and SVG.
-- File Rescue, layered PDF repair, and an isolated sandbox for rare formats.
-- Read and edit Office files. Type filters and date groups in Files.
-- Verify signatures, including on password-protected PDFs, and PDF/A archive copies.
-- Search on Home, Files and Settings. Recent files. Select and Select all in Files.
-- A free plan, and Premium monthly, yearly and lifetime.
-- Themes and a choice of home-screen icons.
-- Translations, and a smaller Play build that uses Play services for OCR and barcodes.
+- Documents and images are processed on the device. The app does not upload them.
+- All files access (`MANAGE_EXTERNAL_STORAGE`) is optional and is requested only when you use My Files. Declining it leaves every tool working through the picker.
+- Free users may see Google AdMob ads, including a rewarded ad that can unlock a tool. Documents are not shared with the ad network. Premium has no ads.
+- Some builds can send a Crashlytics crash report (stack trace and device model). It does not include documents.
+- Play Billing and Play Integrity talk to Google about the install and purchases, not about document contents.
+- Gemini Nano and ML Kit packs download from Google in the background over Wi-Fi or mobile data. The packs contain no user data, and document text is not sent with them.
+- A signature timestamp, when the phone is online, sends a hash of the signature to a public timestamp service, not the PDF.
+- App lock uses Android's fingerprint or screen lock. The app does not receive the fingerprint or face data.
+- No camera, location or contacts permission. The document scanner is Google's and does not give the app the camera.
