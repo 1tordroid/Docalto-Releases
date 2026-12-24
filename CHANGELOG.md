@@ -1,5 +1,17 @@
 # Changelog
 
+## 2.10.1
+
+versionName **2.10.1**, versionCode **31**. December 2026.
+
+- **Fixed: Share and the next tool.** Share and the next tool use the file you just made.
+- **Fixed: Share in more tools.** Share works in Fax, mind maps and Receipts to Excel.
+- **Fixed: Spreadsheet conversion.** Values from .ods and .xls tables stay in their cells when converted to Excel.
+- **Fixed: Edits by chat.** Edits by chat keep to the pages you named.
+- **Fixed: Redaction boxes.** Redaction boxes fit the text better, and more numbers are found.
+- **Improved: AI Assistant.** The AI Assistant shows the text before it is sent online.
+- **Quality checks: Stability.** Security and stability improvements.
+
 ## 2.10.0
 
 versionName **2.10.0**, versionCode **30**. December 2026.

@@ -127,7 +127,7 @@ Read the full [Privacy Policy](https://docalto.tordroid.com/privacy/) · [Terms]
 
 ## Changelog &amp; Releases
 
-Every release changelog from version `1.1.0` through `2.10.0` is preserved in [CHANGELOG.md](CHANGELOG.md) and under [GitHub Releases](https://github.com/1tordroid/Docalto-Releases/releases).
+Every release changelog from version `1.1.0` through `2.10.1` is preserved in [CHANGELOG.md](CHANGELOG.md) and under [GitHub Releases](https://github.com/1tordroid/Docalto-Releases/releases).
 
 ## Support &amp; Community
 
