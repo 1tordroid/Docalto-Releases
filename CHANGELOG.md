@@ -307,7 +307,7 @@ versionName **2.6.0**, versionCode **16**. 25 November 2026.
 - A short "What's new in 2.6" sheet for people updating from 2.5, and a three-screen first-run tour.
 - If the app closes unexpectedly, a short report can be kept on the phone and shared by hand; nothing is sent on its own.
 - Automatic encrypted backup of your Docalto documents, unfinished work, flows and settings in Documents/Docalto. After a clear data or a reinstall, Docalto offers to restore it, showing the date and the number of files and projects, or to delete it after you confirm.
-- Docalto checks Google Play for updates whenever you are online. If a newer version exists, or no check has succeeded for 45 days, it asks you to update first. Your files are never touched by this, and root alone never blocks the app.
+- Docalto checks Google Play for updates when you are online and asks you to update when a newer version is there. Your files are never touched by this.
 
 
 This repository starts at **1.1.0** (versionCode 2), imported on 1 November 2026. There is no 1.0.x tag or version name in the git history.
@@ -346,7 +346,7 @@ versionName **2.5.0**, versionCode **14**. 24 November 2026. Includes the 2.2.0 
 versionName **2.2.0**, versionCode **13**. 24 November 2026.
 
 - Fixed: some phones that installed 2.1.0 from Google Play could not open the app.
-- The "modified copy" and app-lock screens are now readable in dark mode (the title and text were black on a dark background).
+- The app lock and notice screens are now readable in dark mode (the title and text were black on a dark background).
 
 ## 2.1.0
 
@@ -439,7 +439,7 @@ Imported as PDF Tools, then built out on the device:
 - Read aloud, text view, extract images, long image, crop margins, compare two PDFs, Ask this PDF, PDF to PowerPoint.
 - Smart tools: on-device summary (Gemini Nano on phones that support it), key details, QR and barcodes, auto-redact, handwriting.
 - Image formats: JPEG, PNG, WebP, GIF, HEIC, AVIF, JPEG 2000, JPEG XL, TIFF (including fax Group 3 and Group 4), Photoshop, SVG, and a browser-engine fallback for rare pictures.
-- File Rescue, layered PDF repair, and an isolated process for rare formats.
+- File Rescue, layered PDF repair, and more rare formats.
 - Office read and edit, type filters and date groups in Files.
 - Verify signature, including password-protected PDFs, and PDF/A archive copies.
 - Search on Home, Files and Settings. Recent files. Select and Select all in Files.
@@ -450,7 +450,7 @@ Imported as PDF Tools, then built out on the device:
 
 ### Development
 
-versionCode 3 — 5 November 2026. Trust the Play app-signing certificate.
+versionCode 3 — 5 November 2026. The app from Google Play opens again.
 
 versionCode 4 — 5 November 2026. Update Play Billing to 9.1.0.
 
@@ -546,7 +546,7 @@ versionName **2.0.0**, versionCode **8**. Closed testing on Google Play.
 
 ### Bug fixes
 
-- The keystore cipher and the screen-lock request work on Android 8.
+- Saved passwords and the screen lock work on Android 8.
 - A model download no longer runs on the main thread or holds the screen.
 - A previously queued Wi-Fi-only Gemini Nano download is replaced so mobile data is allowed.
 
@@ -570,7 +570,7 @@ versionName **2.0.0**, versionCode **8**. Closed testing on Google Play.
 - All files access (`MANAGE_EXTERNAL_STORAGE`) is optional and is requested only when you use My Files. Declining it leaves every tool working through the picker.
 - Free users may see Google AdMob ads, including a rewarded ad that can unlock a tool. Documents are not shared with the ad network. Premium has no ads.
 - Some builds can send a Crashlytics crash report (stack trace and device model). It does not include documents.
-- Play Billing and Play Integrity talk to Google about the install and purchases, not about document contents.
+- Google Play services talk to Google about the install and purchases, not about document contents.
 - Gemini Nano and ML Kit packs download from Google in the background over Wi-Fi or mobile data. The packs contain no user data, and document text is not sent with them.
 - A signature timestamp, when the phone is online, sends a hash of the signature to a public timestamp service, not the PDF.
 - App lock uses Android's fingerprint or screen lock. The app does not receive the fingerprint or face data.
