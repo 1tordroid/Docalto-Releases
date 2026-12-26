@@ -298,7 +298,7 @@ versionName **2.6.0**, versionCode **16**. 25 November 2026.
 - Edit text in photos and scans, with on-device OCR and inpainting, and an optional style reading when Online mode is on.
 - AI steps in flows, a clearer flow builder, and new ready-made flows.
 - Terms of use accepted on first run and from About. The licence forbids commercial reuse, rebranding, or use of the code, design or assets in other apps without written permission.
-- A modified or unofficial copy is blocked, with links to Google Play and tordroid.com. Root, a failed integrity check alone, or a debug build signed with our key does not trigger this.
+- Security and stability improvements.
 - AI recommends on Home: next steps for a recent file, such as OCR for a scan or compressing a large file, worked out on the phone. "Why this?" explains it and "Not now" hides it for that file.
 - My recommendation on Compress: a suggested level with a before and after size estimate, Use this or Keep mine.
 - Search covers every tool, all files, recents and flows, by text or voice. A request that names tools runs in one go, or can go to the AI assistant, which asks before going online.
@@ -345,7 +345,7 @@ versionName **2.5.0**, versionCode **14**. 24 November 2026. Includes the 2.2.0 
 
 versionName **2.2.0**, versionCode **13**. 24 November 2026.
 
-- Fixed: some phones that installed 2.1.0 from Google Play saw "This copy of Docalto was modified" and could not open the app. Google Play can change files inside the app after it is uploaded, and the app treated that as tampering. It now trusts a copy signed by Docalto's own certificate (the upload key or the Google Play signing key), and only a copy signed by someone else, a hook framework or a debugger is stopped. Rooted phones stay welcome.
+- Fixed: some phones that installed 2.1.0 from Google Play could not open the app.
 - The "modified copy" and app-lock screens are now readable in dark mode (the title and text were black on a dark background).
 
 ## 2.1.0
@@ -355,7 +355,7 @@ versionName **2.1.0**, versionCode **12**. 24 November 2026.
 - Text reading for Arabic, Urdu, Bengali, Tamil, Telugu, Gujarati, Punjabi, Kannada, Malayalam, Odia and Russian: each script is a one-time download after you agree, checked, then read on the phone.
 - PDF to Word, Excel and PowerPoint now export every page, with pictures up to a shared memory budget (before: first 30 pages, 12 pictures a page).
 - Batch Make searchable now reads every page of a scan (before: first 20).
-- Purchases can be checked on the phone against the app's Play licensing key.
+- Purchases can be checked on the phone.
 - Release bundles carry native symbol tables for Play crash reports.
 - Exact Office layout is listed as Coming soon; Office to PDF keeps working on the phone.
 - New Study tools: flashcards, a quiz and an outline map made on the phone from a PDF's own text, with Save study notes.
@@ -364,8 +364,8 @@ versionName **2.1.0**, versionCode **12**. 24 November 2026.
 - Home shows Recent at the bottom: the last 3 files, with View more. The Continue card at the top is gone; the last file read shows a Continue button in Recent.
 - Settings is one tap away on every tab: Home, My Files, All Tools and Flow.
 - Pro Camera with Macro, Night and adjustable corners, and Scanner Enhance.
-- Having LSPosed, Xposed or root on the phone no longer stops the app; only tampering with Docalto itself does.
-- Release builds carry a signed list of their own files, checked at start.
+- The app opens on more phones.
+- Security and stability improvements.
 - The security library now works on phones with 16 KB memory pages.
 - New Measure: tap points to measure distance, area and the length around a shape at a drawing scale such as 1:100, then save the PDF with the marks.
 - New Reading view: a PDF reflowed to the screen that keeps headings, lists, tables and pictures, with text size and light, sepia or dark looks. Also in the viewer's file tools, with Pictures in PDF and Make a fillable form.
