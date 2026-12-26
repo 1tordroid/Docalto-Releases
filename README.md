@@ -50,14 +50,16 @@
 
 ## Latest Highlights
 
-- **Multi-PDF tabs on phones & tablets** — switch between open PDFs with one tap when 2+ documents are open.
-- **Hardened CCA India digital signature verification & green-tick save** — full RFC 3161 TSA, authenticated OCSP/CRL revocation, historical CCA India roots (2007–2024), signer trust confirmation, and Mode A ISO 32000-1 incremental green-tick appearance keeping original signed bytes 100% intact.
-- **Conversational PDF editing in Assistant** — multi-turn natural-language PDF edits with undo, redo, and Save As.
-- **Speed reading, reading ruler & reading place sync** — RSVP speed reader with reading ruler, reading stats, and cross-device reading progress sync for PDFs, books, comics, and audiobooks.
-- **Offline photo folder search** — link folders via SAF and search photos 100% on-device using tiered labels (Gemini Nano / ML Kit / file facts) + OCR text + English/Hinglish/Hindi synonyms.
-- **Vector PDF/A-2u & PDF/A-3u archival export** — true vector font embedding with zero rasterization, 100% selectable text, and strict ISO 19005-2/3 clause validation.
-- **Receipt & invoice scan to structured Excel (.xlsx)** — offline parser with Mod-36 GSTIN validation, math reconciliation, formula-injection protection, and 4-sheet live-formula workbooks.
-- **Multi-file DjVu reader, signed offline model-pack updates & legacy Hindi recovery** — DjVu bundled/indirect index reader, Ed25519-signed pack manifest verification, Kruti Dev/DevLys/Chanakya PDF text recovery, and clean Word/PowerPoint style toggles.
+- **All tools work together:** after most tools, Docalto suggests what fits your file and opens the next tool with it, so scanning, editing, signing, converting and sharing run on without searching for the file.
+- **Photo to PDF in a moment:** pick a photo, set its corners, and go straight on to a page with your PDF, Share, Save and the next tools. The file keeps the name of the picture.
+- **Multi-PDF tabs on phones & tablets:** switch between open PDFs with one tap when 2+ documents are open.
+- **CCA India digital signature verification & green-tick save:** full RFC 3161 TSA, authenticated OCSP/CRL revocation, historical CCA India roots (2007–2024), signer trust confirmation, and Mode A ISO 32000-1 incremental green-tick appearance keeping original signed bytes 100% intact.
+- **Conversational PDF editing in Assistant:** multi-turn natural-language PDF edits with undo, redo, and Save As.
+- **Speed reading, reading ruler & reading place sync:** RSVP speed reader with reading ruler, reading stats, and cross-device reading progress sync for PDFs, books, comics, and audiobooks.
+- **Offline photo folder search:** link folders via SAF and search photos 100% on-device using tiered labels (Gemini Nano / ML Kit / file facts) + OCR text + English/Hinglish/Hindi synonyms.
+- **Vector PDF/A-2u & PDF/A-3u archival export:** true vector font embedding with zero rasterization, 100% selectable text, and strict ISO 19005-2/3 clause validation.
+- **Receipt & invoice scan to structured Excel (.xlsx):** offline parser with Mod-36 GSTIN validation, math reconciliation, and 4-sheet live-formula workbooks.
+- **Multi-file DjVu reader & legacy Hindi recovery:** DjVu bundled/indirect index reader, Kruti Dev/DevLys/Chanakya PDF text recovery, and clean Word/PowerPoint style toggles.
 
 ## Why Switch to Docalto?
 
@@ -127,7 +129,7 @@ Read the full [Privacy Policy](https://docalto.tordroid.com/privacy/) · [Terms]
 
 ## Changelog &amp; Releases
 
-Every release changelog from version `1.1.0` through `2.10.1` is preserved in [CHANGELOG.md](CHANGELOG.md) and under [GitHub Releases](https://github.com/1tordroid/Docalto-Releases/releases).
+Every release changelog from version `1.1.0` through `2.10.2` is preserved in [CHANGELOG.md](CHANGELOG.md) and under [GitHub Releases](https://github.com/1tordroid/Docalto-Releases/releases).
 
 ## Support &amp; Community
 

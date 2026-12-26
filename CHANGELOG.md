@@ -1,5 +1,25 @@
 # Changelog
 
+## 2.10.2
+
+versionName **2.10.2**, versionCode **32**. December 2026.
+
+- **New: Photo to PDF.** Pick one photo from the gallery and it opens at its corners at once. Set them, and you go straight on to a page with your PDF, Share, Save and the next tools. From there you can set the corners again or add more pages.
+- **New: File names.** Scans and PDFs made from a picture keep the picture's name, followed by _Docalto. A name read on the page is offered with one tap.
+- **New: Unsure words.** On scanned pages, Edit text outlines the lines that were read unsurely and offers a likelier reading, such as JAI HIND for JAX HIND. Tap to take it.
+- **Improved: Speed.** Scanned photos are ready much faster, and a PDF from another app opens faster.
+- **Improved: Images to PDF.** The page starts with the page size only. Everything else is under More options.
+- **Improved: Scanner.** Leaving with unsaved pages first offers to save them, and Find edges no longer blocks the other buttons.
+- **Fixed: No more closing.** The app no longer closes itself on some phones.
+- **Fixed: Saving.** If saving over a file fails, your last good copy is kept.
+- **Fixed: Saving after a PDF/A.** Making a PDF/A file no longer disturbs the files you save after it.
+- **Fixed: PDF/A-1b.** PDF/A-1b files carry a colour profile this standard allows.
+- **Fixed: Signed PDFs.** A signed PDF keeps its signatures in more cases when you only add to it.
+- **Fixed: Suggested names.** Suggested names no longer come from form words such as Date or Page No.
+- **Fixed: Cloud accounts.** A cloud account you sign out of stays signed out.
+- **Fixed: Wi-Fi transfer.** Files of the same name sent at the same time are all kept.
+- **Quality checks: Stability.** Security and stability improvements.
+
 ## 2.10.1
 
 versionName **2.10.1**, versionCode **31**. December 2026.
