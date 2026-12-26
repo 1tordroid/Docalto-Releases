@@ -36,7 +36,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/gallery-strip-2.png" alt="Docalto Files and Direct Cloud, One-Tap Shortcuts, Read Aloud word highlighting, and True OLED Dark Mode" width="840">
+  <img src="assets/gallery-strip-2.png" alt="Docalto Files and Direct Cloud, One-Tap Shortcuts, and Read Aloud word highlighting" width="840">
 </p>
 
 <p align="center">
