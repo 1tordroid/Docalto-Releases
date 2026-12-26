@@ -121,7 +121,7 @@ Most mobile PDF editors and scanner apps lock basic actions behind paywalls, req
 
 ## Privacy
 
-Viewing, editing, converting, scanning, OCR, digital verification, and translation run locally on your phone. Docalto does not require an account and never uploads your documents unless you explicitly turn on an online feature or connect your own cloud/API key. Docalto is free while we build it; ads and optional subscriptions come later.
+Viewing, editing, converting, scanning, OCR, digital verification, and translation run locally on your phone. Docalto does not require an account and never uploads your documents unless you explicitly turn on an online feature or connect your own cloud/API key.
 
 Read the full [Privacy Policy](https://docalto.tordroid.com/privacy/) · [Terms](https://docalto.tordroid.com/terms/) · [SECURITY.md](SECURITY.md).
 

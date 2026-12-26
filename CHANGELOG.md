@@ -249,7 +249,6 @@ versionName **2.6.3**, versionCode **19**. 9 December 2026.
 - "Next: you can also…" under every tool now carries the open file into the next tool when that tool takes a file.
 - Every ? button opens a help sheet for that tool: what it does, what works well with it, and whether it runs on the phone or needs your OK to go online, with a link to the three-step guide.
 - Report this answer under AI answers: choose a reason, add a note, keep the report on the phone or send it through an app you pick. Nothing is sent on its own, and the report never includes the file.
-- Free while we build: a dismissible Home card, a Settings section and an About row lead to a page that explains that Docalto is free while it is developed and improved, and that ads and optional subscriptions are planned for later. The old shop page and the "Free today" counters are hidden while every tool is free; the billing and ad code stays in place, switched off.
 - Names: Flow is now My shortcuts everywhere, Audio overview is Audio summary, Cloud folders is Cloud apps. No crown or Pro badges remain.
 - Hindi: one spelling for PDF and फ़ाइल, "कनवर्ट करें" for Convert and "बदलें" only for Change, and "सबसे छोटी फ़ाइल".
 - Licences list Source Sans 3 (SIL Open Font License 1.1) and the Spectrum 2 workflow icons (Apache License 2.0).
