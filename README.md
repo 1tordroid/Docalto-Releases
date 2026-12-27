@@ -10,17 +10,17 @@
 </p>
 
 <p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tordroid.docalto"><img src="https://img.shields.io/badge/Google%20Play-Get%20Docalto-a3e635?style=for-the-badge&logo=google-play&logoColor=0b1120&labelColor=15181e" alt="Get Docalto on Google Play"></a>
-  <a href="https://docalto.tordroid.com/"><img src="https://img.shields.io/badge/Website-docalto.tordroid.com-60a5fa?style=for-the-badge&logo=google-chrome&logoColor=white&labelColor=15181e" alt="Docalto Website"></a>
-  <a href="https://t.me/Docalto_tordroid_Playstore"><img src="https://img.shields.io/badge/Telegram-Community-38bdf8?style=for-the-badge&logo=telegram&logoColor=white&labelColor=15181e" alt="Telegram Community"></a>
+  <a href="https://play.google.com/store/apps/details?id=com.tordroid.docalto"><img src="https://tordroid.com/b/Google%20Play-Get%20Docalto-a3e635?style=for-the-badge&logo=google-play&logoColor=0b1120&labelColor=15181e" alt="Get Docalto on Google Play"></a>
+  <a href="https://docalto.tordroid.com/"><img src="https://tordroid.com/b/Website-docalto.tordroid.com-60a5fa?style=for-the-badge&logo=google-chrome&logoColor=white&labelColor=15181e" alt="Docalto Website"></a>
+  <a href="https://t.me/Docalto_tordroid_Playstore"><img src="https://tordroid.com/b/Telegram-Community-38bdf8?style=for-the-badge&logo=telegram&logoColor=white&labelColor=15181e" alt="Telegram Community"></a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Android-8.0%2B%20(64--bit)-a3e635?style=flat&labelColor=15181e" alt="Android 8.0+ 64-bit">
-  <img src="https://img.shields.io/badge/Tools-156%2B%20Offline-60a5fa?style=flat&labelColor=15181e" alt="156+ Offline Tools">
-  <img src="https://img.shields.io/badge/Privacy-Zero%20Uploads-34d399?style=flat&labelColor=15181e" alt="Zero Uploads">
-  <img src="https://img.shields.io/badge/Account-Not%20Required-c084fc?style=flat&labelColor=15181e" alt="No Account Required">
-  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/Changelog-Full%20History-f8fafc?style=flat&labelColor=15181e" alt="Full Changelog"></a>
+  <img src="https://tordroid.com/b/Android-8.0%2B%20(64--bit)-a3e635?style=flat&labelColor=15181e" alt="Android 8.0+ 64-bit">
+  <img src="https://tordroid.com/b/Tools-156%2B%20Offline-60a5fa?style=flat&labelColor=15181e" alt="156+ Offline Tools">
+  <img src="https://tordroid.com/b/Privacy-Zero%20Uploads-34d399?style=flat&labelColor=15181e" alt="Zero Uploads">
+  <img src="https://tordroid.com/b/Account-Not%20Required-c084fc?style=flat&labelColor=15181e" alt="No Account Required">
+  <a href="CHANGELOG.md"><img src="https://tordroid.com/b/Changelog-Full%20History-f8fafc?style=flat&labelColor=15181e" alt="Full Changelog"></a>
 </p>
 
 <p align="center">
