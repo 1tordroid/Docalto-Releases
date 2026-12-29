@@ -10,7 +10,6 @@
 </p>
 
 <p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tordroid.docalto"><img src="https://tordroid.com/b/Google%20Play-Get%20Docalto-a3e635?style=for-the-badge&logo=google-play&logoColor=0b1120&labelColor=15181e" alt="Get Docalto on Google Play"></a>
   <a href="https://docalto.tordroid.com/"><img src="https://tordroid.com/b/Website-docalto.tordroid.com-60a5fa?style=for-the-badge&logo=google-chrome&logoColor=white&labelColor=15181e" alt="Docalto Website"></a>
   <a href="https://t.me/Docalto_tordroid_Playstore"><img src="https://tordroid.com/b/Telegram-Community-38bdf8?style=for-the-badge&logo=telegram&logoColor=white&labelColor=15181e" alt="Telegram Community"></a>
 </p>
@@ -24,8 +23,19 @@
 </p>
 
 <p align="center">
-  <sub>Install and update from <a href="https://play.google.com/store/apps/details?id=com.tordroid.docalto">Google Play</a> · <a href="https://play.google.com/apps/testing/com.tordroid.docalto">Google Play Testing Opt-In</a> · <a href="CHANGELOG.md">Full Version History</a></sub>
+  <sub>In testing on Google Play · <a href="CHANGELOG.md">Full Version History</a></sub>
 </p>
+
+---
+
+## Get Docalto in two steps
+
+Docalto is in testing on Google Play. Use the same Google account for both steps.
+
+1. **[Join the test here](https://groups.google.com/g/docalto-testers)**. Tap "Join group". Already joined? It says "No conversations yet": go to 2.
+2. **[Become a tester here, download on Play Store](https://play.google.com/apps/testing/com.tordroid.docalto)**
+
+Google Play needs 12 testers for 14 days before Docalto can open for everybody. Please keep it installed and open it once a day.
 
 ---
 
@@ -133,8 +143,7 @@ Every release changelog from version `1.1.0` through `2.10.2` is preserved in [C
 
 ## Support &amp; Community
 
-- **Google Play Testing Opt-In:** https://play.google.com/apps/testing/com.tordroid.docalto
-- **Google Play Listing:** https://play.google.com/store/apps/details?id=com.tordroid.docalto
+- **Google Play:** in testing, see [Get Docalto in two steps](#get-docalto-in-two-steps)
 - **Website:** https://docalto.tordroid.com/
 - **Telegram Community:** https://t.me/Docalto_tordroid_Playstore
 - **Direct Support:** https://t.me/Tordroid_admin
