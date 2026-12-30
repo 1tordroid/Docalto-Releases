@@ -1,5 +1,32 @@
 # Changelog
 
+## 2.12.0
+
+versionName **2.12.0**, versionCode **34**. December 2026.
+
+- **New: Official XFA forms.** Forms that only show “Please wait” in most programs open with their real pages. Fill them in and save a normal PDF.
+- **New: Forms that calculate.** Totals appear while you fill in, and Docalto says when the form finds a fault in an answer.
+- **New: Covered text.** Finds words that can still be copied from under a black box and takes them out for good.
+- **New: What makes it big.** See how much of a PDF is pictures, fonts, text or attached files.
+- **New: Offline AI model.** Download a model of 0.3 to 2.5 GB that answers on the phone, from 3 GB of memory.
+- **New: AI services side by side.** Keep keys for Gemini, Claude, ChatGPT, Grok and others, and switch with one tap.
+- **New: AI Skills.** Your own prompts with blanks to fill in, and ready ones for contracts, invoices and meetings.
+- **New: Shapes on a page.** Draw shapes, lines and arrows in Edit PDF, and change them after saving.
+- **New: OneDrive and Dropbox.** Open and save in your own account. Uploads go on when Docalto is closed.
+- **New: Expiry reminders.** For passports, insurance, warranties or any file, with a date suggested from its pages.
+- **New: Passports, receipts and whiteboards.** Three more things the scanner reads or cleans up.
+- **New: CAD drawings and archives.** DWG, DXF, EPS and CGM open, and so do ZIP, RAR, 7Z and more.
+- **Improved:** Text in 11 more scripts, such as Tamil, Bengali, Urdu, Arabic and Russian, is read without a download.
+- **Improved:** Print check finds lines too thin to print and makes them wider.
+- **Improved:** Rearranging long PDFs needs less memory.
+- **Improved:** Tall pages and screenshots open at the full width, and you can zoom in further.
+- **Improved:** Tool pages show what most people need; the rest is under More options.
+- **Fixed:** The Assistant keeps a last step of one word, as in “add page numbers, add a watermark and compress”.
+- **Fixed:** When you ask for several page edits at once, each page number means the file as you see it.
+- **Fixed:** Values from older tables stay in their own cells in Excel.
+- **Fixed:** A cloud file you changed and did not save back yet opens with your changes.
+- **Quality checks: Stability.** Security and stability improvements.
+
 ## 2.10.2
 
 versionName **2.10.2**, versionCode **32**. December 2026.

@@ -23,7 +23,7 @@
 </p>
 
 <p align="center">
-  <sub>2.12 (under review on Google Play) · Download now: 2.10.2 · <a href="CHANGELOG.md">Full Version History</a></sub>
+  <sub>2.12.0, now in Google Play testing · <a href="CHANGELOG.md">Full Version History</a></sub>
 </p>
 
 ---
@@ -33,7 +33,7 @@
 Docalto is in testing on Google Play. Use the same Google account for both steps.
 
 1. **[Join the test here](https://groups.google.com/g/docalto-testers)**. Tap "Join group". Already joined? It says "No conversations yet": go to 2.
-2. **[Become a tester here, download on Play Store](https://play.google.com/apps/testing/com.tordroid.docalto)**<br><sub>(2.12, under review on Google Play. Download now: 2.10.2)</sub>
+2. **[Become a tester here, download on Play Store](https://play.google.com/apps/testing/com.tordroid.docalto)**<br><sub>(2.12.0, now in Google Play testing)</sub>
 
 Google Play needs 12 testers for 14 days before Docalto can open for everybody. Please keep it installed and open it once a day.
 
@@ -69,7 +69,7 @@ Google Play needs 12 testers for 14 days before Docalto can open for everybody. 
 
 ## New in 2.12
 
-<sub>(2.12, under review on Google Play. Download now: 2.10.2)</sub>
+<sub>(2.12.0, now in Google Play testing)</sub>
 
 - **Official XFA forms:** forms that only show "Please wait" in most programs open with their real pages. Fill them in and save a normal PDF.
 - **Forms that calculate:** totals appear while you fill in, and Docalto says when the form finds a fault in an answer.
@@ -307,7 +307,7 @@ Read the full [Privacy Policy](https://docalto.tordroid.com/privacy/) · [Terms]
 
 ## Changelog &amp; Releases
 
-Every release changelog from version `1.1.0` through `2.10.2` is preserved in [CHANGELOG.md](CHANGELOG.md) and under [GitHub Releases](https://github.com/1tordroid/Docalto-Releases/releases).
+Every release changelog from version `1.1.0` through `2.12.0` is preserved in [CHANGELOG.md](CHANGELOG.md), and older ones also under [GitHub Releases](https://github.com/1tordroid/Docalto-Releases/releases).
 
 ## Support &amp; Community
 
