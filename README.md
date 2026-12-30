@@ -28,6 +28,8 @@
 
 ---
 
+<p align="center"><img src="assets/v212/overview.webp" width="100%" alt="Docalto at a glance: change words inside a photo, ask the file and get the page, scan it straight, 171 tools, no account needed"></p>
+
 ## Get Docalto in two steps
 
 Docalto is in testing on Google Play. Use the same Google account for both steps.
