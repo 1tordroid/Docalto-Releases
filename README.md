@@ -1,6 +1,4 @@
-<p align="center">
-  <a href="https://docalto.tordroid.com/"><img src="assets/v212/hero.png" alt="Docalto: one file, all the tools. Read, edit, scan, sign and convert, offline on your Android phone" width="840"></a>
-</p>
+<p align="center"><a href="https://docalto.tordroid.com/"><img src="assets/v212/overview.webp" width="100%" alt="Docalto at a glance: change words inside a photo, ask the file and get the page, scan it straight, 171 tools, no account needed"></a></p>
 
 <h1 align="center">Docalto: Offline PDF Studio, Scanner &amp; Document Suite for Android</h1>
 
@@ -28,7 +26,9 @@
 
 ---
 
-<p align="center"><img src="assets/v212/overview.webp" width="100%" alt="Docalto at a glance: change words inside a photo, ask the file and get the page, scan it straight, 171 tools, no account needed"></p>
+<p align="center">
+  <a href="https://docalto.tordroid.com/"><img src="assets/v212/hero.png" alt="Docalto: one file, all the tools. Read, edit, scan, sign and convert, offline on your Android phone" width="840"></a>
+</p>
 
 ## Get Docalto in two steps
 
